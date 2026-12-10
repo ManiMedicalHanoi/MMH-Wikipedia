@@ -29,3 +29,7 @@ Thẻ đầu tiên ở trang thủ thuật có sổ tay: giải phẫu cần nh�
 4. Dựng: `python3 tools/build.py` ⇒ `data/*.js`. Tăng `VER` trong `app.js` + `?v=` trong `index.html`.
 
 Dữ liệu trích tự động để tra cứu nhanh — khi dùng chính thức, đối chiếu văn bản gốc (bản lưu ở `nguon/raw/`, nguồn ghi ở `nguon/fetch/log.json`).
+
+## Minh họa thủ thuật toàn màn hình (v2.0)
+Trang thủ thuật có kịch bản mở đầu bằng phần minh họa: danh sách dụng cụ, thiết bị theo quy trình Bộ Y tế (bên trái) · hình giải phẫu nổi biến đổi theo từng bước (giữa) · các bước của quy trình (dưới).
+Sản phẩm MANI dùng ảnh thật từ catalogue; dụng cụ khác vẽ vector. Mẫu đầu tiên: Phẫu thuật Phaco (`#/k/m9-191`). Mã: `anat.js`, `inst.js`, `stories.js`, `cine.js`, `cine.css`; ảnh `img/p/` (công cụ ở `tools/assets*.py`, `tools/img_meta.py`).

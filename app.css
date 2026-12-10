@@ -295,3 +295,15 @@ table{border-collapse:collapse;width:100%}
   .tbl{overflow:visible}
   a{color:inherit}
 }
+/* v2.0 · lối vào minh họa thủ thuật */
+.cinec{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
+.cinec-i{display:flex;gap:16px;align-items:center;border:1px solid var(--line);border-radius:18px;padding:14px 18px 14px 14px;color:var(--ink);background:#fff;transition:box-shadow .3s,transform .3s}
+.cinec-i:hover{text-decoration:none;transform:translateY(-2px);box-shadow:0 18px 36px -24px #2C4A5E66}
+.cinec-pic{flex:none;width:110px;height:96px;position:relative;border-radius:14px;background:#f6f8fa}
+.cinec-pic img{position:absolute;width:70px;height:70px;object-fit:contain}
+.cinec-pic img:nth-child(1){left:4px;top:4px}.cinec-pic img:nth-child(2){left:36px;top:14px}.cinec-pic img:nth-child(3){left:20px;top:40px;width:60px}
+.cinec-t small{display:block;color:var(--mute);font-size:12.5px}
+.cinec-t b{display:block;font-size:18px;color:var(--navy)}
+.cinec-t em{display:block;font-style:normal;color:var(--mute);font-size:12.5px}
+.cinec-t i{display:block;font-style:normal;color:var(--steel);font-weight:700;margin-top:6px;font-size:14px}
+html{overflow-x:clip}

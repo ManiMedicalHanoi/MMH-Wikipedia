@@ -2,7 +2,7 @@
    Dữ liệu: data/*.js do tools/build.py sinh từ văn bản Bộ Y tế (nguon/raw) + sản phẩm MMH (nguon/mmh). */
 (function () {
   'use strict';
-  var VER = '1.2';
+  var VER = '2.0';
   var M = window.MW_META;
   var CK = { mat: { name: 'Nhãn khoa', full: 'Nhãn khoa (Mắt)', ch1: '14. MẮT', ch2: '9. Mắt' },
              rhm: { name: 'Nha khoa', full: 'Nha khoa · Răng hàm mặt', ch1: '16. RĂNG HÀM MẶT', ch2: '11. Mũi họng miệng' } };
@@ -114,7 +114,7 @@
       '<div class="lbl">MMH Wikipedia · Thủ thuật</div>' +
       '<h1 class="h1" style="margin-top:6px">Chọn chuyên khoa</h1>' +
       '<div class="sub">Hai khu tách riêng — danh sách, tìm kiếm, sản phẩm MMH, BHYT và văn bản của khu nào chỉ hiện nội dung khu đó</div>' +
-      '<div class="grid g2" style="margin-top:18px">' + spaceCard('mat') + spaceCard('rhm') + '</div>' +
+      '<div class="grid g2" style="margin-top:18px">' + spaceCard('mat') + spaceCard('rhm') + '</div>' + cineCards() +
       '<h2 class="h2">Tìm trong cả hai khu</h2>' +
       '<form class="big-search" id="hs" style="margin-top:0"><input id="hsIn" type="search" placeholder="Ví dụ: phaco, cắt bè, cắt dịch kính, điều trị tủy, nhổ răng khôn…" autocomplete="off"><button class="chip q" style="padding:0 18px;font-size:15px">Tìm</button></form>' +
       '<div id="hsRes"></div>' +
@@ -128,6 +128,13 @@
     $('#hs').onsubmit = function (e) { e.preventDefault(); doHomeSearch(); };
     $('#hsIn').oninput = debounce(doHomeSearch, 180);
     ensureAll().then(function () { ['mat', 'rhm'].forEach(fillSpaceCard); });
+  }
+  function cineCards() {
+    var S = window.STORIES || {}, ks = Object.keys(S); if (!ks.length) return '';
+    return '<h2 class="h2">Minh họa thủ thuật</h2><div class="cinec">' + ks.map(function (k) {
+      var s = S[k], m = s.kit.filter(function (x) { return x.mani; });
+      return '<a class="cinec-i" href="#/k/' + s.main + '"><span class="cinec-pic">' + m.slice(0, 3).map(function (x) { return '<img src="img/p/' + x.mani.thumb + '.webp" alt="">'; }).join('') + '</span><span class="cinec-t"><small>' + (s.ck === 'mat' ? 'Nhãn khoa' : 'Nha khoa') + ' · ' + s.steps.length + ' bước · ' + s.kit.length + ' dụng cụ, thiết bị</small><b>' + esc(s.short) + '</b><em>' + esc(s.qd) + '</em><i>Xem minh họa →</i></span></a>';
+    }).join('') + '</div>';
   }
   function spaceCard(ck) {
     var gs = M.groups.filter(function (g) { return g.ck === ck; });
@@ -255,7 +262,9 @@
         (it.q ? '<span class="chip ok">Quy trình ' + M.qtdoc[ck].qd + ' · số ' + it.q.n + '</span>' : '<span class="chip">Chưa có quy trình 2025 tập 1</span>') +
         (it.only1 ? '<span class="chip warn">Chỉ ở Phụ lục 01 (đến 31/12/2027)</span>' : '') + '</div></div>' +
         '<div class="tabs" id="tabs">' + (NT ? [['so', 'Sổ tay minh họa']] : []).concat([['mmh', 'MMH đáp ứng (' + it.pt.length + ')'], ['gia', 'Giá & BHYT'], ['qt', 'Quy trình kỹ thuật'], ['dm', 'Danh mục & mã']]).map(function (t) { return '<button data-t="' + t[0] + '" class="' + (tab === t[0] ? 'on' : '') + '">' + t[1] + '</button>'; }).join('') + '</div><div id="tb"></div>';
-      app.innerHTML = hd;
+      var SK = window.STORY_OF && window.STORY_OF[id];
+      app.innerHTML = (SK ? '<div class="cine-host" id="cineHost"></div>' : '') + hd;
+      if (SK && window.CINE) { try { window.__cine = window.CINE.mount($('#cineHost'), window.STORIES[SK]); } catch (e) { console.error(e); } }
       var show = function (t) {
         document.querySelectorAll('#tabs button').forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-t') === t); });
         history.replaceState(null, '', '#/k/' + id + (t === def ? '' : '/' + t));
@@ -539,6 +548,7 @@
   /* ---------- Định tuyến ---------- */
   function route() {
     app.onclick = null;
+    if (window.__cine) { window.__cine.stop(); window.__cine = null; }
     var h = location.hash.replace(/^#\/?/, ''), qi = h.indexOf('?'), qs = {};
     if (qi >= 0) { h.slice(qi + 1).split('&').forEach(function (kv) { var p = kv.split('='); qs[p[0]] = decodeURIComponent(p[1] || ''); }); h = h.slice(0, qi); }
     var p = h.split('/');
