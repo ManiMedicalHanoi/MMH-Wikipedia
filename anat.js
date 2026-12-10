@@ -1,0 +1,332 @@
+/* MMH Wikipedia v2.0 — bộ hình giải phẫu NỔI dùng chung (vector, nét ở mọi độ phân giải kể cả 4K).
+   Khung thế giới 1600 × 900. Ánh sáng chung: từ trên-trái. Chỉ dùng gradient (không filter nặng) để máy quay phóng to mượt.
+   Mỗi view trả về chuỗi SVG <g>; điểm giải phẫu đặt tên ở ANAT.P[view] để kịch bản (stories.js) neo dụng cụ, đường rạch.
+   Views: eyeFront (nhãn cầu nhìn chính diện) · eyeSection (mặt cắt dọc, giác mạc quay trái) · gonio (góc tiền phòng qua kính soi góc)
+          toothSection (răng hàm lớn cắt dọc) · toothCrown (răng hàm nhìn ngoài, trên lợi) */
+(function () {
+  'use strict';
+  var R = Math.PI / 180;
+  function f(n) { return Math.round(n * 10) / 10; }
+  function pol(cx, cy, r, deg) { return [cx + r * Math.cos(deg * R), cy + r * Math.sin(deg * R)]; }
+  function arc(cx, cy, r, a0, a1) { var p = pol(cx, cy, r, a0), q = pol(cx, cy, r, a1), lg = Math.abs(a1 - a0) > 180 ? 1 : 0, sw = a1 > a0 ? 1 : 0; return 'M' + f(p[0]) + ' ' + f(p[1]) + 'A' + r + ' ' + r + ' 0 ' + lg + ' ' + sw + ' ' + f(q[0]) + ' ' + f(q[1]); }
+  function ring(cx, cy, r1, r2, a0, a1) { var p1 = pol(cx, cy, r2, a0), p2 = pol(cx, cy, r2, a1), p3 = pol(cx, cy, r1, a1), p4 = pol(cx, cy, r1, a0), lg = Math.abs(a1 - a0) > 180 ? 1 : 0;
+    return 'M' + f(p1[0]) + ' ' + f(p1[1]) + 'A' + r2 + ' ' + r2 + ' 0 ' + lg + ' 1 ' + f(p2[0]) + ' ' + f(p2[1]) + 'L' + f(p3[0]) + ' ' + f(p3[1]) + 'A' + r1 + ' ' + r1 + ' 0 ' + lg + ' 0 ' + f(p4[0]) + ' ' + f(p4[1]) + 'Z'; }
+  // giả ngẫu nhiên ổn định (hình giống nhau mỗi lần vẽ)
+  function rnd(seed) { var s = seed; return function () { s = (s * 16807) % 2147483647; return (s - 1) / 2147483646; }; }
+
+  /* ---------- defs chung ---------- */
+  var DEFS = '<defs>' +
+    // nhãn cầu
+    '<radialGradient id="a-scl" cx=".38" cy=".30" r=".78"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#f3f5f8"/><stop offset=".82" stop-color="#d9e0e8"/><stop offset="1" stop-color="#aebccb"/></radialGradient>' +
+    '<radialGradient id="a-ao" cx=".72" cy=".80" r=".75"><stop offset="0" stop-color="#4b5d72" stop-opacity=".24"/><stop offset="1" stop-color="#4b5d72" stop-opacity="0"/></radialGradient>' +
+    '<radialGradient id="a-irs" cx=".5" cy=".5" r=".5"><stop offset=".38" stop-color="#8cc7ee"/><stop offset=".55" stop-color="#3f8bcd"/><stop offset=".82" stop-color="#1b5394"/><stop offset="1" stop-color="#0b2a52"/></radialGradient>' +
+    '<radialGradient id="a-irsh" cx=".5" cy=".5" r=".5"><stop offset=".72" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".5"/></radialGradient>' +
+    '<radialGradient id="a-pup" cx=".45" cy=".42" r=".6"><stop offset="0" stop-color="#1b0d0d"/><stop offset=".7" stop-color="#050709"/><stop offset="1" stop-color="#000"/></radialGradient>' +
+    '<radialGradient id="a-cor" cx=".32" cy=".26" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".92"/><stop offset=".28" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>' +
+    '<radialGradient id="a-limb" cx=".5" cy=".5" r=".5"><stop offset=".86" stop-color="#9fb0c2" stop-opacity="0"/><stop offset=".94" stop-color="#8a9db2" stop-opacity=".55"/><stop offset="1" stop-color="#c9d3de" stop-opacity="0"/></radialGradient>' +
+    '<radialGradient id="a-shadow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#0e1724" stop-opacity=".22"/><stop offset="1" stop-color="#0e1724" stop-opacity="0"/></radialGradient>' +
+    '<linearGradient id="a-conj" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6d6d2"/><stop offset="1" stop-color="#eebcb6"/></linearGradient>' +
+    '<linearGradient id="a-ptery" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e9a59c"/><stop offset=".7" stop-color="#f1c3bb"/><stop offset="1" stop-color="#f7ddd6"/></linearGradient>' +
+    // mặt cắt
+    '<linearGradient id="a-sclS" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".6" stop-color="#eef1f4"/><stop offset="1" stop-color="#d3dbe3"/></linearGradient>' +
+    '<radialGradient id="a-vit" cx=".42" cy=".38" r=".7"><stop offset="0" stop-color="#ffffff"/><stop offset=".7" stop-color="#f1f6fa"/><stop offset="1" stop-color="#e3edf5"/></radialGradient>' +
+    '<linearGradient id="a-ret" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f2b48f"/><stop offset="1" stop-color="#e48f6a"/></linearGradient>' +
+    '<linearGradient id="a-chor" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9c3a36"/><stop offset="1" stop-color="#6e2220"/></linearGradient>' +
+    '<radialGradient id="a-lens" cx=".38" cy=".35" r=".75"><stop offset="0" stop-color="#fffdf5"/><stop offset=".6" stop-color="#f6efd9"/><stop offset="1" stop-color="#e5d8b4"/></radialGradient>' +
+    '<linearGradient id="a-cil" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8e4a3c"/><stop offset="1" stop-color="#b8705e"/></linearGradient>' +
+    '<linearGradient id="a-aq" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#eef7fc"/><stop offset="1" stop-color="#e2f0f8"/></linearGradient>' +
+    '<linearGradient id="a-corS" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f6fbff"/><stop offset="1" stop-color="#dfeaf3"/></linearGradient>' +
+    '<linearGradient id="a-nerve" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6e7c9"/><stop offset=".5" stop-color="#efd9ad"/><stop offset="1" stop-color="#e0c48e"/></linearGradient>' +
+    // răng
+    '<linearGradient id="a-enam" x1=".1" y1="0" x2=".9" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#f6f4ee"/><stop offset=".85" stop-color="#e4e3dc"/><stop offset="1" stop-color="#d4d6d0"/></linearGradient>' +
+    '<linearGradient id="a-dent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbf0d6"/><stop offset=".6" stop-color="#f1deb4"/><stop offset="1" stop-color="#e2c993"/></linearGradient>' +
+    '<linearGradient id="a-pulp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f08a86"/><stop offset=".6" stop-color="#d9564f"/><stop offset="1" stop-color="#b8403b"/></linearGradient>' +
+    '<linearGradient id="a-ging" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4b4b2"/><stop offset=".6" stop-color="#eb9c9b"/><stop offset="1" stop-color="#de8b8a"/></linearGradient>' +
+    '<linearGradient id="a-bone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6ead3"/><stop offset="1" stop-color="#e6d3ad"/></linearGradient>' +
+    '<linearGradient id="a-cav" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cdb486"/><stop offset="1" stop-color="#a8885a"/></linearGradient>' +
+    '<linearGradient id="a-car" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b4a2a"/><stop offset="1" stop-color="#9c7342"/></linearGradient>' +
+    '<linearGradient id="a-comp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fffdf7"/><stop offset=".6" stop-color="#f3efe3"/><stop offset="1" stop-color="#e3ddca"/></linearGradient>' +
+    '<linearGradient id="a-bond" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2c14e" stop-opacity=".9"/><stop offset="1" stop-color="#e3a832" stop-opacity=".9"/></linearGradient>' +
+    '<linearGradient id="a-crown" x1=".15" y1="0" x2=".85" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".4" stop-color="#f7f5ef"/><stop offset=".8" stop-color="#e2e1da"/><stop offset="1" stop-color="#c9ccc6"/></linearGradient>' +
+    '<linearGradient id="a-prep" x1=".15" y1="0" x2=".85" y2="1"><stop offset="0" stop-color="#fbf1da"/><stop offset=".55" stop-color="#efdcae"/><stop offset="1" stop-color="#d6bd85"/></linearGradient>' +
+    '<radialGradient id="a-light" cx=".5" cy="0" r="1"><stop offset="0" stop-color="#8ec5ff" stop-opacity=".75"/><stop offset="1" stop-color="#8ec5ff" stop-opacity="0"/></radialGradient>' +
+    '<radialGradient id="a-hl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>' +
+    // góc tiền phòng (kính soi góc)
+    '<linearGradient id="a-gTM" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b58a6e"/><stop offset="1" stop-color="#7a5544"/></linearGradient>' +
+    '<linearGradient id="a-gCB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5d4a42"/><stop offset="1" stop-color="#3d302b"/></linearGradient>' +
+    '<linearGradient id="a-gIris" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b78b5"/><stop offset="1" stop-color="#1a4a80"/></linearGradient>' +
+    '<radialGradient id="a-cav2" cx=".46" cy=".44" r=".62"><stop offset="0" stop-color="#fbfdff"/><stop offset=".62" stop-color="#eef4f9"/><stop offset=".9" stop-color="#d8e4ee"/><stop offset="1" stop-color="#c3d3e1"/></radialGradient>' +
+    '<linearGradient id="a-mus" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0837a"/><stop offset=".5" stop-color="#c9584f"/><stop offset="1" stop-color="#a8433c"/></linearGradient>' +
+    '<linearGradient id="a-boneTop" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7c2c0"/><stop offset="1" stop-color="#e9a19f"/></linearGradient>' +
+    '<linearGradient id="a-cort" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#efe0c2"/><stop offset=".5" stop-color="#fbf3e2"/><stop offset="1" stop-color="#efe0c2"/></linearGradient>' +
+    '<linearGradient id="a-limbGrad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f8f9fa"/><stop offset=".27" stop-color="#f1f3f5"/><stop offset=".36" stop-color="#e9f1f8"/><stop offset="1" stop-color="#e2edf6"/></linearGradient>' +
+    '<linearGradient id="a-limbFade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f3f6f9" stop-opacity="0"/><stop offset=".45" stop-color="#eef3f7" stop-opacity=".9"/><stop offset="1" stop-color="#e6eef5" stop-opacity="0"/></linearGradient>' +
+    '<filter id="a-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>' +
+    '<filter id="a-tool" x="-20%" y="-60%" width="140%" height="220%"><feDropShadow dx="6" dy="14" stdDeviation="9" flood-color="#0e1724" flood-opacity=".28"/></filter>' +
+    '</defs>';
+
+  var P = {};
+
+  /* ---------- 1 · Nhãn cầu nhìn chính diện ---------- */
+  var E = { cx: 800, cy: 470, R: 380, limb: 172, iris: 160, pup: 88 };
+  P.eyeFront = { c: [E.cx, E.cy], limb: E.limb, at: function (clock, r) { var deg = clock * 30 - 90; return pol(E.cx, E.cy, r == null ? E.limb : r, deg); } };
+  function eyeFront(o) {
+    o = o || {}; var g = '', i, a, rr = rnd(7), PUP = o.pup || E.pup;
+    g += '<ellipse cx="' + E.cx + '" cy="868" rx="300" ry="24" fill="url(#a-shadow)"/>';
+    g += '<circle cx="' + E.cx + '" cy="' + E.cy + '" r="' + E.R + '" fill="url(#a-scl)"/>';
+    // mạch máu kết mạc
+    g += '<g fill="none" stroke="#cf6f6a" stroke-linecap="round" opacity=".32">';
+    for (i = 0; i < 26; i++) {
+      a = rr() * 360; var r0 = E.limb + 40 + rr() * 40, r1 = E.R - 10 - rr() * 30, p0 = pol(E.cx, E.cy, r0, a), p1 = pol(E.cx, E.cy, r1, a + (rr() - .5) * 18), m = pol(E.cx, E.cy, (r0 + r1) / 2, a + (rr() - .5) * 22);
+      g += '<path d="M' + f(p1[0]) + ' ' + f(p1[1]) + 'Q' + f(m[0]) + ' ' + f(m[1]) + ' ' + f(p0[0]) + ' ' + f(p0[1]) + '" stroke-width="' + f(1 + rr() * 1.6) + '"/>';
+    }
+    g += '</g>';
+    g += '<circle cx="' + E.cx + '" cy="' + E.cy + '" r="' + E.R + '" fill="url(#a-ao)"/>';
+    if (o.ptery) g += o.ptery; // lớp mộng (nằm trên kết mạc, dưới giác mạc)
+    // vùng rìa + mống mắt
+    g += '<circle cx="' + E.cx + '" cy="' + E.cy + '" r="' + (E.limb + 14) + '" fill="url(#a-limb)"/>';
+    g += '<circle cx="' + E.cx + '" cy="' + E.cy + '" r="' + E.iris + '" fill="url(#a-irs)"/>';
+    g += '<g stroke="#d9efff" stroke-linecap="round">';
+    for (i = 0; i < 120; i++) { a = i * 3 + rr() * 2; var q0 = pol(E.cx, E.cy, PUP + 6 + rr() * 8, a), q1 = pol(E.cx, E.cy, E.iris - 4 - rr() * 18, a + (rr() - .5) * 4); g += '<line x1="' + f(q0[0]) + '" y1="' + f(q0[1]) + '" x2="' + f(q1[0]) + '" y2="' + f(q1[1]) + '" stroke-width="' + f(.5 + rr() * 1.1) + '" stroke-opacity="' + f(.12 + rr() * .3) + '"/>'; }
+    g += '</g>';
+    g += '<circle cx="' + E.cx + '" cy="' + E.cy + '" r="' + (PUP + 20) + '" fill="none" stroke="#2a6db0" stroke-width="3" stroke-opacity=".55" stroke-dasharray="5 4"/>';
+    g += '<circle cx="' + E.cx + '" cy="' + E.cy + '" r="' + E.iris + '" fill="url(#a-irsh)"/>';
+    g += '<circle cx="' + E.cx + '" cy="' + E.cy + '" r="' + E.iris + '" fill="none" stroke="#0b2347" stroke-width="3" opacity=".6"/>';
+    g += '<circle id="a-pupil" cx="' + E.cx + '" cy="' + E.cy + '" r="' + PUP + '" fill="url(#a-pup)"/>';
+    if (o.under) g += o.under; // lớp nằm trên mống mắt, dưới bề mặt giác mạc
+    // giác mạc: phản quang
+    g += '<circle cx="' + E.cx + '" cy="' + E.cy + '" r="' + (E.limb + 4) + '" fill="url(#a-cor)"/>';
+    g += '<path d="M' + (E.cx - 92) + ' ' + (E.cy - 84) + 'q34 -34 82 -40 q-14 22 -12 44 q-34 2 -70 -4z" fill="#fff" opacity=".78"/>';
+    g += '<circle cx="' + (E.cx + 66) + '" cy="' + (E.cy + 72) + '" r="5" fill="#fff" opacity=".7"/>';
+    g += '<ellipse cx="' + (E.cx - 150) + '" cy="' + (E.cy - 170) + '" rx="110" ry="48" fill="#fff" opacity=".55" transform="rotate(-32 ' + (E.cx - 150) + ' ' + (E.cy - 170) + ')" filter="url(#a-soft)"/>';
+    g += '<circle cx="' + E.cx + '" cy="' + E.cy + '" r="' + E.R + '" fill="none" stroke="#c7d1dc" stroke-width="1.5"/>';
+    if (o.top) g += o.top;
+    return '<g class="a-eyeFront">' + g + '</g>';
+  }
+
+  /* ---------- 2 · Mặt cắt dọc nhãn cầu (bổ đôi, giác mạc quay sang trái) ---------- */
+  var S = { cx: 880, cy: 450, R: 330, t: 20, ch: 9, rt: 9 };
+  P.eyeSection = {
+    c: [S.cx, S.cy], R: S.R,
+    at: function (deg, r) { return pol(S.cx, S.cy, r == null ? S.R : r, deg); },
+    parsUp: pol(S.cx, S.cy, S.R, 222), parsLo: pol(S.cx, S.cy, S.R, 138),
+    macula: [S.cx + S.R - S.t - S.ch - S.rt - 3, S.cy], angleUp: [611, 302], schlemmUp: [598, 291], corApex: [520, 450]
+  };
+  function eyeSection(o) {
+    o = o || {}; var g = '', rr = rnd(11), i, ri = S.R - S.t - S.ch - S.rt;
+    var C = [741, 450], cr = 221;
+    g += '<ellipse cx="' + (S.cx - 20) + '" cy="842" rx="420" ry="28" fill="url(#a-shadow)"/>';
+    // cơ thẳng trên / dưới (nằm phía sau, bám vào củng mạc)
+    g += '<path d="M700 160 C760 120 900 96 1120 120 L1150 150 C960 136 820 150 740 196 Z" fill="url(#a-mus)" opacity=".95"/>';
+    g += '<path d="M700 740 C760 780 900 804 1120 780 L1150 750 C960 764 820 750 740 704 Z" fill="url(#a-mus)" opacity=".95"/>';
+    g += '<g stroke="#f3b3a8" stroke-width="1.2" opacity=".5" fill="none"><path d="M740 172 C840 132 960 122 1120 132"/><path d="M750 184 C850 146 960 138 1130 142"/><path d="M740 728 C840 768 960 778 1120 768"/><path d="M750 716 C850 754 960 762 1130 758"/></g>';
+    // thần kinh thị + bao
+    g += '<path d="M1188 472 C1260 484 1330 502 1480 524 L1480 604 C1330 588 1260 568 1183 548 Z" fill="url(#a-nerve)"/>';
+    g += '<path d="M1188 472 C1260 484 1330 502 1480 524" stroke="#fff6e4" stroke-width="5" fill="none" opacity=".9"/>';
+    g += '<path d="M1196 492 C1262 504 1332 520 1480 540 M1192 530 C1262 546 1332 564 1480 584" stroke="#c9a46a" stroke-width="1.6" fill="none" opacity=".5"/>';
+    // mặt ngoài khối cầu (phần sau, nhìn thấy viền)
+    g += '<circle cx="' + S.cx + '" cy="' + S.cy + '" r="' + (S.R + 6) + '" fill="url(#a-scl)"/>';
+    // thể dịch kính: mặt trong lõm (tối dần ra mép)
+    g += '<circle cx="' + S.cx + '" cy="' + S.cy + '" r="' + (S.R - S.t) + '" fill="url(#a-cav2)"/>';
+    // hắc mạc + võng mạc (từ ora serrata vòng ra sau) — dải có bóng
+    g += '<path d="' + ring(S.cx, S.cy, S.R - S.t - S.ch, S.R - S.t, 213, 507) + '" fill="url(#a-chor)"/>';
+    g += '<path id="a-retina" d="' + ring(S.cx, S.cy, ri, S.R - S.t - S.ch, 213, 507) + '" fill="url(#a-ret)"/>';
+    g += '<path d="' + arc(S.cx, S.cy, ri + 1, 218, 502) + '" stroke="#fbd2b6" stroke-width="2" fill="none" opacity=".9"/>';
+    // mạch máu võng mạc trên mặt trong (gợi cảm giác lõm)
+    g += '<g fill="none" stroke="#c4504a" stroke-linecap="round" opacity=".55">';
+    for (i = 0; i < 7; i++) { var a0 = -60 + i * 20, p0 = pol(S.cx, S.cy, ri - 2, a0 * .2 + 8), p1 = pol(S.cx, S.cy, ri - 34 - rr() * 30, a0), p2 = pol(S.cx, S.cy, ri - 6, a0 * 1.6); g += '<path d="M1180 508 Q' + f(p1[0]) + ' ' + f(p1[1]) + ' ' + f(p2[0]) + ' ' + f(p2[1]) + '" stroke-width="' + f(1.6 + rr() * 1.6) + '"/>'; }
+    g += '</g>';
+    // hoàng điểm + gai thị
+    g += '<ellipse cx="' + f(S.cx + ri - 1) + '" cy="' + S.cy + '" rx="6" ry="24" fill="#d98a5e"/><ellipse cx="' + f(S.cx + ri + 1) + '" cy="' + S.cy + '" rx="3" ry="9" fill="#a8532f" opacity=".75"/>';
+    g += '<ellipse cx="1176" cy="514" rx="9" ry="22" fill="#f6e2bf"/><ellipse cx="1178" cy="514" rx="4" ry="12" fill="#e9c98e"/>';
+    // màng giới hạn trong (bóc màng) — lớp mỏng sáng trên bề mặt võng mạc quanh hoàng điểm
+    g += '<path id="a-ilm" d="' + arc(S.cx, S.cy, ri - 2, -26, 26) + '" stroke="#ffffff" stroke-width="3" fill="none" opacity=".85"/>';
+    // củng mạc cắt (dải trắng có vân sợi)
+    g += '<path d="' + ring(S.cx, S.cy, S.R - S.t, S.R, 210, 510) + '" fill="url(#a-sclS)" stroke="#bfcad5" stroke-width="1.2"/>';
+    g += '<g stroke="#dfe5eb" stroke-width="1" fill="none">';
+    for (i = 0; i < 10; i++) { g += '<path d="' + arc(S.cx, S.cy, S.R - S.t + 2 + i * 1.8, 214 + i * 2.5, 505 - i * 3) + '"/>'; }
+    g += '</g>';
+    // thể mi
+    g += '<path d="M604 292 C620 272 640 246 660 222 L646 214 L598 282 Z" fill="url(#a-cil)"/>';
+    g += '<path d="M604 608 C620 628 640 654 660 678 L646 686 L598 618 Z" fill="url(#a-cil)"/>';
+    g += '<g fill="#c47a64">' + [0, 1, 2, 3, 4, 5].map(function (k) { return '<ellipse cx="' + (622 + k * 6.5) + '" cy="' + (286 - k * 10) + '" rx="5" ry="2.6" transform="rotate(-52 ' + (622 + k * 6.5) + ' ' + (286 - k * 10) + ')"/><ellipse cx="' + (622 + k * 6.5) + '" cy="' + (614 + k * 10) + '" rx="5" ry="2.6" transform="rotate(52 ' + (622 + k * 6.5) + ' ' + (614 + k * 10) + ')"/>'; }).join('') + '</g>';
+    // tiền phòng
+    g += '<path d="M603 300 C566 330 552 390 552 450 C552 510 566 570 603 600 L620 590 C640 560 646 520 646 450 C646 380 640 340 620 310 Z" fill="url(#a-aq)"/>';
+    // dây chằng Zinn
+    g += '<g stroke="#d6c39a" stroke-width="1" opacity=".8">';
+    for (i = 0; i < 10; i++) { g += '<line x1="' + (650 + i * 2) + '" y1="' + (350 + i * 1.4) + '" x2="' + (634 + i * 3) + '" y2="' + (258 + i * 4) + '"/><line x1="' + (650 + i * 2) + '" y1="' + (550 - i * 1.4) + '" x2="' + (634 + i * 3) + '" y2="' + (642 - i * 4) + '"/>'; }
+    g += '</g>';
+    // thủy tinh thể (trong, có bao)
+    g += '<ellipse id="a-lens" cx="656" cy="450" rx="52" ry="108" fill="url(#a-lens)"/>';
+    g += '<ellipse cx="656" cy="450" rx="52" ry="108" fill="none" stroke="#cbbb8e" stroke-width="2.2"/>';
+    g += '<ellipse cx="660" cy="456" rx="30" ry="70" fill="#efe2bd" opacity=".5"/>';
+    g += '<ellipse cx="640" cy="404" rx="14" ry="40" fill="#fff" opacity=".8"/>';
+    if (o.lens) g += o.lens; // lớp thay thủy tinh thể (túi bao, TTT nhân tạo) — nằm dưới mống mắt
+    // mống mắt (có độ dày, bóng)
+    g += '<path d="M609 296 C616 322 624 350 632 382 L622 386 C612 354 603 326 597 300 Z" fill="url(#a-gIris)"/><path d="M609 296 C616 322 624 350 632 382" stroke="#7fb4e4" stroke-width="2" fill="none" opacity=".7"/>';
+    g += '<path d="M609 604 C616 578 624 550 632 518 L622 514 C612 546 603 574 597 600 Z" fill="url(#a-gIris)"/><path d="M609 604 C616 578 624 550 632 518" stroke="#7fb4e4" stroke-width="2" fill="none" opacity=".7"/>';
+    // vùng bè + ống Schlemm
+    g += '<path d="M599 297 L610 300 L604 311 Z" fill="#a77b62"/><ellipse cx="597" cy="290" rx="6.5" ry="2.8" transform="rotate(-58 597 290)" fill="#7fa0c8" stroke="#3d5f8c" stroke-width=".9"/>';
+    g += '<path d="M599 603 L610 600 L604 589 Z" fill="#a77b62"/><ellipse cx="597" cy="610" rx="6.5" ry="2.8" transform="rotate(58 597 610)" fill="#7fa0c8" stroke="#3d5f8c" stroke-width=".9"/>';
+    // giác mạc (vòm trong, có độ dày + phản quang)
+    var cA = pol(C[0], C[1], cr, 180 + 48), cB = pol(C[0], C[1], cr, 180 - 48);
+    g += '<path id="a-cornea" d="M' + f(cA[0]) + ' ' + f(cA[1]) + 'A' + cr + ' ' + cr + ' 0 0 0 ' + f(cB[0]) + ' ' + f(cB[1]) + 'L' + f(cB[0] + 11) + ' ' + f(cB[1] - 8) + 'A' + (cr - 15) + ' ' + (cr - 15) + ' 0 0 1 ' + f(cA[0] + 11) + ' ' + f(cA[1] + 8) + 'Z" fill="url(#a-corS)" stroke="#aac0d3" stroke-width="1.4"/>';
+    g += '<path d="M546 352 C533 388 528 420 528 452" stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none"/>';
+    g += '<path d="M538 520 C544 548 552 566 560 580" stroke="#9fb6cb" stroke-width="3" stroke-linecap="round" fill="none" opacity=".6"/>';
+    // kết mạc
+    g += '<path d="' + arc(S.cx, S.cy, S.R + 5, 213, 238) + '" stroke="url(#a-conj)" stroke-width="7" fill="none" stroke-linecap="round"/>';
+    g += '<path d="' + arc(S.cx, S.cy, S.R + 5, 122, 147) + '" stroke="url(#a-conj)" stroke-width="7" fill="none" stroke-linecap="round"/>';
+    // viền sáng khối cầu
+    g += '<path d="' + arc(S.cx, S.cy, S.R + 2, 236, 300) + '" stroke="#fff" stroke-width="5" fill="none" opacity=".9" stroke-linecap="round"/>';
+    if (o.top) g += o.top;
+    return '<g class="a-eyeSection">' + g + '</g>';
+  }
+
+  /* ---------- 2b · Mặt cắt vùng rìa giác mạc phóng to (1 mm ≈ 250) — đường rạch, đường hầm giác mạc ---------- */
+  // mặt ngoài nhãn cầu = đường cong bậc 3 lấy mẫu; giác mạc (dày 140 ≈ 0,55 mm) bên phải, củng mạc (dày 200 ≈ 0,8 mm) bên trái, vùng rìa x ≈ 520
+  var LB = (function () {
+    var P0 = [0, 610], P1 = [420, 520], P2 = [900, 380], P3 = [1600, 300], pts = [];
+    for (var i = 0; i <= 80; i++) { var t = i / 80, u = 1 - t; pts.push([u * u * u * P0[0] + 3 * u * u * t * P1[0] + 3 * u * t * t * P2[0] + t * t * t * P3[0], u * u * u * P0[1] + 3 * u * u * t * P1[1] + 3 * u * t * t * P2[1] + t * t * t * P3[1]]); }
+    function y(x) { for (var i = 1; i < pts.length; i++) if (pts[i][0] >= x) { var a = pts[i - 1], b = pts[i], k = (x - a[0]) / ((b[0] - a[0]) || 1); return a[1] + (b[1] - a[1]) * k; } return pts[pts.length - 1][1]; }
+    function th(x) { return x <= 440 ? 200 : x >= 600 ? 140 : 200 - (x - 440) * 60 / 160; }
+    function line(x0, x1, dy, step) { var d = '', st = step || 16; for (var x = x0; x <= x1 + .1; x += st) d += (d ? 'L' : 'M') + f(x) + ' ' + f(y(x) + (typeof dy === 'function' ? dy(x) : dy)); return d; }
+    function back(x0, x1, dy, step) { var d = '', st = step || 16; for (var x = x1; x >= x0 - .1; x -= st) d += 'L' + f(x) + ' ' + f(y(x) + (typeof dy === 'function' ? dy(x) : dy)); return d; }
+    return { y: y, th: th, line: line, back: back };
+  })();
+  P.limbus = { y: LB.y, th: LB.th, limbX: 520 };
+  function limbusSection(o) {
+    o = o || {}; var g = '', i, x;
+    g += '<rect width="1600" height="900" fill="#f7f9fb"/>';
+    // tiền phòng
+    g += '<path d="' + LB.line(0, 1600, LB.th) + 'L1600 900L0 900Z" fill="url(#a-aq)"/>';
+    // mống mắt, thể mi, vùng bè, ống Schlemm
+    g += '<path d="M420 900 C430 850 450 812 490 800 C660 790 1000 806 1600 826 L1600 858 C1000 840 660 834 540 842 C500 850 480 878 476 900 Z" fill="url(#a-gIris)"/>';
+    g += '<path d="M490 800 C660 790 1000 806 1600 826" stroke="#8cbbe8" stroke-width="3" fill="none" opacity=".7"/>';
+    var ax = 455, ay = LB.y(455) + LB.th(455);
+    g += '<path d="M300 900 L362 ' + f(LB.y(362) + 200) + ' L452 ' + f(ay) + ' L448 806 C420 830 380 866 360 900 Z" fill="url(#a-cil)"/>';
+    // củng mạc + giác mạc (một khối, đổi màu ở vùng rìa)
+    g += '<path d="' + LB.line(0, 1600, 0) + LB.back(0, 1600, LB.th) + 'Z" fill="url(#a-limbGrad)"/>';
+    // lớp giác mạc: biểu mô, Bowman, lá nhu mô, Descemet, nội mô
+    g += '<path d="' + LB.line(560, 1600, 7) + '" stroke="#d3e3f0" stroke-width="13" fill="none"/>';
+    g += '<path d="' + LB.line(560, 1600, 14) + '" stroke="#b9cfe2" stroke-width="2" fill="none"/>';
+    g += '<g stroke="#d6e4ef" stroke-width="1.3" fill="none">'; for (i = 0; i < 8; i++) g += '<path d="' + LB.line(600 + (i % 3) * 40, 1600, 28 + i * 13) + '"/>'; g += '</g>';
+    g += '<path d="' + LB.line(560, 1600, function (x) { return LB.th(x) - 3; }) + '" stroke="#9db6cc" stroke-width="3" fill="none"/>';
+    g += '<g fill="#bdd0e2">'; for (x = 580; x < 1600; x += 24) g += '<ellipse cx="' + x + '" cy="' + f(LB.y(x) + LB.th(x) + 1) + '" rx="9" ry="3"/>'; g += '</g>';
+    // vân sợi củng mạc + kết mạc
+    g += '<g stroke="#e3e7ec" stroke-width="1.3" fill="none">'; for (i = 0; i < 8; i++) g += '<path d="' + LB.line(0, 470 - i * 12, 26 + i * 21) + '"/>'; g += '</g>';
+    g += '<path d="' + LB.line(0, 500, -6) + '" stroke="url(#a-conj)" stroke-width="15" fill="none" stroke-linecap="round"/>';
+    g += '<path d="' + LB.line(0, 486, -12) + '" stroke="#fbe3df" stroke-width="3" fill="none" stroke-linecap="round"/>';
+    g += '<path d="' + LB.line(540, 1600, -1) + '" stroke="#ffffff" stroke-width="4" fill="none"/>';
+    // vùng bè + ống Schlemm ở góc tiền phòng
+    g += '<path d="M' + (ax - 40) + ' ' + f(ay + 6) + ' L' + (ax + 20) + ' ' + f(ay - 8) + ' L' + (ax - 14) + ' ' + f(ay + 34) + ' Z" fill="#a77b62"/>';
+    g += '<ellipse cx="' + (ax - 34) + '" cy="' + f(ay - 22) + '" rx="24" ry="8" transform="rotate(-14 ' + (ax - 34) + ' ' + f(ay - 22) + ')" fill="#86a6cc" stroke="#3d5f8c" stroke-width="1.6"/>';
+    if (o.top) g += o.top;
+    return '<g class="a-limbus">' + g + '</g>';
+  }
+
+  /* ---------- 3 · Góc tiền phòng qua kính soi góc ---------- */
+  P.gonio = { c: [800, 1650], rTM: 1080, rSL: 1120, rSS: 1040 };
+  function gonio() {
+    var cx = 800, cy = 1650, g = '', i, rr = rnd(5);
+    g += '<rect x="0" y="0" width="1600" height="900" fill="#f4f6f8"/>';
+    g += '<circle cx="' + cx + '" cy="' + cy + '" r="1230" fill="#eef3f7"/>';
+    // giác mạc mặt sau (phía trên), đường Schwalbe
+    g += '<path d="' + ring(cx, cy, 1120, 1230, 200, 340) + '" fill="#e9f1f7"/>';
+    g += '<path d="' + arc(cx, cy, 1120, 200, 340) + '" stroke="#f9f2df" stroke-width="7" fill="none"/>';
+    // vùng bè (dải sắc tố)
+    g += '<path id="a-tm" d="' + ring(cx, cy, 1040, 1118, 200, 340) + '" fill="url(#a-gTM)"/>';
+    g += '<g stroke="#5a3b2c" stroke-width="1.2" opacity=".35">';
+    for (i = 0; i < 160; i++) { var a = 202 + i * .86, p0 = pol(cx, cy, 1044 + rr() * 8, a), p1 = pol(cx, cy, 1110 - rr() * 10, a + rr() * .5); g += '<line x1="' + f(p0[0]) + '" y1="' + f(p0[1]) + '" x2="' + f(p1[0]) + '" y2="' + f(p1[1]) + '"/>'; }
+    g += '</g>';
+    // cựa củng mạc + dải thể mi
+    g += '<path d="' + arc(cx, cy, 1036, 200, 340) + '" stroke="#f5f3ee" stroke-width="10" fill="none"/>';
+    g += '<path d="' + ring(cx, cy, 960, 1031, 200, 340) + '" fill="url(#a-gCB)"/>';
+    // chân mống mắt
+    g += '<path d="' + ring(cx, cy, 700, 962, 200, 340) + '" fill="url(#a-gIris)"/>';
+    g += '<g stroke="#9cc8ef" stroke-opacity=".25">';
+    for (i = 0; i < 90; i++) { var b = 202 + i * 1.53, q0 = pol(cx, cy, 760, b), q1 = pol(cx, cy, 958, b + (rr() - .5)); g += '<line x1="' + f(q0[0]) + '" y1="' + f(q0[1]) + '" x2="' + f(q1[0]) + '" y2="' + f(q1[1]) + '" stroke-width="' + f(1 + rr() * 2) + '"/>'; }
+    g += '</g>';
+    // viền kính soi góc
+    g += '<rect x="0" y="0" width="1600" height="900" fill="none" stroke="#dfe5ec" stroke-width="30"/>';
+    return '<g class="a-gonio">' + g + '</g>';
+  }
+
+  /* ---------- 4 · Răng hàm lớn cắt dọc (mặt cắt gần – xa) ---------- */
+  P.toothSection = { occl: [800, 205], chamber: [800, 380], mesialApex: [672, 812], distalApex: [930, 812], mesialOrif: [728, 452], distalOrif: [872, 452] };
+  var T_OUT = 'M612 300 C604 250 612 214 640 200 C664 190 686 206 702 224 C722 200 746 188 772 200 C788 207 796 214 800 220 C808 206 826 194 852 196 C876 198 894 214 900 226 C916 206 936 194 960 202 C990 214 998 250 990 300 C984 360 972 408 962 440 C958 520 950 620 946 700 C944 760 940 800 928 826 C918 846 900 842 896 820 C884 740 868 640 846 560 C832 532 816 528 800 528 C784 528 766 534 754 562 C734 640 718 740 704 820 C700 842 682 846 672 826 C660 800 654 760 652 700 C648 620 642 520 638 440 C628 408 616 360 612 300 Z';
+  var T_DEJ = 'M646 300 C642 262 650 240 668 232 C684 228 694 240 706 258 C724 238 748 230 770 238 C784 244 794 252 800 260 C808 248 826 236 850 236 C872 238 886 250 894 262 C908 244 928 234 948 240 C964 248 962 272 956 304 C952 352 946 392 940 432 L660 432 C652 392 648 352 646 300 Z';
+  var T_PULP = 'M712 360 C708 328 720 314 734 322 C746 330 754 346 764 350 C786 344 814 344 836 350 C846 346 854 330 866 322 C880 314 892 328 888 360 C886 392 876 420 866 446 C872 520 884 620 900 720 C906 760 914 790 930 814 L926 818 C906 796 894 764 886 722 C866 640 850 540 842 470 L758 470 C750 540 734 640 714 722 C706 764 694 796 674 818 L670 814 C686 790 694 760 700 720 C716 620 728 520 734 446 C724 420 714 392 712 360 Z';
+  function toothSection(o) {
+    o = o || {}; var g = '', rr = rnd(23), i, D = [64, -56];
+    var crest = 'M470 486 C520 470 586 462 636 470 C646 474 650 480 652 486 L948 486 C950 480 954 474 964 470 C1014 462 1080 470 1130 486';
+    g += '<ellipse cx="830" cy="872" rx="440" ry="22" fill="url(#a-shadow)"/>';
+    // mặt bên phải khối (xương vỏ + lợi)
+    g += '<path d="M1130 486 L' + (1130 + D[0]) + ' ' + (486 + D[1]) + ' L' + (1130 + D[0]) + ' ' + (800 + D[1]) + ' Q' + (1130 + D[0]) + ' ' + (850 + D[1]) + ' ' + (1100 + D[0]) + ' ' + (850 + D[1]) + ' L1100 850 Q1130 850 1130 820 Z" fill="#e5cf9f"/>';
+    g += '<path d="M1130 486 L' + (1130 + D[0]) + ' ' + (486 + D[1]) + ' L' + (1130 + D[0]) + ' ' + (560 + D[1]) + ' L1130 560 Z" fill="#e39391"/>';
+    // mặt trên: lợi phối cảnh
+    g += '<path d="M470 486 L' + (470 + D[0]) + ' ' + (486 + D[1]) + ' L' + (1130 + D[0]) + ' ' + (486 + D[1]) + ' L1130 486 Z" fill="url(#a-boneTop)"/>';
+    g += '<path d="M' + (480 + D[0]) + ' ' + (480 + D[1]) + ' L' + (1124 + D[0]) + ' ' + (480 + D[1]) + '" stroke="#fde0de" stroke-width="4" opacity=".8"/>';
+    // nửa sau thân răng (mặt ngoài) nhô lên khỏi lợi
+    g += '<clipPath id="a-tbk"><rect x="0" y="0" width="1600" height="' + (446) + '"/></clipPath>';
+    g += '<g clip-path="url(#a-tbk)"><path d="' + T_OUT + '" transform="translate(' + (D[0] * .55) + ' ' + (D[1] * .55) + ')" fill="url(#a-crown)" stroke="#c9ccc5" stroke-width="1.5"/></g>';
+    g += '<path d="M' + (620 + D[0] * .55) + ' ' + (440 + D[1] * .55) + ' C700 ' + (452 + D[1] * .55) + ' 900 ' + (452 + D[1] * .55) + ' ' + (980 + D[0] * .55) + ' ' + (440 + D[1] * .55) + '" stroke="#e7a3a1" stroke-width="10" fill="none" stroke-linecap="round" opacity=".9"/>';
+    // mặt cắt phía trước: xương ổ răng
+    g += '<path d="' + crest + ' L1130 820 Q1130 850 1100 850 L500 850 Q470 850 470 820 Z" fill="url(#a-bone)"/>';
+    g += '<g fill="#e8d4ab" opacity=".9">';
+    for (i = 0; i < 120; i++) { var x = 486 + rr() * 630, y = 520 + rr() * 320; if (x > 632 && x < 968 && (x < 748 || x > 852 || y < 600)) continue; g += '<ellipse cx="' + f(x) + '" cy="' + f(y) + '" rx="' + f(5 + rr() * 13) + '" ry="' + f(3 + rr() * 8) + '" transform="rotate(' + f(rr() * 180) + ' ' + f(x) + ' ' + f(y) + ')"/>'; }
+    g += '</g>';
+    g += '<path d="M470 820 L470 500 M1130 500 L1130 820 M500 850 L1100 850" stroke="url(#a-cort)" stroke-width="16" fill="none"/>';
+    g += '<path d="M760 590 C780 562 820 562 840 590" stroke="#f3e6cb" stroke-width="10" fill="none" stroke-linecap="round"/>';
+    // dây chằng quanh răng
+    g += '<path d="' + T_OUT + '" fill="none" stroke="#efbfb1" stroke-width="10" opacity=".8"/>';
+    // răng: ngà
+    g += '<path id="a-tooth" d="' + T_OUT + '" fill="url(#a-dent)" stroke="#d6bd8f" stroke-width="2"/>';
+    g += '<path d="M660 470 C664 560 672 660 682 760 M940 470 C936 560 928 660 918 760" stroke="#fff7e6" stroke-width="5" fill="none" opacity=".55" stroke-linecap="round"/>';
+    // men răng
+    g += '<path id="a-enamel" d="M612 300 C604 250 612 214 640 200 C664 190 686 206 702 224 C722 200 746 188 772 200 C788 207 796 214 800 220 C808 206 826 194 852 196 C876 198 894 214 900 226 C916 206 936 194 960 202 C990 214 998 250 990 300 C984 360 972 408 962 440 L940 432 C946 392 952 352 956 304 C962 272 964 248 948 240 C928 234 908 244 894 262 C886 250 872 238 850 236 C826 236 808 248 800 260 C794 252 784 244 770 238 C748 230 724 238 706 258 C694 240 684 228 668 232 C650 240 642 262 646 300 C648 352 652 392 660 432 L638 440 C628 408 616 360 612 300 Z" fill="url(#a-enam)" stroke="#c9cdc5" stroke-width="1.5"/>';
+    // tủy
+    if (!o.noPulp) { g += '<path id="a-pulp" d="' + T_PULP + '" fill="url(#a-pulp)"/>'; g += '<path d="M740 372 C770 360 830 360 860 372" stroke="#f7b0aa" stroke-width="4" fill="none" opacity=".7"/>'; }
+    if (o.mid) g += o.mid;
+    // lợi (mặt cắt): ôm cổ răng
+    g += '<path d="M470 486 C520 470 586 462 636 470 C650 478 654 500 646 528 C600 520 530 522 470 540 Z" fill="url(#a-ging)"/>';
+    g += '<path d="M1130 486 C1080 470 1014 462 964 470 C950 478 946 500 954 528 C1000 520 1070 522 1130 540 Z" fill="url(#a-ging)"/>';
+    g += '<path d="M478 482 C530 468 590 462 630 470" stroke="#fdd6d4" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M1122 482 C1070 468 1010 462 970 470" stroke="#fdd6d4" stroke-width="4" fill="none" stroke-linecap="round"/>';
+    // phản quang men
+    g += '<path d="M628 238 C640 214 660 204 678 208" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round"/>';
+    g += '<path d="M944 214 C964 222 978 238 980 264" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" opacity=".7"/>';
+    if (o.top) g += o.top;
+    return '<g class="a-toothSection">' + g + '</g>';
+  }
+
+  /* ---------- 5 · Răng hàm nhìn ngoài (cùi răng mài làm mão) ---------- */
+  P.toothCrown = { c: [800, 360] };
+  var CR_OUT = 'M600 470 C590 400 596 330 616 280 C632 244 662 226 694 232 C716 214 748 210 774 222 C790 212 812 210 828 220 C852 208 884 212 904 230 C938 224 968 244 984 282 C1004 330 1010 400 1000 470 C996 520 980 560 960 580 L640 580 C620 560 604 520 600 470 Z';
+  var CR_PREP = 'M650 560 C640 480 642 400 652 340 C660 300 684 282 714 280 L886 280 C916 282 940 300 948 340 C958 400 960 480 950 560 Z';
+  P.toothCrown.out = CR_OUT; P.toothCrown.prep = CR_PREP;
+  function toothCrown(o) {
+    o = o || {}; var g = '';
+    g += '<ellipse cx="800" cy="860" rx="440" ry="22" fill="url(#a-shadow)"/>';
+    // răng bên cạnh (mờ)
+    g += '<path d="M250 560 C236 470 250 350 300 300 C340 262 400 262 440 290 C480 262 540 270 560 330 C578 400 572 500 556 580 Z" fill="url(#a-crown)" opacity=".85"/>';
+    g += '<path d="M1044 580 C1028 500 1022 400 1040 330 C1060 270 1120 262 1160 290 C1200 262 1260 262 1300 300 C1350 350 1364 470 1350 560 Z" fill="url(#a-crown)" opacity=".85"/>';
+    // lợi + xương
+    g += '<path d="M150 600 C300 560 420 600 560 586 C620 580 640 600 660 610 C720 640 880 640 940 610 C960 600 980 580 1040 586 C1180 600 1300 560 1450 600 L1450 900 L150 900 Z" fill="url(#a-ging)"/>';
+    g += '<path d="M150 600 C300 560 420 600 560 586 C620 580 640 600 660 610 C720 640 880 640 940 610 C960 600 980 580 1040 586 C1180 600 1300 560 1450 600" stroke="#fbd3d1" stroke-width="6" fill="none"/>';
+    // cùi (bên dưới), mão nguyên (bên trên) — kịch bản làm mờ dần mão để lộ cùi
+    g += '<path id="a-prep" d="' + CR_PREP + '" fill="url(#a-prep)" stroke="#cdb07a" stroke-width="2"/>';
+    g += '<path id="a-prep-hl" d="M672 330 C676 304 692 292 716 290" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" opacity=".8"/>';
+    g += '<g id="a-crownFull"><path d="' + CR_OUT + '" fill="url(#a-crown)" stroke="#c9cdc6" stroke-width="2"/>' +
+      '<path d="M650 300 C664 262 690 246 716 248" stroke="#fff" stroke-width="9" fill="none" stroke-linecap="round" opacity=".95"/>' +
+      '<path d="M700 250 C740 300 760 320 800 316 C840 320 860 300 900 250" stroke="#d6d8d1" stroke-width="3" fill="none"/>' +
+      '<path d="M800 228 L800 316" stroke="#dcddd6" stroke-width="2"/></g>';
+    if (o.top) g += o.top;
+    return '<g class="a-toothCrown">' + g + '</g>';
+  }
+
+  var VIEWS = { eyeFront: eyeFront, eyeSection: eyeSection, limbus: limbusSection, gonio: gonio, toothSection: toothSection, toothCrown: toothCrown };
+  window.ANAT = {
+    defs: DEFS, P: P, pol: pol, arc: arc, ring: ring, f: f,
+    draw: function (view, o) { return (VIEWS[view] || eyeFront)(o); },
+    T_PULP: T_PULP, T_OUT: T_OUT, T_DEJ: T_DEJ
+  };
+})();

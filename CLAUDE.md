@@ -19,3 +19,22 @@ App tĩnh: `index.html` + `app.js` + `app.css`, dữ liệu `data/*.js` do `tool
 - Không đưa giá MANI → NPP, số liệu nội bộ, tài liệu `Confidential/` vào kho này (công khai). Giá dịch vụ trong app là giá công bố của Bộ Y tế.
 - Giao diện Style M (Aptos, navy `#2C4A5E`, steel `#5A84A6`, viền `#BCD4E6`, kem `#FBE9B7`), không emoji. Đổi file ⇒ tăng `VER` (app.js) + `?v=` (index.html) và `V` trong `sw.js` nếu đổi quy tắc lưu đệm.
 - Kiểm thử: `python3 -m http.server` ở gốc kho + Playwright (1440 px và 390 px), không lỗi console.
+
+- **Minh họa thủ thuật toàn màn hình (v2.0, 10/12/2026, người dùng yêu cầu — làm mẫu Phaco trước, chốt rồi mới nhân ra thủ thuật khác)**:
+  trang thủ thuật có kịch bản (`window.STORY_OF[id]`) mở đầu bằng trình phát `cine.js` (+ `cine.css`): trái = danh sách dụng cụ · thiết bị lấy NGUYÊN VĂN mục
+  "Thiết bị y tế" + "Thuốc" của quy trình Bộ Y tế (sáng lên theo bước đang làm, mờ khi đã dùng); giữa = hình giải phẫu biến đổi theo từng bước; dưới = các bước theo quy trình (6.1, 6.2…);
+  chú thích = câu chữ quy trình (chạy từ từ) + thẻ sản phẩm MANI (ảnh thật, mã, lý do chọn theo MMH Library). Phím ← → Space, nút toàn màn hình, tự dừng khi cuộn khỏi màn hình.
+  - `anat.js`: bộ hình giải phẫu NỔI dùng chung (vector, nét ở 4K; chỉ gradient, không filter nặng để máy quay phóng to mượt): `eyeFront`, `eyeSection` (bổ đôi, có cơ vận nhãn),
+    `limbus` (mặt cắt vùng rìa phóng to, 1 mm ≈ 250), `gonio`, `toothSection` (răng trong khối xương hàm 3D), `toothCrown`. Thủ thuật mới chỉ thêm lớp phủ (`under` / `top`), không vẽ lại giải phẫu.
+  - `inst.js`: dụng cụ KHÔNG phải MANI vẽ vector (biểu tượng cho danh sách + hình đầy đủ cho cảnh: phaco, I/A, chopper, cystotome, panh xé bao, kim bơm, chất nhầy, injector…).
+    Sản phẩm MANI LUÔN là ảnh thật (`img/p/`).
+  - `stories.js`: kịch bản — `kit` (dụng cụ theo quy trình; `mani` = sản phẩm MANI tương ứng), `steps[{label,no,q,use,mani,shots}]`, shot = `cam` [x,y,w,h] · `tools` (ảnh thật hoặc `inst`,
+    khung hình chính `kf` [t, x, y, hướng mũi, độ mờ]) · `fx` (draw / fade / attr / tf trên phần tử lớp phủ) · `inset` (khung mặt cắt phụ) · `reveal` (ảnh sản phẩm toàn khung).
+    Tua được chính xác (trạng thái mô = hiệu ứng các cảnh trước + cảnh hiện tại). Câu chữ: không viết kiểu quảng cáo ("Vì sao dao MANI" ⇒ "Công nghệ lưỡi dao MANI" — người dùng yêu cầu).
+  - Ảnh: `tools/assets.py <mmh-library>` (ảnh web) + `tools/assets_hd.py <thư mục pdfimages>` (ảnh gốc catalogue ≤ 2400 px, ghép lớp trong suốt smask, tự đo mũi dụng cụ) ⇒ `tools/img_meta.py` ⇒ `img/p/meta.js`.
+    Ảnh catalogue lấy bằng `pdfimages -png -f <trang> -l <trang>` từ catalogue dao MMH 11/2025, S0017, S0038, General Dental Catalog 2026 (không dùng `Confidential/`).
+  - Phaco v2.0.1 (10/12/2026, phản hồi người dùng): mi mắt + miếng dán mi + vành mi móc dưới bờ mi (lớp `lids` trong stories.js, mi tự nhiên = co theo trục ngang `LID_U0` / `LID_L0`);
+    chất nhầy = khối gel loang từ đầu kim (`ovdc`); xé bao = mép xé + vạt bao lật quay theo mép (`flp`) rồi gắp đĩa bao ra; IOL: càng ngoài đồng tử nét đứt (sau mống mắt), xích đạo túi bao `bag`,
+    khung mặt cắt dọc (`eyeSection` + `o.lens`) cho thấy TTT trong túi bao; khâu = kim cong 3/8 vòng xoay quanh tâm kim (`ndlR1` / `ndlR2`, kìm kẹp kim đổi tay), chỉ thả lỏng.
+    Dụng cụ vào tiền phòng khai `port: M | SP` ⇒ cine.js xoay thân quanh vết mổ (không đi lệch vết mổ phụ). Giới thiệu sản phẩm MANI (`hero`) đặt SAU cảnh dao / chỉ thao tác, 13 giây, chữ hiện từng dòng (người dùng chốt).
+  - Đã có: Phaco (QĐ 3517 số 185; gắn m9-191, 192, 193, 195, 196, 189, 190, 188, 197, 198, 199, 137). Giao diện tổng thể kiểu MMH Market Radar (trang bìa 2 nhánh, nhóm thủ thuật, trang sản phẩm điện ảnh) — chưa làm, chờ người dùng chốt Phaco.
