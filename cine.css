@@ -95,7 +95,7 @@
 .cine-steps li.on button{color:var(--ink)}
 .cine-steps li.on .cs-n{background:var(--acc);color:#fff}
 @media (max-width:900px){
-  .cine{grid-template-columns:1fr;grid-template-rows:auto auto;height:auto;min-height:0}
+  .cine{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto;height:auto;min-height:0}
   .cine-kit{border-right:0;border-bottom:1px solid var(--line)}
   .ck-top{display:none}
   .ck-list{display:flex;gap:6px;overflow-x:auto;padding:8px 10px}
@@ -120,3 +120,23 @@
 .cine-ttl b{display:block;font-size:clamp(16px,1.4vw,20px);font-weight:600;color:var(--ink)}
 .cine-host{margin:0 calc(50% - 50vw) 28px}
 @media (max-width:900px){.cine-ttl{display:none}}
+
+/* v2.0.1 — giới thiệu sản phẩm MANI sau bước thao tác (giữ lâu, chữ hiện từng dòng) */
+.cine-reveal:has(.cr-hero){background:rgba(255,255,255,.93)}
+.cr-hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,64px);align-items:center;width:min(1180px,92%);padding-bottom:6vh}
+.crh-t{min-width:0}
+.crh-pic{position:relative;min-width:0;display:grid;place-items:center;min-height:clamp(220px,52vh,560px)}
+.crh-main{max-width:100%;max-height:clamp(220px,52vh,560px);object-fit:contain;filter:drop-shadow(0 26px 30px rgba(14,23,36,.2));animation:crhIn 1.4s cubic-bezier(.2,.8,.2,1) both}
+.crh-2{position:absolute;right:0;bottom:2%;width:46%;max-height:24%;object-fit:contain;filter:drop-shadow(0 12px 16px rgba(14,23,36,.16));animation:crin 1s 1.2s both}
+.crh-k{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--sub);font-weight:600;animation:crin .8s .3s both}
+.cr-hero h4{margin:8px 0 4px;font-size:clamp(26px,3vw,40px);line-height:1.12;font-weight:700;color:#0e1724;animation:crin .9s .5s both}
+.crh-s{margin:0 0 18px;color:var(--sub);font-size:15px;animation:crin .9s .8s both}
+.cr-hero ul{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.cr-hero li{position:relative;padding-left:18px;font-size:clamp(15px,1.25vw,18px);line-height:1.5;color:#1d2a3a;animation:crin .9s calc(1.6s + var(--i)*1.7s) both}
+.cr-hero li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;background:#FDDD04;border:1px solid #c9ad00}
+.crh-c{margin:18px 0 0;font-size:13.5px;color:var(--sub);animation:crin .9s calc(1.6s + var(--i)*1.7s) both}
+.crh-a{display:inline-block;margin-top:16px;font-size:14px;font-weight:600;color:#2C4A5E;border-bottom:1px solid #BCD4E6;animation:crin .9s 6s both}
+.heroing .cine-cap,.heroing .cine-inset{opacity:0;pointer-events:none;transition:opacity .4s}
+@keyframes crhIn{from{opacity:0;transform:translateX(-40px) scale(.96)}to{opacity:1;transform:none}}
+@media (max-width:900px){.cine-reveal:has(.cr-hero){overflow-y:auto;place-items:start center}.cr-hero{grid-template-columns:minmax(0,1fr);gap:10px;padding:12px 0 18px;width:92%}.crh-t{min-width:0}.crh-pic{min-height:0}.crh-main{max-height:22vh}.crh-2{display:none}.cr-hero h4{font-size:22px}.cr-hero li{font-size:13.5px}.crh-s{margin-bottom:8px}}
+@media (prefers-reduced-motion:reduce){.cr-hero *{animation:none!important}}

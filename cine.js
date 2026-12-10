@@ -53,6 +53,13 @@
     if (!k) { T.node.setAttribute('opacity', 0); return; }
     var x = k[1], y = k[2], a = k[3], o = k[4] == null ? 1 : k[4];
     if (T.spec.spin) { x += Math.sin(time / 23) * .8; y += Math.cos(time / 19) * .8; }
+    // dụng cụ đi qua vết mổ: thân luôn xoay quanh vết mổ (điểm tựa), không đi lệch khỏi đường rạch
+    if (T.spec.port) {
+      var P0 = T.spec.port, C0 = T.spec.portC || [800, 470];
+      var rP = Math.hypot(P0[0] - C0[0], P0[1] - C0[1]), rT = Math.hypot(x - C0[0], y - C0[1]), dd = Math.hypot(x - P0[0], y - P0[1]);
+      var w = clamp((rP - rT) / 18, 0, 1) * clamp((dd - 4) / 14, 0, 1);
+      if (w > 0) { var pa = Math.atan2(y - P0[1], x - P0[0]) * 180 / Math.PI, da = ((pa - a) % 360 + 540) % 360 - 180; a += da * w; }
+    }
     if (T.spec.wiggle) a += Math.sin(time / 120) * T.spec.wiggle;
     T.node.setAttribute('opacity', o);
     T.node.setAttribute('transform', 'translate(' + x.toFixed(2) + ' ' + y.toFixed(2) + ') rotate(' + (a - T.nat).toFixed(2) + ') translate(' + (-T.tip[0]).toFixed(2) + ' ' + (-T.tip[1]).toFixed(2) + ')');
@@ -132,7 +139,7 @@
     var cur = -1, t0 = 0, tShot = 0, playing = !RM, raf = 0, camFrom = null, lastStep = -1;
     function camOf(i) { for (var j = i; j >= 0; j--) if (shots[j].cam) return shots[j].cam; return [0, 0, 1600, 900]; }
     function viewOf(i) { for (var j = i; j >= 0; j--) if (shots[j].view) return shots[j].view; return Object.keys(S.views)[0]; }
-    function durOf(sh) { return RM ? 900 : (sh.dur || 4200); }
+    function durOf(sh) { return RM ? 900 : Math.round((sh.dur || 4200) * (sh.hero || sh.reveal ? 1 : (S.pace || 1))); }
     function words(s) { return esc(s).split(/(\s+)/).map(function (w, i) { return /^\s+$/.test(w) ? w : '<span style="--d:' + (i * 18) + 'ms">' + w + '</span>'; }).join(''); }
 
     function allFx(fn) { shots.forEach(function (sh, i) { (sh.fx || []).forEach(function (fx) { fn(fx, i); }); }); }
@@ -169,9 +176,15 @@
       if (sh.inset) { inset.hidden = false; Object.keys(IVL).forEach(function (v) { IVL[v].style.opacity = v === sh.inset.view ? 1 : 0; }); isvg.setAttribute('viewBox', sh.inset.cam.join(' ')); inset.querySelector('.ci-l').textContent = sh.inset.label || ''; }
       else inset.hidden = true;
       // giới thiệu sản phẩm toàn khung
-      if (sh.reveal) { revealEl.hidden = false; revealEl.innerHTML = '<div class="cr-in">' + sh.reveal.map(function (r, j) { return '<figure style="--i:' + j + '"><img src="img/p/' + r.img + '.webp" alt=""><figcaption><b>' + esc(r.n) + '</b>' + (r.d ? '<small>' + esc(r.d) + '</small>' : '') + '</figcaption></figure>'; }).join('') + '</div>'; }
+      if (sh.hero) {
+        var H = sh.hero; revealEl.hidden = false;
+        revealEl.innerHTML = '<div class="cr-hero"><div class="crh-pic"><img class="crh-main" src="img/p/' + H.img + '.webp" alt="">' + (H.img2 ? '<img class="crh-2" src="img/p/' + H.img2 + '.webp" alt="">' : '') + '</div>' +
+          '<div class="crh-t"><div class="crh-k">Sản phẩm MANI ở bước này</div><h4>' + esc(H.n) + '</h4>' + (H.sub ? '<p class="crh-s">' + esc(H.sub) + '</p>' : '') +
+          '<ul>' + (H.pts || []).map(function (t, j) { return '<li style="--i:' + j + '">' + esc(t) + '</li>'; }).join('') + '</ul>' + (H.code ? '<p class="crh-c" style="--i:' + (H.pts || []).length + '">' + esc(H.code) + '</p>' : '') +
+          (H.g ? '<a class="crh-a" href="#/' + S.ck + '/sp/' + H.g + '">Xem nhóm sản phẩm</a>' : '') + '</div></div>';
+      } else if (sh.reveal) { revealEl.hidden = false; revealEl.innerHTML = '<div class="cr-in">' + sh.reveal.map(function (r, j) { return '<figure style="--i:' + j + '"><img src="img/p/' + r.img + '.webp" alt=""><figcaption><b>' + esc(r.n) + '</b>' + (r.d ? '<small>' + esc(r.d) + '</small>' : '') + '</figcaption></figure>'; }).join('') + '</div>'; }
       else { revealEl.hidden = true; revealEl.innerHTML = ''; }
-      root.classList.toggle('revealing', !!sh.reveal);
+      root.classList.toggle('revealing', !!sh.reveal); root.classList.toggle('heroing', !!sh.hero);
       frame(performance.now());
     }
     var camNow = [0, 0, 1600, 900];

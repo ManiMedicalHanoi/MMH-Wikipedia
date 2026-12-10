@@ -33,4 +33,8 @@ App tĩnh: `index.html` + `app.js` + `app.css`, dữ liệu `data/*.js` do `tool
     Tua được chính xác (trạng thái mô = hiệu ứng các cảnh trước + cảnh hiện tại). Câu chữ: không viết kiểu quảng cáo ("Vì sao dao MANI" ⇒ "Công nghệ lưỡi dao MANI" — người dùng yêu cầu).
   - Ảnh: `tools/assets.py <mmh-library>` (ảnh web) + `tools/assets_hd.py <thư mục pdfimages>` (ảnh gốc catalogue ≤ 2400 px, ghép lớp trong suốt smask, tự đo mũi dụng cụ) ⇒ `tools/img_meta.py` ⇒ `img/p/meta.js`.
     Ảnh catalogue lấy bằng `pdfimages -png -f <trang> -l <trang>` từ catalogue dao MMH 11/2025, S0017, S0038, General Dental Catalog 2026 (không dùng `Confidential/`).
+  - Phaco v2.0.1 (10/12/2026, phản hồi người dùng): mi mắt + miếng dán mi + vành mi móc dưới bờ mi (lớp `lids` trong stories.js, mi tự nhiên = co theo trục ngang `LID_U0` / `LID_L0`);
+    chất nhầy = khối gel loang từ đầu kim (`ovdc`); xé bao = mép xé + vạt bao lật quay theo mép (`flp`) rồi gắp đĩa bao ra; IOL: càng ngoài đồng tử nét đứt (sau mống mắt), xích đạo túi bao `bag`,
+    khung mặt cắt dọc (`eyeSection` + `o.lens`) cho thấy TTT trong túi bao; khâu = kim cong 3/8 vòng xoay quanh tâm kim (`ndlR1` / `ndlR2`, kìm kẹp kim đổi tay), chỉ thả lỏng.
+    Dụng cụ vào tiền phòng khai `port: M | SP` ⇒ cine.js xoay thân quanh vết mổ (không đi lệch vết mổ phụ). Giới thiệu sản phẩm MANI (`hero`) đặt SAU cảnh dao / chỉ thao tác, 13 giây, chữ hiện từng dòng (người dùng chốt).
   - Đã có: Phaco (QĐ 3517 số 185; gắn m9-191, 192, 193, 195, 196, 189, 190, 188, 197, 198, 199, 137). Giao diện tổng thể kiểu MMH Market Radar (trang bìa 2 nhánh, nhóm thủ thuật, trang sản phẩm điện ảnh) — chưa làm, chờ người dùng chốt Phaco.

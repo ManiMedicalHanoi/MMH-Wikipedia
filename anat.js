@@ -161,6 +161,7 @@
     g += '<ellipse cx="656" cy="450" rx="52" ry="108" fill="none" stroke="#cbbb8e" stroke-width="2.2"/>';
     g += '<ellipse cx="660" cy="456" rx="30" ry="70" fill="#efe2bd" opacity=".5"/>';
     g += '<ellipse cx="640" cy="404" rx="14" ry="40" fill="#fff" opacity=".8"/>';
+    if (o.lens) g += o.lens; // lớp thay thủy tinh thể (túi bao, TTT nhân tạo) — nằm dưới mống mắt
     // mống mắt (có độ dày, bóng)
     g += '<path d="M609 296 C616 322 624 350 632 382 L622 386 C612 354 603 326 597 300 Z" fill="url(#a-gIris)"/><path d="M609 296 C616 322 624 350 632 382" stroke="#7fb4e4" stroke-width="2" fill="none" opacity=".7"/>';
     g += '<path d="M609 604 C616 578 624 550 632 518 L622 514 C612 546 603 574 597 600 Z" fill="url(#a-gIris)"/><path d="M609 604 C616 578 624 550 632 518" stroke="#7fb4e4" stroke-width="2" fill="none" opacity=".7"/>';
