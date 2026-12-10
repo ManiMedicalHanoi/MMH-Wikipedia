@@ -32,8 +32,8 @@ body[data-ck=""] .nav{visibility:hidden}
 .top .wrap{display:flex;align-items:center;gap:18px;height:var(--bar-h)}
 .brand{display:flex;align-items:center;gap:10px;color:var(--navy);font-weight:700;letter-spacing:.04em;white-space:nowrap}
 .brand:hover{text-decoration:none}
-.logo{background:var(--yel);border-radius:6px;padding:5px 7px;display:flex}
-.logo img{height:16px;display:block}
+.logo{border-radius:5px;overflow:hidden;display:flex;flex:none}
+.logo img{height:28px;width:auto;display:block}
 .brand small{display:block;font-weight:500;letter-spacing:0;color:var(--mute);font-size:12px;margin-top:-2px}
 .nav{display:flex;gap:2px;margin-left:8px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
 .nav::-webkit-scrollbar{display:none}
