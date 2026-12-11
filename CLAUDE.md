@@ -46,3 +46,6 @@ App tĩnh: `index.html` + `app.js` + `app.css`, dữ liệu `data/*.js` do `tool
   v2.2 (11/12/2026, phản hồi người dùng: kìm mờ, vạt màng xanh lạ, phải bóc từ từ): kìm vi phẫu trong cảnh bóc = ảnh thật catalogue S0038 (VN) trang 2, đầu kìm mở / đóng (`img/p/kv-open`, `kv-shut`, dựng bằng `tools/assets_kv.py`, gần 1:1 nên nét),
   hai ảnh chồng tại cùng điểm kẹp, đổi qua lại theo độ mở ngàm. Bóc màng = mô hình `peelFx` trong stories-erm.js: mép bóc cong tiến dần (cắt vùng màng còn lại bằng `#a-ermFront`), phần đã tách gấp ngược trong mờ về phía ngàm,
   kẹp → kéo → nhả, kẹp lại → kéo → rời hẳn ⇒ nắm màng trong ngàm ⇒ rút ra ngoài qua cannula (màng không ở lại trong mắt). cine.js có thêm fx `k: 'fn'` (hàm tự vẽ theo tiến độ, tua chính xác).
+  v2.3 (11/12/2026, người dùng: kìm di chuyển bị giật): vị trí kìm + mép bóc tính từ MỘT dòng thời gian cho cả 6 cảnh bóc (nội suy bậc ba đơn điệu, `stG` trong stories-erm.js; dụng cụ khai `at(p)` thay `kf`),
+  không lấy mẫu kf dày (mỗi đoạn kf tự tăng tốc / hãm ⇒ giật). Bóng đổ SVG (`#a-tool`) trên ảnh / dụng cụ rất lớn làm chậm khung hình ×3 ⇒ kìm ảnh thật + đèn nội nhãn ở đáy mắt `shadow: false`;
+  dụng cụ trong suốt được ẩn hẳn (`display: none`). Video: dựng theo đồng hồ ảo của Playwright (`clock.install` + `pauseAt`, mỗi khung 1/30 s, hiệu ứng CSS đặt `currentTime`) — không dùng `recordVideo` (rơi khung).

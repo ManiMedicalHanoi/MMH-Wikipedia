@@ -109,19 +109,8 @@
     return '<g opacity="' + (st.so == null ? 1 : st.so).toFixed(3) + '">' + g + '</g>';
   }
   // khung trạng thái mỗi cảnh: [t, F mép bóc, vạt (u, v), kìm (u, v), ngàm mở 0..1, kìm hiện 0..1, vạt hiện 0..1]
-  function stAt(K, q) {
-    var i = 1; while (i < K.length - 1 && q > K[i][0]) i++;
-    var a = K[i - 1], b = K[i], t = Math.max(0, Math.min(1, (q - a[0]) / ((b[0] - a[0]) || 1))); t = t * t * (3 - 2 * t);
-    function L(j) { return a[j] + (b[j] - a[j]) * t; }
-    return { F: L(1), su: L(2), sv: L(3), tu: L(4), tv: L(5), jaw: L(6), vis: L(7), so: L(8) };
-  }
-  function peelFx(K) { return [{ id: 'a-ermFront', k: 'fn', lin: true, fn: function (el, q) { el.setAttribute('d', clipD(stAt(K, q))); } },
-    { id: 'sheet', k: 'fn', lin: true, fn: function (el, q) { el.innerHTML = sheetSvg(stAt(K, q)); } }]; }
-  function kvTools(K) { // ảnh thật đầu kìm MANI: đổi ảnh đóng / mở tại cùng điểm kẹp (ống thân kìm tịnh tiến, đầu kìm đứng yên)
-    var o = [], c = [];
-    for (var i = 0; i <= 48; i++) { var q = i / 48, s = stAt(K, q), p = W(s.tu, s.tv); o.push([q, p[0], p[1], PA, s.vis * s.jaw]); c.push([q, p[0], p[1], PA, s.vis * (1 - s.jaw)]); }
-    return [{ img: 'kv-shut', w: 1132, kf: c }, { img: 'kv-open', w: 1132, kf: o }];
-  }
+  // Một dòng thời gian liền cho cả 6 cảnh bóc: nội suy bậc ba đơn điệu (Fritsch–Carlson) ⇒ kìm đi liền, không khựng ở từng điểm mốc
+  // hay ở chỗ chuyển cảnh; đoạn đứng yên (mở / kẹp ngàm) vẫn đứng yên tuyệt đối.
   var u0 = -R0;
   var K1 = [[0, FS - 30, u0 - 60, -10, u0 - 560, -10, 0, 0, 0], [.25, FS - 30, u0 - 60, -10, u0 - 70, -10, 0, 1, 0], [.42, FS - 30, u0 + 8, -10, u0 + 8, -10, 1, 1, 0], [.56, FS - 30, u0 + 8, -10, u0 + 8, -10, 0, 1, 0],
     [.6, FS, u0 + 8, -10, u0 + 8, -10, 0, 1, 1], [1, u0 + 26, u0 + 60, -8, u0 + 60, -8, 0, 1, 1]];
@@ -130,6 +119,50 @@
   var K4 = [[0, u0 + 108, u0 + 140, 30, u0 + 140, 30, 0, 1, 1], [1, R1 - 34, u0 + 300, 46, u0 + 300, 46, 0, 1, 1]];
   var K5 = [[0, R1 - 34, u0 + 300, 46, u0 + 300, 46, 0, 1, 1], [.75, R1 + 40, R1 + 110, 40, R1 + 110, 40, 0, 1, 1], [1, R1 + 40, R1 + 110, 40, R1 + 110, 40, 0, 1, 1]];
   var K6 = [[0, R1 + 40, R1 + 110, 40, R1 + 110, 40, 0, 1, 1], [.75, R1 + 40, -380, 10, -380, 10, 0, 1, 1], [.9, R1 + 40, -560, 0, -560, 0, 0, 0, 0], [1, R1 + 40, -560, 0, -560, 0, 0, 0, 0]];
+  var PEEL = [[K1, 9000], [K2, 7000], [K3, 6200], [K4, 7600], [K5, 6600], [K6, 5600]], PX = [], PY = [], POFF = [];
+  (function () {
+    var t0 = 0;
+    PEEL.forEach(function (kd, i) {
+      POFF.push(t0);
+      kd[0].forEach(function (r, k) { if (i > 0 && k === 0) return; PX.push(t0 + r[0] * kd[1]); PY.push(r.slice(1)); });
+      t0 += kd[1];
+    });
+  })();
+  var PM = (function () { // tiếp tuyến từng kênh
+    var n = PX.length, nc = PY[0].length, M = [];
+    for (var j = 0; j < nc; j++) {
+      var d = [], m = [];
+      for (var k = 0; k < n - 1; k++) d.push((PY[k + 1][j] - PY[k][j]) / (PX[k + 1] - PX[k]));
+      for (k = 0; k < n; k++) {
+        if (k === 0) m.push(d[0]); else if (k === n - 1) m.push(d[n - 2]);
+        else m.push(d[k - 1] * d[k] <= 0 ? 0 : (d[k - 1] + d[k]) / 2);
+      }
+      for (k = 0; k < n - 1; k++) {
+        if (d[k] === 0) { m[k] = 0; m[k + 1] = 0; continue; }
+        var a = m[k] / d[k], b = m[k + 1] / d[k], h = a * a + b * b;
+        if (h > 9) { var t = 3 / Math.sqrt(h); m[k] = t * a * d[k]; m[k + 1] = t * b * d[k]; }
+      }
+      m[0] = 0; m[n - 1] = 0; // bắt đầu / kết thúc êm
+      M.push(m);
+    }
+    return M;
+  })();
+  function stG(t) {
+    var n = PX.length; if (t <= PX[0]) t = PX[0]; if (t >= PX[n - 1]) t = PX[n - 1];
+    var k = 0; while (k < n - 2 && t > PX[k + 1]) k++;
+    var h = PX[k + 1] - PX[k], u = (t - PX[k]) / h, u2 = u * u, u3 = u2 * u;
+    var h00 = 2 * u3 - 3 * u2 + 1, h10 = u3 - 2 * u2 + u, h01 = -2 * u3 + 3 * u2, h11 = u3 - u2;
+    function L(j) { return h00 * PY[k][j] + h10 * h * PM[j][k] + h01 * PY[k + 1][j] + h11 * h * PM[j][k + 1]; }
+    var jaw = Math.max(0, Math.min(1, L(5))), vis = Math.max(0, Math.min(1, L(6))), so = Math.max(0, Math.min(1, L(7)));
+    return { F: L(0), su: L(1), sv: L(2), tu: L(3), tv: L(4), jaw: jaw, vis: vis, so: so };
+  }
+  function stAt(i, q) { return stG(POFF[i] + q * PEEL[i][1]); }
+  function peelFx(i) { return [{ id: 'a-ermFront', k: 'fn', lin: true, fn: function (el, q) { el.setAttribute('d', clipD(stAt(i, q))); } },
+    { id: 'sheet', k: 'fn', lin: true, fn: function (el, q) { el.innerHTML = sheetSvg(stAt(i, q)); } }]; }
+  function kvTools(i) { // ảnh thật đầu kìm MANI: đổi ảnh đóng / mở tại cùng điểm kẹp; vị trí tính thẳng từ dòng thời gian (không lấy mẫu)
+    function at(open) { return function (q) { var s = stAt(i, q), p = W(s.tu, s.tv); return [q, p[0], p[1], PA, s.vis * (open ? s.jaw : 1 - s.jaw)]; }; }
+    return [{ img: 'kv-shut', w: 1132, shadow: false, at: at(0) }, { img: 'kv-open', w: 1132, shadow: false, at: at(1) }];
+  }
   var sheet = '<g id="sheet"></g>';
   var dye = '<g id="dyeG"><circle id="dyeC" cx="' + (FV[0] - 40) + '" cy="' + (FV[1] - 36) + '" r="0" fill="#2f63c9" opacity="0"/></g>';
   var funLab = '<g id="flab" opacity="0">' + label(FD.disc[0] + 50, FD.disc[1] + 96, 'Gai thị', { c: '#ffffff', h: '#3a1408' }) +
@@ -226,7 +259,7 @@
             fx: [{ id: 'flab', k: 'fade', t: [.1, .3] }] },
           { cam: [360, 170, 880, 495], dur: 7400, toolClip: [800, 450, 405], cap: 'Bơm thuốc nhuộm màng lên vùng hoàng điểm; màng bắt màu, tách biệt rõ với võng mạc.',
             tools: [{ inst: 'dyecan', w: 2000, kf: [[0, 300, 110, PA, 0], [.18, 560, 270, PA, 1], [.3, 700, 380, PA, 1], [.62, 708, 386, PA, 1], [.82, 560, 270, PA, 1], [1, 300, 110, PA, 0]] },
-                    { inst: 'lightpipe', w: 2000, kf: [[0, 1300, 60, 145, 0], [.15, 1080, 240, 145, 1], [1, 1050, 262, 145, 1]] }],
+                    { inst: 'lightpipe', w: 2000, shadow: false, kf: [[0, 1300, 60, 145, 0], [.15, 1080, 240, 145, 1], [1, 1050, 262, 145, 1]] }],
             fx: [{ id: 'flab', k: 'fade', from: 1, to: 0, t: [0, .12] }, { id: 'dyeC', k: 'fade', from: 0, to: .55, t: [.3, .42] }, { id: 'dyeC', k: 'attr', attr: 'r', from: 0, to: 190, t: [.3, .7] }, { id: 'dyeG', k: 'fade', from: 1, to: 0, t: [.66, .95] },
               { id: 'a-ermS', k: 'fade', from: 0, to: .42, t: [.45, .9] }] }
         ] },
@@ -235,25 +268,25 @@
         mani: { g: 'kvp', img: 't-forceps', n: 'Kìm vi phẫu MANI · dạng đầu tròn / vuông', code: 'MRD25A28 · MSQ25A28 · MRD27A28 · MSQ27A28 …' },
         shots: [
           { cam: [450, 230, 600, 338], dur: 9000, toolClip: [800, 450, 405], cap: 'Tạo vạt: đưa kìm vào khi đầu kìm đóng, mở ngàm sát mép màng rồi kẹp nhẹ, nâng mép màng lên thành một vạt nhỏ.',
-            tools: kvTools(K1).concat([{ inst: 'lightpipe', w: 2000, kf: [[0, 1040, 300, 148, 1], [1, 1030, 320, 150, 1]] }]), fx: peelFx(K1) },
+            tools: kvTools(0).concat([{ inst: 'lightpipe', w: 2000, shadow: false, kf: [[0, 1040, 300, 148, 1], [1, 1030, 320, 150, 1]] }]), fx: peelFx(0) },
           { cam: [430, 220, 640, 360], dur: 7000, toolClip: [800, 450, 405], cap: 'Kéo vạt theo hướng song song với bề mặt võng mạc: màng tách dần, phần đã tách gấp ngược về phía ngàm kìm.',
             inset: { view: 'macula', cam: [140, 190, 1320, 742], label: 'Mặt cắt hoàng điểm · màng được bóc khỏi bề mặt võng mạc' },
-            tools: kvTools(K2).concat([{ inst: 'lightpipe', w: 2000, kf: [[0, 1040, 300, 148, 1], [1, 1030, 320, 150, 1]] }]), fx: peelFx(K2).concat([{ id: 'a-fvT', k: 'fade', from: 1, to: .65 }, { id: 'a-fvN', k: 'fade', from: 0, to: .35 },
+            tools: kvTools(1).concat([{ inst: 'lightpipe', w: 2000, shadow: false, kf: [[0, 1040, 300, 148, 1], [1, 1030, 320, 150, 1]] }]), fx: peelFx(1).concat([{ id: 'a-fvT', k: 'fade', from: 1, to: .65 }, { id: 'a-fvN', k: 'fade', from: 0, to: .35 },
               { id: 'a-ermL', k: 'tf', inset: true, from: [0, 0, 0, 1, 1], to: [0, -40, 0, 1, 1], c: [800, 400] }, { id: 'a-ermArr', k: 'fade', inset: true, from: 1, to: 0, t: [0, .4] }, { id: 'mlab', k: 'fade', inset: true, from: 1, to: 0, t: [0, .3] }]) },
           { cam: [430, 220, 640, 360], dur: 6200, toolClip: [800, 450, 405], cap: 'Nhả vạt, đưa kìm lại gần mép bóc rồi kẹp lại: kẹp sát mép bóc giúp lực kéo nhỏ, không kéo rách võng mạc.',
             inset: { view: 'macula', cam: [140, 190, 1320, 742], label: 'Mặt cắt hoàng điểm · màng được bóc khỏi bề mặt võng mạc' },
-            tools: kvTools(K3).concat([{ inst: 'lightpipe', w: 2000, kf: [[0, 1040, 300, 148, 1], [1, 1030, 320, 150, 1]] }]), fx: peelFx(K3) },
+            tools: kvTools(2).concat([{ inst: 'lightpipe', w: 2000, shadow: false, kf: [[0, 1040, 300, 148, 1], [1, 1030, 320, 150, 1]] }]), fx: peelFx(2) },
           { cam: [430, 220, 640, 360], dur: 7600, toolClip: [800, 450, 405], cap: 'Tiếp tục kéo: mép bóc đi qua hoàng điểm, mạch máu quanh hoàng điểm bớt ngoằn ngoèo khi hết co kéo.',
             inset: { view: 'macula', cam: [140, 190, 1320, 742], label: 'Mặt cắt hoàng điểm · màng được bóc khỏi bề mặt võng mạc' },
-            tools: kvTools(K4).concat([{ inst: 'lightpipe', w: 2000, kf: [[0, 1040, 300, 148, 1], [1, 1030, 320, 150, 1]] }]), fx: peelFx(K4).concat([{ id: 'a-fvT', k: 'fade', from: .65, to: .25 }, { id: 'a-fvN', k: 'fade', from: .35, to: .75 },
+            tools: kvTools(3).concat([{ inst: 'lightpipe', w: 2000, shadow: false, kf: [[0, 1040, 300, 148, 1], [1, 1030, 320, 150, 1]] }]), fx: peelFx(3).concat([{ id: 'a-fvT', k: 'fade', from: .65, to: .25 }, { id: 'a-fvN', k: 'fade', from: .35, to: .75 },
               { id: 'a-ermL', k: 'tf', inset: true, from: [0, -40, 0, 1, 1], to: [0, -100, 0, 1, 1], c: [800, 400] }, { id: 'a-retE', k: 'fade', inset: true, from: 1, to: .4 }, { id: 'a-retN', k: 'fade', inset: true, from: 0, to: .6 }]) },
           { cam: [430, 220, 640, 360], dur: 6600, toolClip: [800, 450, 405], cap: 'Bóc hết đến bờ bên kia: màng rời hẳn khỏi võng mạc, dồn thành một nắm trong ngàm kìm. Bề mặt hoàng điểm sạch màng.',
             inset: { view: 'macula', cam: [140, 190, 1320, 742], label: 'Mặt cắt hoàng điểm · màng được bóc khỏi bề mặt võng mạc' },
-            tools: kvTools(K5).concat([{ inst: 'lightpipe', w: 2000, kf: [[0, 1040, 300, 148, 1], [1, 1030, 320, 150, 1]] }]), fx: peelFx(K5).concat([{ id: 'a-fvT', k: 'fade', from: .25, to: 0 }, { id: 'a-fvN', k: 'fade', from: .75, to: 1 },
+            tools: kvTools(4).concat([{ inst: 'lightpipe', w: 2000, shadow: false, kf: [[0, 1040, 300, 148, 1], [1, 1030, 320, 150, 1]] }]), fx: peelFx(4).concat([{ id: 'a-fvT', k: 'fade', from: .25, to: 0 }, { id: 'a-fvN', k: 'fade', from: .75, to: 1 },
               { id: 'a-ermL', k: 'tf', inset: true, from: [0, -100, 0, 1, 1], to: [0, -170, 0, 1, 1], c: [800, 400], t: [0, .7] }, { id: 'a-ermL', k: 'fade', inset: true, from: 1, to: 0, t: [.55, .8] },
               { id: 'a-retE', k: 'fade', inset: true, from: .4, to: 0 }, { id: 'a-retN', k: 'fade', inset: true, from: .6, to: 1 }, { id: 'mlab2', k: 'fade', inset: true, t: [.7, .95] }]) },
           { cam: [360, 170, 880, 495], dur: 5600, toolClip: [800, 450, 405], cap: 'Màng không ở lại trong mắt: kìm giữ chặt nắm màng, đóng đầu kìm và rút ra ngoài qua cannula.',
-            tools: kvTools(K6).concat([{ inst: 'lightpipe', w: 2000, kf: [[0, 1030, 320, 150, 1], [1, 1050, 280, 146, 1]] }]), fx: peelFx(K6) },
+            tools: kvTools(5).concat([{ inst: 'lightpipe', w: 2000, shadow: false, kf: [[0, 1030, 320, 150, 1], [1, 1050, 280, 146, 1]] }]), fx: peelFx(5) },
           { cam: [360, 170, 880, 495], dur: 13500, drift: false, hero: { img: 'p-forceps-side', img2: 'forceps-tips', g: 'kvp', n: 'Kìm vi phẫu MANI', sub: 'Kẹp bóc màng nội nhãn trong quy trình',
             pts: ['Đầu kìm đóng mở nhờ chuyển động tịnh tiến của thân kìm, nên luôn giữ ổn định trên trục, giúp kẹp màng chính xác tại vị trí mục tiêu.', 'Ống gia cố giúp dụng cụ 25G/27G đạt độ cứng tương đương mức 23G.', 'Ba dạng đầu kìm: tròn, vuông, ILM (bóc màng giới hạn trong); nút trượt điều chỉnh chiều dài phần thân kìm lộ ra.'],
             code: 'Tay cầm bản rộng, thân kìm 28 mm (mắt có trục nhãn cầu bình thường) · tay cầm mảnh, thân kìm 33 mm (mắt có trục nhãn cầu dài) · 25G · 27G · 5 cái/hộp' } }
