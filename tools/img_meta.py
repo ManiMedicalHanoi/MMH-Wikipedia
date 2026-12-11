@@ -4,6 +4,8 @@ from PIL import Image
 import numpy as np
 D = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'img', 'p')
 hd = json.load(open(os.path.join(D, '_hd.json'))) if os.path.exists(os.path.join(D, '_hd.json')) else {}
+pr = json.load(open(os.path.join(D, '_print.json'))) if os.path.exists(os.path.join(D, '_print.json')) else {}
+hd.update(pr)
 TIP = {  # ảnh nằm ngang mũi bên trái / dọc mũi ở dưới (đo tự động theo cách ghi)
 }
 out = {}

@@ -323,7 +323,86 @@
     return '<g class="a-toothCrown">' + g + '</g>';
   }
 
-  var VIEWS = { eyeFront: eyeFront, eyeSection: eyeSection, limbus: limbusSection, gonio: gonio, toothSection: toothSection, toothCrown: toothCrown };
+  /* ---------- 5 · Đáy mắt nhìn chính diện (vùng hậu cực, qua lăng kính phẫu thuật) — 1 mm ≈ 83 (đĩa thị 1,5 mm) ---------- */
+  P.fundus = { fovea: [800, 450], disc: [1122, 440], R: 400, mm: 83 };
+  function fundus(o) {
+    o = o || {}; var g = '', rr = rnd(31), i, F = P.fundus, fv = F.fovea, dc = F.disc;
+    g += '<defs><radialGradient id="a-fun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#e8946a"/><stop offset=".55" stop-color="#d9714c"/><stop offset=".9" stop-color="#b84a33"/><stop offset="1" stop-color="#8f3324"/></radialGradient>' +
+      '<radialGradient id="a-mac" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#7d2a1c" stop-opacity=".75"/><stop offset=".45" stop-color="#9a3a26" stop-opacity=".45"/><stop offset="1" stop-color="#c55a3a" stop-opacity="0"/></radialGradient>' +
+      '<radialGradient id="a-disc" cx=".45" cy=".45" r=".55"><stop offset="0" stop-color="#fff4dc"/><stop offset=".45" stop-color="#f7d9a4"/><stop offset="1" stop-color="#eab27c"/></radialGradient>' +
+      '<clipPath id="a-func"><circle cx="800" cy="450" r="' + F.R + '"/></clipPath></defs>';
+    g += '<rect width="1600" height="900" fill="#0f141a"/>';
+    g += '<g clip-path="url(#a-func)"><circle cx="800" cy="450" r="' + F.R + '" fill="url(#a-fun)"/>';
+    // vân mạch hắc mạc
+    g += '<g stroke="#b5452e" stroke-opacity=".18" fill="none" stroke-linecap="round">';
+    for (i = 0; i < 60; i++) { var a = rr() * 360, r0 = 60 + rr() * 300, p0 = pol(800, 450, r0, a), p1 = pol(800, 450, r0 + 40 + rr() * 60, a + (rr() - .5) * 30); g += '<path d="M' + f(p0[0]) + ' ' + f(p0[1]) + 'Q' + f((p0[0] + p1[0]) / 2 + (rr() - .5) * 30) + ' ' + f((p0[1] + p1[1]) / 2 + (rr() - .5) * 30) + ' ' + f(p1[0]) + ' ' + f(p1[1]) + '" stroke-width="' + f(3 + rr() * 5) + '"/>'; }
+    g += '</g>';
+    g += '<circle cx="' + fv[0] + '" cy="' + fv[1] + '" r="150" fill="url(#a-mac)"/>';
+    // cung mạch từ đĩa thị: động mạch (đỏ tươi, mảnh) · tĩnh mạch (sẫm, to)
+    function vessel(sign, w, col, bend, end, op) {
+      var e = [end[0], fv[1] + sign * end[1]];
+      return '<path d="M' + dc[0] + ' ' + (dc[1] + sign * 8) + 'C' + (dc[0] - 60) + ' ' + (fv[1] + sign * (bend + 60)) + ' ' + (fv[0] + 120) + ' ' + (fv[1] + sign * (bend + 40)) + ' ' + e[0] + ' ' + e[1] + '" stroke="' + col + '" stroke-width="' + w + '" fill="none" stroke-linecap="round" opacity="' + (op || 1) + '"/>';
+    }
+    g += vessel(-1, 9, '#8e2620', 170, [430, 230]) + vessel(1, 9, '#8e2620', 170, [430, 230]) + vessel(-1, 6, '#d24a3b', 140, [470, 300]) + vessel(1, 6, '#d24a3b', 140, [470, 300]);
+    g += vessel(-1, 5, '#8e2620', 60, [700, 120], .9) + vessel(1, 5, '#8e2620', 60, [700, 120], .9) + vessel(-1, 4, '#d24a3b', 40, [720, 90], .9) + vessel(1, 4, '#d24a3b', 40, [720, 90], .9);
+    g += '<path d="M' + dc[0] + ' ' + dc[1] + 'C1250 300 1300 200 1330 90 M' + dc[0] + ' ' + dc[1] + 'C1250 600 1300 700 1330 810" stroke="#8e2620" stroke-width="8" fill="none" stroke-linecap="round"/>';
+    // nhánh nhỏ hướng về hoàng điểm (không vào vùng vô mạch trung tâm)
+    g += '<g stroke="#c2402f" stroke-width="2.2" fill="none" stroke-linecap="round" opacity=".8">';
+    for (i = 0; i < 12; i++) { var s0 = i < 6 ? -1 : 1, ang = (i % 6) * 26 - 60, q0 = pol(fv[0], fv[1], 230, s0 > 0 ? 40 + ang + 50 : -40 - ang - 50), q1 = pol(fv[0], fv[1], 120 + rr() * 30, s0 > 0 ? 60 + ang + 50 : -60 - ang - 50); g += '<path d="M' + f(q0[0]) + ' ' + f(q0[1]) + 'L' + f(q1[0]) + ' ' + f(q1[1]) + '"/>'; }
+    g += '</g>';
+    // đĩa thị + lõm đĩa
+    g += '<ellipse cx="' + dc[0] + '" cy="' + dc[1] + '" rx="58" ry="66" fill="url(#a-disc)"/><ellipse cx="' + (dc[0] + 6) + '" cy="' + dc[1] + '" rx="24" ry="30" fill="#fff8ea" opacity=".9"/>';
+    // phản xạ hố trung tâm
+    g += '<circle cx="' + fv[0] + '" cy="' + fv[1] + '" r="5" fill="#fff" opacity=".85"/><circle cx="' + fv[0] + '" cy="' + fv[1] + '" r="18" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>';
+    if (o.under) g += o.under;
+    g += '</g>';
+    // viền lăng kính
+    g += '<circle cx="800" cy="450" r="' + F.R + '" fill="none" stroke="#2b3440" stroke-width="10"/><circle cx="800" cy="450" r="' + (F.R + 5) + '" fill="none" stroke="#56606c" stroke-width="2"/>';
+    if (o.top) g += o.top;
+    return '<g class="a-fundus">' + g + '</g>';
+  }
+
+  /* ---------- 6 · Mặt cắt góc tiền phòng phóng đại (vùng bè, ống Schlemm) — 1 mm ≈ 700 ---------- */
+  // trái = phía ngoài (củng mạc, kết mạc), phải = tiền phòng; giác mạc ở trên phải, chân mống mắt ở dưới
+  P.angle = (function () {
+    // mặt trong khối củng–giác mạc: đường Schwalbe (930,300) ⇒ cựa củng mạc (560,520); pháp tuyến ra ngoài (−0,51; −0,86)
+    var S0 = [930, 300], S1 = [560, 520], L = Math.hypot(S1[0] - S0[0], S1[1] - S0[1]), u = [(S1[0] - S0[0]) / L, (S1[1] - S0[1]) / L], n = [-u[1], u[0]];
+    function at(t, d) { return [S0[0] + (S1[0] - S0[0]) * t + n[0] * d, S0[1] + (S1[1] - S0[1]) * t + n[1] * d]; }
+    function th(t) { return 18 + 62 * t; } // vùng bè mỏng ở đường Schwalbe, dày dần về cựa củng mạc
+    var sc = at(.62, th(.62) + 26);
+    return { schwalbe: S0, spur: S1, at: at, th: th, n: n, u: u, sc: sc, scR: [120, 24], scRot: Math.atan2(u[1], u[0]) * 180 / Math.PI - 180, mm: 700 };
+  })();
+  function angleView(o) {
+    o = o || {}; var g = '', rr = rnd(41), i, A = P.angle, at = A.at;
+    function pt(p) { return f(p[0]) + ' ' + f(p[1]); }
+    g += '<defs><linearGradient id="a-agS" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1600" y2="0"><stop offset="0" stop-color="#f4f5f7"/><stop offset=".5" stop-color="#eef1f5"/><stop offset=".62" stop-color="#e6eef6"/><stop offset="1" stop-color="#dae7f2"/></linearGradient>' +
+      '<linearGradient id="a-agTM" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cfa37f"/><stop offset=".6" stop-color="#ad7b55"/><stop offset="1" stop-color="#8d6142"/></linearGradient>' +
+      '<radialGradient id="a-agSC" cx=".5" cy=".5" r=".6"><stop offset="0" stop-color="#f3f8fc"/><stop offset="1" stop-color="#cbdbea"/></radialGradient></defs>';
+    g += '<rect width="1600" height="900" fill="url(#a-aq)"/>';
+    // khối củng mạc ⇄ giác mạc (một khối, màu chuyển dần), mặt trong: giác mạc ⇒ đường Schwalbe ⇒ cựa ⇒ góc
+    g += '<path d="M-20 -20 L1620 -20 L1620 150 C1400 175 1150 230 ' + pt(A.schwalbe) + ' L' + pt(A.spur) + ' L470 620 L340 920 L-20 920 Z" fill="url(#a-agS)"/>';
+    g += '<g stroke="#dfe5ec" stroke-width="2" fill="none">'; for (i = 0; i < 12; i++) g += '<path d="M-20 ' + (30 + i * 44) + ' C220 ' + (12 + i * 42) + ' 520 ' + (-14 + i * 36) + ' 940 ' + (-44 + i * 30) + ' S1400 ' + (-80 + i * 24) + ' 1620 ' + (-90 + i * 22) + '"/>'; g += '</g>';
+    g += '<path d="M1620 150 C1400 175 1150 230 ' + pt(A.schwalbe) + '" stroke="#a9c0d6" stroke-width="5" fill="none"/>';
+    // kênh góp đi từ ống Schlemm ra củng mạc
+    var c1 = at(.5, 140), c2 = at(.78, 150);
+    g += '<g stroke="#a9bfd6" stroke-width="7" fill="none" stroke-linecap="round" opacity=".85"><path d="M' + pt(at(.5, A.th(.5) + 40)) + ' Q' + f(c1[0] - 20) + ' ' + f(c1[1]) + ' ' + f(c1[0] - 90) + ' ' + f(c1[1] - 60) + '"/><path d="M' + pt(at(.76, A.th(.76) + 40)) + ' Q' + f(c2[0] - 10) + ' ' + f(c2[1]) + ' ' + f(c2[0] - 70) + ' ' + f(c2[1] - 70) + '"/></g>';
+    // ống Schlemm: lòng ống dẹt, nằm ngay ngoài vùng bè
+    g += '<g transform="rotate(' + f(A.scRot) + ' ' + pt(A.sc) + ')"><ellipse id="a-sc" cx="' + f(A.sc[0]) + '" cy="' + f(A.sc[1]) + '" rx="' + A.scR[0] + '" ry="' + A.scR[1] + '" fill="url(#a-agSC)" stroke="#6d8fb5" stroke-width="3"/></g>';
+    // vùng bè: lưới nhiều lớp từ đường Schwalbe tới cựa củng mạc
+    var d = 'M' + pt(at(0, 0)); for (i = 1; i <= 20; i++) d += 'L' + pt(at(i / 20, 0)); for (i = 20; i >= 0; i--) d += 'L' + pt(at(i / 20, A.th(i / 20))); d += 'Z';
+    g += '<path id="a-agtm" d="' + d + '" fill="url(#a-agTM)"/>';
+    g += '<g stroke="#5c3a26" stroke-width="1.3" opacity=".42" fill="none">'; for (i = 0; i < 9; i++) { var dd = 'M' + pt(at(.03, (i + 1) * A.th(.03) / 10)); for (var j = 1; j <= 20; j++) dd += 'L' + pt(at(j / 20, (i + 1) * A.th(j / 20) / 10 + (rr() - .5) * 2)); g += '<path d="' + dd + '"/>'; } g += '</g>';
+    // cựa củng mạc + thể mi + chân mống mắt
+    var sp = A.spur;
+    g += '<path d="M' + f(sp[0] - 30) + ' ' + f(sp[1] - 26) + ' L' + f(sp[0] + 48) + ' ' + f(sp[1] + 6) + ' L' + f(sp[0] - 10) + ' ' + f(sp[1] + 40) + ' Z" fill="#f3f1ec" stroke="#d6d2c8" stroke-width="2"/>';
+    g += '<path d="M' + f(sp[0] - 10) + ' ' + f(sp[1] + 40) + ' C520 620 470 700 430 920 L700 920 C690 820 650 690 600 600 Z" fill="url(#a-cil)"/>';
+    g += '<path d="M590 596 C700 604 900 642 1620 690 L1620 800 C1000 762 760 732 640 722 C600 702 584 646 590 596 Z" fill="url(#a-gIris)"/>';
+    g += '<path d="M590 596 C700 604 900 642 1620 690" stroke="#8cbbe8" stroke-width="3" fill="none" opacity=".7"/>';
+    if (o.top) g += o.top;
+    return '<g class="a-angle">' + g + '</g>';
+  }
+
+  var VIEWS = { eyeFront: eyeFront, eyeSection: eyeSection, limbus: limbusSection, gonio: gonio, toothSection: toothSection, toothCrown: toothCrown, fundus: fundus, angle: angleView };
   window.ANAT = {
     defs: DEFS, P: P, pol: pol, arc: arc, ring: ring, f: f,
     draw: function (view, o) { return (VIEWS[view] || eyeFront)(o); },

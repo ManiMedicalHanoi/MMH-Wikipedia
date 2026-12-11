@@ -69,6 +69,24 @@
       '<rect x="790" y="14" width="22" height="82" rx="6" fill="#dfe5eb" stroke="#a9b6c3"/>' +
       '<rect x="812" y="44" width="220" height="22" fill="#cdd5dd"/><circle cx="1050" cy="55" r="26" fill="#e3e8ee" stroke="#a9b6c3"/>' },
     // kim khâu + chỉ (không phải MANI — dùng khi minh họa chung)
+    // v2.1 · cắt dịch kính (mặt cắt dọc, 1 mm ≈ 27,5): thân 25G ≈ 0,5 mm ⇒ 14
+    lightpipe: { w: 1320, h: 300, tip: [260, 150], pt: 180, svg:
+      '<defs><linearGradient id="i-beam" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#fffbe6" stop-opacity=".85"/><stop offset=".6" stop-color="#fff6d0" stop-opacity=".28"/><stop offset="1" stop-color="#fff6d0" stop-opacity="0"/></linearGradient></defs>' +
+      '<path d="M260 150 L0 40 L0 260 Z" fill="url(#i-beam)"/>' +
+      '<rect x="260" y="143" width="840" height="14" rx="3" fill="' + M + '" stroke="#8c99a6" stroke-width="1"/><circle cx="262" cy="150" r="7" fill="#fff8d6"/>' +
+      '<rect x="1100" y="128" width="120" height="44" rx="10" fill="#e4e9ef" stroke="#a9b6c3"/><path d="M1220 150 C1260 150 1290 170 1320 200" stroke="#9aa6b2" stroke-width="10" fill="none"/>' },
+    vitrector: { w: 1320, h: 90, tip: [0, 45], pt: 180, svg:
+      '<rect x="0" y="38" width="900" height="14" rx="6" fill="' + M + '" stroke="#8c99a6" stroke-width="1"/><rect x="14" y="38" width="16" height="7" rx="2" fill="#39424c"/>' +
+      '<path d="M900 30 L960 20 L1260 20 L1260 70 L960 70 L900 60 Z" fill="url(#i-ti)" stroke="#8c99a6"/><path d="M1260 32 C1290 32 1300 20 1320 10 M1260 58 C1290 58 1300 70 1320 80" stroke="#b7c2cd" stroke-width="7" fill="none"/>' },
+    // kính soi góc phẫu thuật (nhìn từ trên): mặt kính tròn + vòng kim loại + cán — hình minh họa, chờ ảnh thật
+    gonioLens: { w: 960, h: 420, tip: [210, 210], pt: 180, svg:
+      '<defs><radialGradient id="i-gl" cx=".38" cy=".34" r=".75"><stop offset="0" stop-color="#ffffff" stop-opacity=".85"/><stop offset=".55" stop-color="#e5f0f9" stop-opacity=".35"/><stop offset="1" stop-color="#b7cee3" stop-opacity=".55"/></radialGradient></defs>' +
+      '<path d="M392 196 L900 176 Q940 176 940 210 Q940 244 900 244 L392 224 Z" fill="url(#i-ti)" stroke="#8c99a6"/>' +
+      '<circle cx="210" cy="210" r="196" fill="url(#i-gl)" stroke="#9aa6b2" stroke-width="10"/><circle cx="210" cy="210" r="184" fill="none" stroke="#ffffff" stroke-width="3" opacity=".8"/>' +
+      '<path d="M90 120 Q140 60 230 52" stroke="#fff" stroke-width="16" stroke-linecap="round" fill="none" opacity=".85"/>' },
+    // đầu kìm nhìn từ trên (khung đáy mắt phóng to)
+    fpTop: { w: 760, h: 60, tip: [0, 30], pt: 180, svg:
+      '<path d="M0 26 L60 20 L120 22 L120 38 L60 40 L0 34 Z" fill="' + M + '" stroke="#6f7b87"/><rect x="120" y="22" width="640" height="16" rx="4" fill="' + M + '" stroke="#8c99a6"/>' },
     holder: { w: 860, h: 80, tip: [0, 40], pt: 180, svg:
       '<path d="M0 40 L30 34 L200 30 L200 50 L30 46 Z" fill="' + M + '"/>' +
       '<path d="M200 28 L600 20 L860 28 L860 34 L600 30 L200 38 Z M200 52 L600 60 L860 52 L860 46 L600 50 L200 42 Z" fill="url(#i-ti)" stroke="#8c99a6"/>' }
@@ -105,7 +123,20 @@
     drop: '<path d="M32 12c8 12 14 20 14 28a14 14 0 0 1-28 0c0-8 6-16 14-28z" ' + S + '/>',
     drape: '<path d="M12 14h40v36H12z" ' + S + '/><ellipse cx="32" cy="30" rx="8" ry="5" ' + S + '/>',
     needle: '<path d="M10 44c8-18 26-26 44-22" ' + S + '/><path d="M54 22c-6 4-10 10-10 18" ' + S + ' stroke-dasharray="2 4"/>',
-    knife: '<path d="M6 32l10-5 10 5-10 5z M26 32h32" ' + S + '/>'
+    knife: '<path d="M6 32l10-5 10 5-10 5z M26 32h32" ' + S + '/>',
+    vitM: '<rect x="10" y="16" width="44" height="30" rx="4" ' + S + '/><path d="M18 46v6M46 46v6M18 26h18M18 34h28" ' + S + '/>',
+    light: '<path d="M8 32h28" ' + S + '/><path d="M36 32l18-10v20z" ' + S + '/>',
+    camera: '<rect x="10" y="20" width="34" height="24" rx="4" ' + S + '/><path d="M44 28l12-6v20l-12-6" ' + S + '/>',
+    cautery: '<path d="M8 32h30M38 32l8-8M38 32l8 8M46 24l8 8-8 8" ' + S + '/>',
+    laser: '<path d="M8 32h24M32 26h10v12H32zM42 32h14" ' + S + '/><path d="M50 22l4-4M50 42l4 4" ' + S + '/>',
+    cryo: '<path d="M32 10v44M14 21l36 22M14 43l36-22" ' + S + '/>',
+    gonio: '<circle cx="26" cy="32" r="16" ' + S + '/><path d="M42 30h16v4H42" ' + S + '/><path d="M18 26q6-6 14-6" ' + S + '/>',
+    gas: '<circle cx="26" cy="38" r="10" ' + S + '/><circle cx="42" cy="24" r="7" ' + S + '/><circle cx="20" cy="18" r="4" ' + S + '/>',
+    dye: '<path d="M10 40h26M36 34h14v12H36zM50 40h6" ' + S + '/><path d="M16 22c4 6 6 8 6 11a6 6 0 0 1-12 0c0-3 2-5 6-11z" ' + S + '/>',
+    prism: '<path d="M12 46L32 14l20 32z" ' + S + '/><path d="M22 36h20" ' + S + '/>',
+    trocar: '<path d="M6 32h12M18 28h8v8h-8zM26 26h28v12H26z" ' + S + '/><path d="M6 30l-2 2 2 2" ' + S + '/>',
+    oil: '<path d="M22 14h20v8l6 6v24H16V28l6-6z" ' + S + '/><path d="M16 36h32" ' + S + '/>',
+    lens2: '<circle cx="32" cy="32" r="18" ' + S + '/><path d="M20 28q6-8 16-8" ' + S + '/>'
   };
   window.INST = {
     defs: DEFS,

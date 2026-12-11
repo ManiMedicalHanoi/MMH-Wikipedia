@@ -140,3 +140,10 @@
 @keyframes crhIn{from{opacity:0;transform:translateX(-40px) scale(.96)}to{opacity:1;transform:none}}
 @media (max-width:900px){.cine-reveal:has(.cr-hero){overflow-y:auto;place-items:start center}.cr-hero{grid-template-columns:minmax(0,1fr);gap:10px;padding:12px 0 18px;width:92%}.crh-t{min-width:0}.crh-pic{min-height:0}.crh-main{max-height:22vh}.crh-2{display:none}.cr-hero h4{font-size:22px}.cr-hero li{font-size:13.5px}.crh-s{margin-bottom:8px}}
 @media (prefers-reduced-motion:reduce){.cr-hero *{animation:none!important}}
+
+/* v2.1 — cảnh giải thích lợi ích (hoạt ảnh riêng) */
+.cr-demo{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
+.crd-stage{position:relative;min-width:0;background:#fff;border:1px solid #e3e9ef;border-radius:18px;box-shadow:0 18px 40px rgba(14,23,36,.08);overflow:hidden;animation:crhIn 1s cubic-bezier(.2,.8,.2,1) both}
+.crd-svg{display:block;width:100%;height:auto;max-height:62vh}
+.cr-demo li{animation-duration:.9s}
+@media (max-width:900px){.cr-demo{grid-template-columns:minmax(0,1fr)}.crd-svg{max-height:30vh}}

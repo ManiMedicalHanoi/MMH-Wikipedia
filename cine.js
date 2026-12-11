@@ -24,10 +24,12 @@
       var m = IM(spec.img) || { w: 1000, h: 200, tip: [0, .5, 180] };
       w = spec.w || 600; h = w * m.h / m.w;
       var t = spec.tip || m.tip || [0, .5, 180];
-      tip = [t[0] * w, t[1] * h]; nat = spec.nat != null ? spec.nat : (t[2] != null ? t[2] : 180);
+      tip = [t[0] * w, (spec.flipY ? 1 - t[1] : t[1]) * h]; nat = spec.nat != null ? spec.nat : (t[2] != null ? (spec.flipY ? -t[2] : t[2]) : 180);
       var im = document.createElementNS(NS, 'image');
       im.setAttribute('href', 'img/p/' + spec.img + '.webp'); im.setAttribute('width', w); im.setAttribute('height', h);
-      im.setAttribute('preserveAspectRatio', 'none'); inner.appendChild(im);
+      im.setAttribute('preserveAspectRatio', 'none');
+      if (spec.flipY) im.setAttribute('transform', 'translate(0 ' + h + ') scale(1 -1)'); // lật dọc (mũi móc hướng ra ngoài)
+      inner.appendChild(im);
       if (spec.shadow !== false) inner.setAttribute('filter', 'url(#a-tool)');
     } else {
       var d = window.INST.tool(spec.inst); var s = (spec.w || d.w) / d.w;
@@ -176,7 +178,15 @@
       if (sh.inset) { inset.hidden = false; Object.keys(IVL).forEach(function (v) { IVL[v].style.opacity = v === sh.inset.view ? 1 : 0; }); isvg.setAttribute('viewBox', sh.inset.cam.join(' ')); inset.querySelector('.ci-l').textContent = sh.inset.label || ''; }
       else inset.hidden = true;
       // giới thiệu sản phẩm toàn khung
-      if (sh.hero) {
+      if (sh.demo) {
+        var DM = sh.demo, DD = durOf(sh) / 1000, nP = (DM.pts || []).length;
+        revealEl.hidden = false;
+        revealEl.innerHTML = '<div class="cr-hero cr-demo"><div class="crd-stage"><svg class="crd-svg" viewBox="' + (DM.vb || '0 0 1000 640') + '" preserveAspectRatio="xMidYMid meet"><g class="crd-g"></g></svg></div>' +
+          '<div class="crh-t"><div class="crh-k">' + esc(DM.k || 'Lợi ích khi thao tác') + '</div><h4>' + esc(DM.n) + '</h4>' + (DM.sub ? '<p class="crh-s">' + esc(DM.sub) + '</p>' : '') +
+          '<ul>' + (DM.pts || []).map(function (t, j) { var at = (DM.at && DM.at[j] != null) ? DM.at[j] : (.12 + j * (.62 / Math.max(1, nP))); return '<li style="animation-delay:' + (at * DD).toFixed(2) + 's">' + esc(t) + '</li>'; }).join('') + '</ul>' +
+          (DM.src ? '<p class="crh-c" style="animation-delay:' + (.8 * DD).toFixed(2) + 's">' + esc(DM.src) + '</p>' : '') + '</div></div>';
+        sh._dg = revealEl.querySelector('.crd-g'); sh._dk = ''; var DX = window.DEMOS && window.DEMOS[DM.anim]; if (DX) { sh._dg.innerHTML = DX.init(DM); DX.frame(sh._dg, 0, DM); }
+      } else if (sh.hero) {
         var H = sh.hero; revealEl.hidden = false;
         revealEl.innerHTML = '<div class="cr-hero"><div class="crh-pic"><img class="crh-main" src="img/p/' + H.img + '.webp" alt="">' + (H.img2 ? '<img class="crh-2" src="img/p/' + H.img2 + '.webp" alt="">' : '') + '</div>' +
           '<div class="crh-t"><div class="crh-k">Sản phẩm MANI ở bước này</div><h4>' + esc(H.n) + '</h4>' + (H.sub ? '<p class="crh-s">' + esc(H.sub) + '</p>' : '') +
@@ -184,7 +194,7 @@
           (H.g ? '<a class="crh-a" href="#/' + S.ck + '/sp/' + H.g + '">Xem nhóm sản phẩm</a>' : '') + '</div></div>';
       } else if (sh.reveal) { revealEl.hidden = false; revealEl.innerHTML = '<div class="cr-in">' + sh.reveal.map(function (r, j) { return '<figure style="--i:' + j + '"><img src="img/p/' + r.img + '.webp" alt=""><figcaption><b>' + esc(r.n) + '</b>' + (r.d ? '<small>' + esc(r.d) + '</small>' : '') + '</figcaption></figure>'; }).join('') + '</div>'; }
       else { revealEl.hidden = true; revealEl.innerHTML = ''; }
-      root.classList.toggle('revealing', !!sh.reveal); root.classList.toggle('heroing', !!sh.hero);
+      root.classList.toggle('revealing', !!sh.reveal); root.classList.toggle('heroing', !!(sh.hero || sh.demo));
       frame(performance.now());
     }
     var camNow = [0, 0, 1600, 900];
@@ -199,7 +209,16 @@
       camNow = cam; svg.setAttribute('viewBox', cam.map(function (v) { return v.toFixed(2); }).join(' '));
       // chuyển lớp giải phẫu
       var v = viewOf(cur), pv = cur > 0 ? viewOf(cur - 1) : v, vf = v === pv ? 1 : sm(clamp(tShot / 700, 0, 1));
-      Object.keys(VL).forEach(function (k) { VL[k].style.opacity = k === v ? vf : (k === pv ? 1 - vf : 0); });
+      if (v !== pv && sh.turn && !RM) {
+        // chuyển góc nhìn kiểu xoay nhãn cầu: lớp cũ thu hẹp theo chiều ngang, lớp mới mở ra (cùng tâm khung hình)
+        var tt = clamp(tShot / (sh.turnMs || 1400), 0, 1), cxT = cam[0] + cam[2] / 2, a1 = sm(clamp(tt * 2, 0, 1)), a2 = sm(clamp(tt * 2 - 1, 0, 1));
+        Object.keys(VL).forEach(function (k) {
+          if (k === pv) { VL[k].style.opacity = 1 - a1 * .35; VL[k].setAttribute('transform', 'translate(' + cxT + ' 0) scale(' + Math.max(.001, 1 - a1).toFixed(4) + ' 1) translate(' + (-cxT) + ' 0)'); VL[k].style.visibility = a1 >= 1 ? 'hidden' : ''; }
+          else if (k === v) { VL[k].style.opacity = .65 + a2 * .35; VL[k].setAttribute('transform', 'translate(' + cxT + ' 0) scale(' + Math.max(.001, a2).toFixed(4) + ' 1) translate(' + (-cxT) + ' 0)'); VL[k].style.visibility = a2 <= 0 ? 'hidden' : ''; }
+          else { VL[k].style.opacity = 0; VL[k].removeAttribute('transform'); VL[k].style.visibility = ''; }
+        });
+      } else Object.keys(VL).forEach(function (k) { VL[k].style.opacity = k === v ? vf : (k === pv ? 1 - vf : 0); VL[k].removeAttribute('transform'); VL[k].style.visibility = ''; });
+      if (sh.demo && sh._dg && window.DEMOS && window.DEMOS[sh.demo.anim]) { var dk = p.toFixed(4); if (dk !== sh._dk) { sh._dk = dk; window.DEMOS[sh.demo.anim].frame(sh._dg, p, sh.demo); } }
       // hiệu ứng
       (sh.fx || []).forEach(function (fx) { var a = fx.t ? fx.t[0] : 0, b = fx.t ? fx.t[1] : 1; fxApply(scope(fx), fx, clamp((p - a) / ((b - a) || 1), 0, 1)); });
       // dụng cụ

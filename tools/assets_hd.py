@@ -17,6 +17,11 @@ HD = {
   # kìm vi phẫu (S0038), móc mở vùng bè (S0017)
   'p-forceps': ('14/p1-014', 'a', 'dr'), 'p-forceps-side': ('14/p1-008', 'a', 'l'),
   'p-hook': ('13/p1-003', 'w', 'dl'), 'hook-gonio': ('13/p2-004', 'k', None),
+  # minh họa lợi ích (v2.1): chuỗi đầu kìm khép dần, 3 dạng đầu kìm, ảnh đo độ võng, đầu móc nhìn nghiêng
+  'f-jaw0': ('14/p2-032', 'a', 'l'), 'f-jaw1': ('14/p2-034', 'a', 'l'), 'f-jaw2': ('14/p2-036', 'a', 'l'), 'f-jaw3': ('14/p2-038', 'a', 'l'),
+  'f-tip-rd': ('14/p2-000', 'a', 'l'), 'f-tip-sq': ('14/p2-002', 'a', 'l'), 'f-tip-il': ('14/p2-004', 'a', 'l'),
+  'f-defl-s': ('14/p2-021', 'k', None), 'f-defl-n': ('14/p2-022', 'k', None),
+  'hk-side': ('13/p2-007', 'w', 'l'), 'hk-3d': ('13/p2-010', 'w', 'l'), 'hook-gonio2': ('13/p2-005', 'k', None),
   # nha khoa (General Dental Catalog 2026)
   'p-kfile': ('1/p7-000', 'a', 'u'), 'p-dfinder': ('1/p7-011', 'a', 'u'),
   'p-jizai': ('2/p1-005', 'a', 'l'), 'p-jizai2': ('2/p1-020', 'a', 'l'),

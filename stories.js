@@ -317,7 +317,7 @@
     ]
   };
 
-  window.STORIES = { phaco: phaco };
-  window.STORY_OF = {}; // id kỹ thuật ⇒ kịch bản
-  Object.keys(window.STORIES).forEach(function (k) { window.STORIES[k].ids.forEach(function (id) { window.STORY_OF[id] = k; }); });
+  window.STORIES = window.STORIES || {}; window.STORY_OF = window.STORY_OF || {}; // id kỹ thuật ⇒ kịch bản
+  window.STORY_REG = function (key, story) { window.STORIES[key] = story; story.ids.forEach(function (id) { window.STORY_OF[id] = key; }); };
+  window.STORY_REG('phaco', phaco);
 })();

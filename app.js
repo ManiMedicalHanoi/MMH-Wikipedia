@@ -130,7 +130,7 @@
     ensureAll().then(function () { ['mat', 'rhm'].forEach(fillSpaceCard); });
   }
   function cineCards() {
-    var S = window.STORIES || {}, ks = Object.keys(S); if (!ks.length) return '';
+    var S = window.STORIES || {}, ks = Object.keys(S).filter(function (k) { return S[k].card !== false; }); if (!ks.length) return '';
     return '<h2 class="h2">Minh họa thủ thuật</h2><div class="cinec">' + ks.map(function (k) {
       var s = S[k], m = s.kit.filter(function (x) { return x.mani; });
       return '<a class="cinec-i" href="#/k/' + s.main + '"><span class="cinec-pic">' + m.slice(0, 3).map(function (x) { return '<img src="img/p/' + x.mani.thumb + '.webp" alt="">'; }).join('') + '</span><span class="cinec-t"><small>' + (s.ck === 'mat' ? 'Nhãn khoa' : 'Nha khoa') + ' · ' + s.steps.length + ' bước · ' + s.kit.length + ' dụng cụ, thiết bị</small><b>' + esc(s.short) + '</b><em>' + esc(s.qd) + '</em><i>Xem minh họa →</i></span></a>';
