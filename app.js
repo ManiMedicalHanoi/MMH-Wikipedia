@@ -2,7 +2,7 @@
    Dữ liệu: data/*.js do tools/build.py sinh từ văn bản Bộ Y tế (nguon/raw) + sản phẩm MMH (nguon/mmh). */
 (function () {
   'use strict';
-  var VER = '2.0';
+  var VER = '2.1';
   var M = window.MW_META;
   var CK = { mat: { name: 'Nhãn khoa', full: 'Nhãn khoa (Mắt)', ch1: '14. MẮT', ch2: '9. Mắt' },
              rhm: { name: 'Nha khoa', full: 'Nha khoa · Răng hàm mặt', ch1: '16. RĂNG HÀM MẶT', ch2: '11. Mũi họng miệng' } };

@@ -84,6 +84,20 @@
       '<path d="M392 196 L900 176 Q940 176 940 210 Q940 244 900 244 L392 224 Z" fill="url(#i-ti)" stroke="#8c99a6"/>' +
       '<circle cx="210" cy="210" r="196" fill="url(#i-gl)" stroke="#9aa6b2" stroke-width="10"/><circle cx="210" cy="210" r="184" fill="none" stroke="#ffffff" stroke-width="3" opacity=".8"/>' +
       '<path d="M90 120 Q140 60 230 52" stroke="#fff" stroke-width="16" stroke-linecap="round" fill="none" opacity=".85"/>' },
+    // móc mở vùng bè nhìn từ trên (mắt nhìn thẳng, 1 mm ≈ 31,7): thân móc 20 mm, đầu móc bo cong hướng xuống mô
+    hookF: { w: 1400, h: 90, tip: [0, 45], pt: 180, svg:
+      '<ellipse cx="6" cy="45" rx="9" ry="8" fill="#eef2f6" stroke="#8c99a6"/><path d="M6 38 L640 37 L640 53 L6 52 Z" fill="url(#i-ti)" stroke="#8c99a6"/>' +
+      '<path d="M640 37 L760 22 L760 68 L640 53 Z" fill="url(#i-ti)" stroke="#8c99a6"/><rect x="760" y="14" width="640" height="62" rx="26" fill="#3d63c9" stroke="#2c4fa3"/><rect x="800" y="22" width="560" height="10" rx="5" fill="#7d9ae6" opacity=".7"/>' },
+    // móc mở vùng bè nhìn qua kính soi góc (khung góc tiền phòng phóng to): thân móc đi từ tiền phòng, đầu móc bo cong đặt lên vùng bè
+    hookG: { w: 980, h: 80, tip: [0, 40], pt: 180, svg:
+      '<path d="M26 16 L980 6 L980 74 L26 64 Z" fill="url(#i-ti)" stroke="#7f8c99" stroke-width="2"/><path d="M40 28 L980 22" stroke="#ffffff" stroke-width="5" opacity=".55"/>' +
+      '<path d="M30 14 C6 14 0 26 0 40 C0 54 6 66 30 66 Z" fill="#f4f7fa" stroke="#7f8c99" stroke-width="2"/><path d="M14 26 C8 34 8 46 14 54" stroke="#ffffff" stroke-width="5" fill="none" stroke-linecap="round"/>' },
+    // trocar MANI (vẽ theo hình sản phẩm, đúng tỉ lệ mắt nhìn thẳng 1 mm ≈ 31,7): lưỡi + canuyn có van (25G, mã màu xanh) + tay cầm trắng
+    trocarV: { w: 1500, h: 220, tip: [0, 110], pt: 180, svg:
+      '<path d="M0 110 L46 104 L46 116 Z" fill="' + M + '" stroke="#7f8c99"/><rect x="46" y="102" width="130" height="16" rx="3" fill="url(#i-ti)" stroke="#8c99a6"/>' +
+      '<rect x="176" y="86" width="44" height="48" rx="8" fill="#3a7bd5" stroke="#2c5fa8"/><rect x="186" y="96" width="24" height="28" rx="4" fill="#e9f1fb"/>' +
+      '<path d="M220 96 L330 70 L1480 54 Q1500 54 1500 74 L1500 146 Q1500 166 1480 166 L330 150 L220 124 Z" fill="#f4f6f8" stroke="#c3cbd3" stroke-width="2"/>' +
+      '<g stroke="#d4dae0" stroke-width="10">' + [480, 520, 560, 600, 640].map(function (x) { return '<line x1="' + x + '" y1="70" x2="' + x + '" y2="150"/>'; }).join('') + '</g><path d="M340 84 L1460 70" stroke="#ffffff" stroke-width="8" opacity=".8"/>' },
     // đầu kìm nhìn từ trên (khung đáy mắt phóng to)
     fpTop: { w: 760, h: 60, tip: [0, 30], pt: 180, svg:
       '<path d="M0 26 L60 20 L120 22 L120 38 L60 40 L0 34 Z" fill="' + M + '" stroke="#6f7b87"/><rect x="120" y="22" width="640" height="16" rx="4" fill="' + M + '" stroke="#8c99a6"/>' },

@@ -38,3 +38,14 @@ App tĩnh: `index.html` + `app.js` + `app.css`, dữ liệu `data/*.js` do `tool
     khung mặt cắt dọc (`eyeSection` + `o.lens`) cho thấy TTT trong túi bao; khâu = kim cong 3/8 vòng xoay quanh tâm kim (`ndlR1` / `ndlR2`, kìm kẹp kim đổi tay), chỉ thả lỏng.
     Dụng cụ vào tiền phòng khai `port: M | SP` ⇒ cine.js xoay thân quanh vết mổ (không đi lệch vết mổ phụ). Giới thiệu sản phẩm MANI (`hero`) đặt SAU cảnh dao / chỉ thao tác, 13 giây, chữ hiện từng dòng (người dùng chốt).
   - Đã có: Phaco (QĐ 3517 số 185; gắn m9-191, 192, 193, 195, 196, 189, 190, 188, 197, 198, 199, 137). Giao diện tổng thể kiểu MMH Market Radar (trang bìa 2 nhánh, nhóm thủ thuật, trang sản phẩm điện ảnh) — chưa làm, chờ người dùng chốt Phaco.
+- **v2.1 (11/12/2026, người dùng yêu cầu làm trước mở bè + bóc màng)**: thêm 3 kịch bản trong `stories.js` (cùng bộ quy tắc Phaco):
+  **Mở bè từ phía trong** (`trab`, QĐ 3517 số 164, m9-168): co đồng tử pilocarpin, đường mổ chính 10 giờ (MSL) + đường mổ phụ 7 giờ (MST15), chất nhầy, kính soi góc (`tlens`,
+  hình vẽ minh họa — chờ ảnh thật kính soi góc Volk), móc MANI qua đường mổ phụ rạch vùng bè 1 ⇒ 5 giờ (≈ 120°), khung kính soi góc (`gonio` nhận `o.top`: dải vùng bè mở `gst`),
+  khung phụ mặt cắt góc tiền phòng (`angle`, ảnh thật `hk-side`). **Bóc màng giới hạn trong** (`vr-ilm`, số 202, m9-208) + **trước võng mạc** (`vr-erm`, số 201, m9-207, `card:false`) dựng chung `makeVR`:
+  3 trocar cách rìa 3,5 mm (mắt nhìn thẳng, r ≈ 262) ⇒ `turn` sang mặt cắt dọc (đèn nội nhãn + đầu cắt, dịch kính trung tâm ⇒ chu biên, bong dịch kính sau, nhuộm màng) ⇒ kìm vi phẫu ảnh thật `fp-full`
+  (×1,33 ⇒ 27,5 px/mm) + khung đáy mắt bóc vòng tròn (mặt nạ `v-pm`, fx áp cả khung chính lẫn khung phụ vì id trùng) ⇒ khí nở ⇒ `turn` về mắt nhìn thẳng, rút trocar.
+  **Lợi ích sản phẩm hiện ngay sau bước dùng** (người dùng yêu cầu): cảnh `demo` = hoạt ảnh `demos.js` (`window.DEMOS[k] = {init, frame(g, p)}`, khung 1000 × 640: `hookLift`, `hookWidth`, `fpRigid`, `fpSlider`,
+  `fpPosition`, `fpTips`) + gạch đầu dòng nguyên văn catalogue tiếng Việt; Phaco: "Công nghệ lưỡi dao MANI" chuyển vào bước 6.2 ngay sau dao MSL.
+  Bộ máy: `shot.turn` (xoay góc nhìn), `inset.lg` (khung phụ lớn), tool `lin: true` (kf tuyến tính, đánh dấu `'e'` ở phần tử 6 = đoạn đó có làm mượt) — dụng cụ đi theo cung (vùng bè, mép bóc) phải có kf dày theo cung,
+  `portC` (tâm nhãn cầu cho dụng cụ xoay quanh cổng, mặt cắt dùng `A.P.eyeSection.c`), `flipY` ảnh dụng cụ. Công cụ vector mới: `hookF`, `hookG`, `trocarV` (đúng tỉ lệ), `lightpipe`, `vitrector`, `gonioLens`, `fpTop`.
+  Ảnh mới: `tools/assets_print.py` (ảnh in kìm vi phẫu từ MMH Library ▸ `Micro Forceps pictures/print`) + mục mới trong `tools/assets_hd.py` (đầu kìm, độ võng, móc).

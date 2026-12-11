@@ -226,8 +226,8 @@
 
   /* ---------- 3 · Góc tiền phòng qua kính soi góc ---------- */
   P.gonio = { c: [800, 1650], rTM: 1080, rSL: 1120, rSS: 1040 };
-  function gonio() {
-    var cx = 800, cy = 1650, g = '', i, rr = rnd(5);
+  function gonio(o) {
+    o = o || {}; var cx = 800, cy = 1650, g = '', i, rr = rnd(5);
     g += '<rect x="0" y="0" width="1600" height="900" fill="#f4f6f8"/>';
     g += '<circle cx="' + cx + '" cy="' + cy + '" r="1230" fill="#eef3f7"/>';
     // giác mạc mặt sau (phía trên), đường Schwalbe
@@ -246,6 +246,7 @@
     g += '<g stroke="#9cc8ef" stroke-opacity=".25">';
     for (i = 0; i < 90; i++) { var b = 202 + i * 1.53, q0 = pol(cx, cy, 760, b), q1 = pol(cx, cy, 958, b + (rr() - .5)); g += '<line x1="' + f(q0[0]) + '" y1="' + f(q0[1]) + '" x2="' + f(q1[0]) + '" y2="' + f(q1[1]) + '" stroke-width="' + f(1 + rr() * 2) + '"/>'; }
     g += '</g>';
+    if (o.top) g += o.top;
     // viền kính soi góc
     g += '<rect x="0" y="0" width="1600" height="900" fill="none" stroke="#dfe5ec" stroke-width="30"/>';
     return '<g class="a-gonio">' + g + '</g>';

@@ -39,12 +39,12 @@
     }
     return { node: g, inner: inner, w: w, h: h, tip: tip, nat: nat, spec: spec };
   }
-  function kfAt(kf, t) {
+  function kfAt(kf, t, lin) {
     if (!kf || !kf.length) return null;
     if (t <= kf[0][0]) return kf[0];
     for (var i = 1; i < kf.length; i++) {
       if (t <= kf[i][0]) {
-        var a = kf[i - 1], b = kf[i], u = ease(clamp((t - a[0]) / ((b[0] - a[0]) || 1), 0, 1)), r = [t];
+        var a = kf[i - 1], b = kf[i], u0 = clamp((t - a[0]) / ((b[0] - a[0]) || 1), 0, 1), u = lin && b[5] !== 'e' ? u0 : ease(u0), r = [t];
         for (var j = 1; j < Math.max(a.length, b.length); j++) r.push(lerp(a[j] == null ? (j === 4 ? 1 : 0) : a[j], b[j] == null ? (j === 4 ? 1 : 0) : b[j], u));
         return r;
       }
@@ -141,7 +141,7 @@
     var cur = -1, t0 = 0, tShot = 0, playing = !RM, raf = 0, camFrom = null, lastStep = -1;
     function camOf(i) { for (var j = i; j >= 0; j--) if (shots[j].cam) return shots[j].cam; return [0, 0, 1600, 900]; }
     function viewOf(i) { for (var j = i; j >= 0; j--) if (shots[j].view) return shots[j].view; return Object.keys(S.views)[0]; }
-    function durOf(sh) { return RM ? 900 : Math.round((sh.dur || 4200) * (sh.hero || sh.reveal ? 1 : (S.pace || 1))); }
+    function durOf(sh) { return RM ? 900 : Math.round((sh.dur || 4200) * (sh.hero || sh.reveal || sh.demo ? 1 : (S.pace || 1))); }
     function words(s) { return esc(s).split(/(\s+)/).map(function (w, i) { return /^\s+$/.test(w) ? w : '<span style="--d:' + (i * 18) + 'ms">' + w + '</span>'; }).join(''); }
 
     function allFx(fn) { shots.forEach(function (sh, i) { (sh.fx || []).forEach(function (fx) { fn(fx, i); }); }); }
@@ -175,7 +175,7 @@
       else if (lastStep !== sh.si) { cap.mani.innerHTML = ''; }
       lastStep = sh.si;
       // khung phụ (mặt cắt)
-      if (sh.inset) { inset.hidden = false; Object.keys(IVL).forEach(function (v) { IVL[v].style.opacity = v === sh.inset.view ? 1 : 0; }); isvg.setAttribute('viewBox', sh.inset.cam.join(' ')); inset.querySelector('.ci-l').textContent = sh.inset.label || ''; }
+      if (sh.inset) { inset.hidden = false; inset.classList.toggle('lg', !!sh.inset.lg); Object.keys(IVL).forEach(function (v) { IVL[v].style.opacity = v === sh.inset.view ? 1 : 0; }); isvg.setAttribute('viewBox', sh.inset.cam.join(' ')); inset.querySelector('.ci-l').textContent = sh.inset.label || ''; }
       else inset.hidden = true;
       // giới thiệu sản phẩm toàn khung
       if (sh.demo) {
@@ -222,7 +222,7 @@
       // hiệu ứng
       (sh.fx || []).forEach(function (fx) { var a = fx.t ? fx.t[0] : 0, b = fx.t ? fx.t[1] : 1; fxApply(scope(fx), fx, clamp((p - a) / ((b - a) || 1), 0, 1)); });
       // dụng cụ
-      sh.T.forEach(function (T) { placeTool(T, kfAt(T.spec.kf, p), now); });
+      sh.T.forEach(function (T) { placeTool(T, kfAt(T.spec.kf, p, T.spec.lin), now); });
       // thanh tiến độ bước
       var si = sh.si, n = S.steps[si].shots.length, sp = (sh.k + p) / n;
       var bar = stepsEl[si].querySelector('i'); if (bar) bar.style.width = (sp * 100).toFixed(1) + '%';
