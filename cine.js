@@ -118,6 +118,8 @@
     var root = el.querySelector('.cine'), svg = root.querySelector('.cine-svg'), views = svg.querySelector('.cine-views'), toolsG = svg.querySelector('.cine-tools');
     var inset = root.querySelector('.cine-inset'), isvg = inset.querySelector('svg'), iviews = isvg.querySelector('.cine-views'), itools = isvg.querySelector('.cine-tools');
     svg.querySelector('defs').outerHTML = window.ANAT.defs + window.INST.defs;
+    // vùng che dụng cụ (vd. đáy mắt qua lăng kính: phần thân ngoài vùng nhìn không thấy) — shot.toolClip = [cx, cy, r]
+    var tclip = document.createElementNS(NS, 'clipPath'); tclip.setAttribute('id', 'cine-tclip'); tclip.innerHTML = '<circle cx="800" cy="450" r="400"/>'; svg.insertBefore(tclip, svg.firstChild);
     // mỗi view 1 lớp (+ lớp phủ của kịch bản)
     var VL = {}, IVL = {};
     Object.keys(S.views).forEach(function (v) {
@@ -172,6 +174,8 @@
       if (m) { cap.mani.innerHTML = '<a href="#/' + S.ck + '/sp/' + m.g + '"><img src="img/p/' + m.img + '.webp" alt=""><span><b>' + esc(m.n) + '</b>' + (m.code ? '<small>' + esc(m.code) + '</small>' : '') + (m.why ? '<em>' + esc(m.why) + '</em>' : '') + '</span></a>'; cap.mani.classList.remove('go'); void cap.mani.offsetWidth; cap.mani.classList.add('go'); }
       else if (lastStep !== sh.si) { cap.mani.innerHTML = ''; }
       lastStep = sh.si;
+      if (sh.toolClip) { var cc = tclip.firstChild; cc.setAttribute('cx', sh.toolClip[0]); cc.setAttribute('cy', sh.toolClip[1]); cc.setAttribute('r', sh.toolClip[2]); toolsG.setAttribute('clip-path', 'url(#cine-tclip)'); }
+      else toolsG.removeAttribute('clip-path');
       // khung phụ (mặt cắt)
       if (sh.inset) { inset.hidden = false; Object.keys(IVL).forEach(function (v) { IVL[v].style.opacity = v === sh.inset.view ? 1 : 0; }); isvg.setAttribute('viewBox', sh.inset.cam.join(' ')); inset.querySelector('.ci-l').textContent = sh.inset.label || ''; }
       else inset.hidden = true;

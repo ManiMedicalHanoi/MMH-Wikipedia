@@ -38,3 +38,8 @@ App tĩnh: `index.html` + `app.js` + `app.css`, dữ liệu `data/*.js` do `tool
     khung mặt cắt dọc (`eyeSection` + `o.lens`) cho thấy TTT trong túi bao; khâu = kim cong 3/8 vòng xoay quanh tâm kim (`ndlR1` / `ndlR2`, kìm kẹp kim đổi tay), chỉ thả lỏng.
     Dụng cụ vào tiền phòng khai `port: M | SP` ⇒ cine.js xoay thân quanh vết mổ (không đi lệch vết mổ phụ). Giới thiệu sản phẩm MANI (`hero`) đặt SAU cảnh dao / chỉ thao tác, 13 giây, chữ hiện từng dòng (người dùng chốt).
   - Đã có: Phaco (QĐ 3517 số 185; gắn m9-191, 192, 193, 195, 196, 189, 190, 188, 197, 198, 199, 137). Giao diện tổng thể kiểu MMH Market Radar (trang bìa 2 nhánh, nhóm thủ thuật, trang sản phẩm điện ảnh) — chưa làm, chờ người dùng chốt Phaco.
+- **Bóc màng trước võng mạc (v2.1, 11/12/2026, người dùng yêu cầu — bản thử theo cách làm "gói tham chiếu")**: `stories-erm.js` (m9-207, QĐ 3517 số 201), 8 bước, 3 lớp hình:
+  nhìn chính diện (3 cổng pars plana 3,5 mm) · mặt cắt dọc (`eyeSection` thêm `ora` = ora serrata đúng mm, `cav` = lớp trong buồng dịch kính: gel, mặt nạ cắt `vmc`, màng hyaloid sau) ·
+  đáy mắt `fundus` (mắt phải, gai thị bên phải, `erm` = màng + nếp nhăn + mạch co kéo / bình thường + mép bóc `#a-ermFront`) kèm khung phụ `macula` (cắt lớp hoàng điểm trước / sau bóc).
+  `cine.js`: `shot.toolClip = [cx, cy, r]` che phần dụng cụ ngoài vùng nhìn. Nguồn từng điểm vẽ: `docs/tham-chieu/<thủ thuật>.md` — thủ thuật mới làm gói tham chiếu này trước khi vẽ.
+  Lưu ý kỹ thuật: `<clipPath>` không nhận `<g>` (đặt transform lên hình); 2 hiệu ứng cùng thuộc tính trong 1 cảnh sẽ đè nhau (bọc thêm 1 nhóm).

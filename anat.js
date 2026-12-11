@@ -2,7 +2,8 @@
    Khung thế giới 1600 × 900. Ánh sáng chung: từ trên-trái. Chỉ dùng gradient (không filter nặng) để máy quay phóng to mượt.
    Mỗi view trả về chuỗi SVG <g>; điểm giải phẫu đặt tên ở ANAT.P[view] để kịch bản (stories.js) neo dụng cụ, đường rạch.
    Views: eyeFront (nhãn cầu nhìn chính diện) · eyeSection (mặt cắt dọc, giác mạc quay trái) · gonio (góc tiền phòng qua kính soi góc)
-          toothSection (răng hàm lớn cắt dọc) · toothCrown (răng hàm nhìn ngoài, trên lợi) */
+          toothSection (răng hàm lớn cắt dọc) · toothCrown (răng hàm nhìn ngoài, trên lợi)
+          fundus (đáy mắt qua hệ thống góc rộng) · macula (mặt cắt hoàng điểm phóng to, các lớp võng mạc) */
 (function () {
   'use strict';
   var R = Math.PI / 180;
@@ -105,12 +106,15 @@
   }
 
   /* ---------- 2 · Mặt cắt dọc nhãn cầu (bổ đôi, giác mạc quay sang trái) ---------- */
-  var S = { cx: 880, cy: 450, R: 330, t: 20, ch: 9, rt: 9 };
+  // 1 mm ≈ 27,5 (bán kính trong ~12 mm); S.mm = số độ cung ứng với 1 mm trên mặt ngoài. Rìa giác mạc nửa trên ở góc ≈ 209,6°.
+  var S = { cx: 880, cy: 450, R: 330, t: 20, ch: 9, rt: 9, mm: 4.775 };
   P.eyeSection = {
     c: [S.cx, S.cy], R: S.R,
     at: function (deg, r) { return pol(S.cx, S.cy, r == null ? S.R : r, deg); },
     parsUp: pol(S.cx, S.cy, S.R, 222), parsLo: pol(S.cx, S.cy, S.R, 138),
-    macula: [S.cx + S.R - S.t - S.ch - S.rt - 3, S.cy], angleUp: [611, 302], schlemmUp: [598, 291], corApex: [520, 450]
+    macula: [S.cx + S.R - S.t - S.ch - S.rt - 3, S.cy], angleUp: [611, 302], schlemmUp: [598, 291], corApex: [520, 450],
+    // góc (độ) của điểm cách rìa d mm trên mặt ngoài nhãn cầu; nửa trên (up) / nửa dưới
+    limbDeg: function (d, lower) { var a = 209.6 + d * S.mm; return lower ? 360 - a : a; }, mmPx: 27.5, ri: S.R - S.t - S.ch - S.rt, disc: [1176, 514]
   };
   function eyeSection(o) {
     o = o || {}; var g = '', rr = rnd(11), i, ri = S.R - S.t - S.ch - S.rt;
@@ -129,9 +133,17 @@
     // thể dịch kính: mặt trong lõm (tối dần ra mép)
     g += '<circle cx="' + S.cx + '" cy="' + S.cy + '" r="' + (S.R - S.t) + '" fill="url(#a-cav2)"/>';
     // hắc mạc + võng mạc (từ ora serrata vòng ra sau) — dải có bóng
-    g += '<path d="' + ring(S.cx, S.cy, S.R - S.t - S.ch, S.R - S.t, 213, 507) + '" fill="url(#a-chor)"/>';
-    g += '<path id="a-retina" d="' + ring(S.cx, S.cy, ri, S.R - S.t - S.ch, 213, 507) + '" fill="url(#a-ret)"/>';
-    g += '<path d="' + arc(S.cx, S.cy, ri + 1, 218, 502) + '" stroke="#fbd2b6" stroke-width="2" fill="none" opacity=".9"/>';
+    // o.ora: góc ora serrata (độ, nửa trên); mặc định 213 như bản Phaco. o.ora ⇒ vẽ thêm biểu mô pars plana từ rìa + 2 mm tới ora.
+    var oA = o.ora || 213, oB = 720 - oA;
+    g += '<path d="' + ring(S.cx, S.cy, S.R - S.t - S.ch, S.R - S.t, oA, oB) + '" fill="url(#a-chor)"/>';
+    if (o.ora) {
+      var pp0 = 209.6 + 2 * S.mm;
+      g += '<path d="' + ring(S.cx, S.cy, S.R - S.t - 6, S.R - S.t, pp0, oA + .5) + '" fill="#6d3a2c"/><path d="' + ring(S.cx, S.cy, S.R - S.t - 6, S.R - S.t, 720 - oA - .5 - 360, 360 - pp0) + '" fill="#6d3a2c"/>';
+      g += '<path d="' + arc(S.cx, S.cy, S.R - S.t - 6, pp0, oA) + '" stroke="#a7665a" stroke-width="1.4" fill="none"/><path d="' + arc(S.cx, S.cy, S.R - S.t - 6, 360 - oA, 360 - pp0) + '" stroke="#a7665a" stroke-width="1.4" fill="none"/>';
+    }
+    if (o.cav) g += o.cav; // lớp trong buồng dịch kính (gel, dịch truyền, khí) — nằm dưới võng mạc, dụng cụ vẽ ở lớp top
+    g += '<path id="a-retina" d="' + ring(S.cx, S.cy, ri, S.R - S.t - S.ch, oA, oB) + '" fill="url(#a-ret)"/>';
+    g += '<path d="' + arc(S.cx, S.cy, ri + 1, oA + 5, oB - 5) + '" stroke="#fbd2b6" stroke-width="2" fill="none" opacity=".9"/>';
     // mạch máu võng mạc trên mặt trong (gợi cảm giác lõm)
     g += '<g fill="none" stroke="#c4504a" stroke-linecap="round" opacity=".55">';
     for (i = 0; i < 7; i++) { var a0 = -60 + i * 20, p0 = pol(S.cx, S.cy, ri - 2, a0 * .2 + 8), p1 = pol(S.cx, S.cy, ri - 34 - rr() * 30, a0), p2 = pol(S.cx, S.cy, ri - 6, a0 * 1.6); g += '<path d="M1180 508 Q' + f(p1[0]) + ' ' + f(p1[1]) + ' ' + f(p2[0]) + ' ' + f(p2[1]) + '" stroke-width="' + f(1.6 + rr() * 1.6) + '"/>'; }
@@ -323,10 +335,176 @@
     return '<g class="a-toothCrown">' + g + '</g>';
   }
 
-  var VIEWS = { eyeFront: eyeFront, eyeSection: eyeSection, limbus: limbusSection, gonio: gonio, toothSection: toothSection, toothCrown: toothCrown };
+
+  /* ---------- 6 · Đáy mắt phẫu thuật viên nhìn qua hệ thống góc rộng / thấu kính (mắt phải, gai thị bên phải) ----------
+     Tỷ lệ 1 mm ≈ 40. Gai thị Ø ≈ 1,8 mm (r 36); hố trung tâm cách bờ thái dương gai thị ≈ 2,5 đường kính gai thị (≈ 4,5 mm tâm–tâm), thấp hơn tâm gai ~0,5 mm.
+     Cung mạch thái dương trên / dưới ôm hoàng điểm. o.erm ⇒ thêm màng trước võng mạc (#a-erm: tấm màng, nếp nhăn tỏa tia, vạch nhuộm #a-ermS)
+     và 2 bộ mạch quanh hoàng điểm: bị co kéo ngoằn ngoèo (#a-fvT) / bình thường (#a-fvN). Vùng bóc: clip #a-ermClip; mép bóc #a-ermFront xoay 32° quanh hố trung tâm (kịch bản đặt tf [dx, dy, 32] với c = hố trung tâm). */
+  var FU = { cx: 800, cy: 450, r: 405, disc: [952, 440], dr: 36, fov: [772, 462] };
+  P.fundus = { c: [FU.cx, FU.cy], r: FU.r, disc: FU.disc, fov: FU.fov, mm: 40 };
+  function crs(pts) { // đường cong mượt qua các điểm (Catmull-Rom ⇒ Bézier)
+    var d = 'M' + f(pts[0][0]) + ' ' + f(pts[0][1]);
+    for (var i = 1; i < pts.length; i++) { var p0 = pts[Math.max(0, i - 2)], p1 = pts[i - 1], p2 = pts[i], p3 = pts[Math.min(pts.length - 1, i + 1)];
+      d += 'C' + f(p1[0] + (p2[0] - p0[0]) / 6) + ' ' + f(p1[1] + (p2[1] - p0[1]) / 6) + ' ' + f(p2[0] - (p3[0] - p1[0]) / 6) + ' ' + f(p2[1] - (p3[1] - p1[1]) / 6) + ' ' + f(p2[0]) + ' ' + f(p2[1]); }
+    return d;
+  }
+  // mạch máu: thân nhỏ dần theo từng đoạn; tĩnh mạch sẫm, rộng; động mạch sáng hơn, hẹp, có ánh phản quang giữa lòng
+  function crsPts(pts, k) { // lấy mẫu dày trên đường Catmull-Rom
+    var out = [pts[0]];
+    for (var i = 1; i < pts.length; i++) { var p0 = pts[Math.max(0, i - 2)], p1 = pts[i - 1], p2 = pts[i], p3 = pts[Math.min(pts.length - 1, i + 1)];
+      for (var j = 1; j <= k; j++) { var t = j / k, t2 = t * t, t3 = t2 * t;
+        out.push([0, 1].map(function (c) { return .5 * (2 * p1[c] + (-p0[c] + p2[c]) * t + (2 * p0[c] - 5 * p1[c] + 4 * p2[c] - p3[c]) * t2 + (-p0[c] + 3 * p1[c] - 3 * p2[c] + p3[c]) * t3); })); } }
+    return out;
+  }
+  // mạch máu: thân nhỏ dần từ gốc ra ngọn; tĩnh mạch sẫm, rộng; động mạch sáng hơn, hẹp, có ánh phản quang giữa lòng
+  function vessel(pts, w0, w1, vein) {
+    var q = crsPts(pts, 8), col = vein ? '#7e1d1c' : '#bd3f2b', hl = vein ? '#a3403a' : '#ec9a83', g = '', N = 6, n = q.length - 1;
+    for (var c = 0; c < N; c++) { var a = Math.floor(c * n / N), b = Math.floor((c + 1) * n / N), d = '';
+      for (var i = a; i <= b; i++) d += (i === a ? 'M' : 'L') + f(q[i][0]) + ' ' + f(q[i][1]);
+      g += '<path d="' + d + '" stroke="' + col + '" stroke-width="' + f(w0 + (w1 - w0) * c / (N - 1)) + '" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'; }
+    var all = q.map(function (p, i) { return (i ? 'L' : 'M') + f(p[0]) + ' ' + f(p[1]); }).join('');
+    return g + '<path d="' + all + '" stroke="' + hl + '" stroke-width="' + f(Math.max(.8, w1 * .3)) + '" fill="none" stroke-linecap="round" opacity="' + (vein ? .45 : .8) + '"/>';
+  }
+  // mạch nhỏ quanh hoàng điểm: bình thường (thẳng, tỏa về phía hố trung tâm) và bị màng co kéo (ngoằn ngoèo, kéo về tâm co)
+  var FV = [[[700, 330], [716, 368], [728, 402], [736, 428]], [[612, 352], [640, 388], [672, 420], [700, 440]], [[560, 410], [610, 430], [660, 446], [700, 456]],
+    [[704, 598], [718, 560], [730, 526], [738, 500]], [[612, 574], [642, 540], [676, 510], [702, 488]], [[560, 516], [610, 500], [662, 484], [702, 474]],
+    [[860, 346], [846, 380], [830, 410], [814, 432]], [[870, 580], [852, 544], [834, 512], [816, 490]]];
+  function fvSet(tort) {
+    return FV.map(function (L, k) {
+      var pts = L.map(function (p, i) {
+        if (!tort || i === 0) return p;
+        var dx = FU.fov[0] + 4 - p[0], dy = FU.fov[1] - 2 - p[1], pull = .12 * i, s = (i % 2 ? 1 : -1) * (7 + k % 3 * 2);
+        var L0 = Math.hypot(dx, dy) || 1; return [p[0] + dx * pull + (-dy / L0) * s, p[1] + dy * pull + (dx / L0) * s];
+      });
+      if (tort) { var q = []; for (var i = 0; i < pts.length - 1; i++) { q.push(pts[i]); var a = pts[i], b = pts[i + 1], mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2, dx = b[0] - a[0], dy = b[1] - a[1], L1 = Math.hypot(dx, dy) || 1, s2 = (i % 2 ? -1 : 1) * 9; q.push([mx - dy / L1 * s2, my + dx / L1 * s2]); } q.push(pts[pts.length - 1]); pts = q; }
+      return vessel(pts, 3.6, 2.2, k % 2 === 0);
+    }).join('');
+  }
+  function ermBlob(cx, cy, r, seed) { var rr = rnd(seed), pts = []; for (var i = 0; i < 14; i++) { var a = i / 14 * 360, k = r * (.82 + rr() * .3); pts.push(pol(cx, cy, k, a)); } pts.push(pts[0], pts[1], pts[2]); return crs(pts) + 'Z'; }
+  function fundus(o) {
+    o = o || {}; var g = '', i, rr = rnd(23), D = FU.disc, Fv = FU.fov;
+    g += '<defs><clipPath id="a-fclip"><circle cx="' + FU.cx + '" cy="' + FU.cy + '" r="' + FU.r + '"/></clipPath>' +
+      '<radialGradient id="a-fund" cx=".6" cy=".48" r=".62"><stop offset="0" stop-color="#ef8a4c"/><stop offset=".45" stop-color="#dd6b34"/><stop offset=".8" stop-color="#b8461f"/><stop offset="1" stop-color="#7d2a12"/></radialGradient>' +
+      '<radialGradient id="a-mac" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#6e2410" stop-opacity=".75"/><stop offset=".45" stop-color="#8a3216" stop-opacity=".45"/><stop offset="1" stop-color="#8a3216" stop-opacity="0"/></radialGradient>' +
+      '<radialGradient id="a-disc" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff4dc"/><stop offset=".38" stop-color="#fbe0b2"/><stop offset=".72" stop-color="#f2b67f"/><stop offset="1" stop-color="#e3925e"/></radialGradient>' +
+      '<radialGradient id="a-fvig" cx=".5" cy=".5" r=".5"><stop offset=".72" stop-color="#000" stop-opacity="0"/><stop offset=".93" stop-color="#000" stop-opacity=".35"/><stop offset="1" stop-color="#000" stop-opacity=".85"/></radialGradient>' +
+      '<radialGradient id="a-ermG" cx=".45" cy=".4" r=".6"><stop offset="0" stop-color="#ffffff" stop-opacity=".42"/><stop offset=".6" stop-color="#f3f6fa" stop-opacity=".26"/><stop offset="1" stop-color="#e9eef4" stop-opacity=".14"/></radialGradient>' +
+      '<clipPath id="a-ermClip"><rect id="a-ermFront" x="' + (Fv[0] - 175) + '" y="' + (Fv[1] - 400) + '" width="900" height="800" transform="rotate(32 ' + Fv[0] + ' ' + Fv[1] + ')"/></clipPath></defs>';
+    g += '<rect x="-900" y="-700" width="3400" height="2300" fill="#05070a"/>';
+    g += '<g clip-path="url(#a-fclip)">';
+    g += '<circle cx="' + FU.cx + '" cy="' + FU.cy + '" r="' + FU.r + '" fill="url(#a-fund)"/>';
+    // vân hắc mạc (rất mờ)
+    g += '<g fill="#a63a18" opacity=".16">';
+    for (i = 0; i < 90; i++) { var p = pol(FU.cx, FU.cy, 120 + rr() * 300, rr() * 360); g += '<ellipse cx="' + f(p[0]) + '" cy="' + f(p[1]) + '" rx="' + f(14 + rr() * 26) + '" ry="' + f(5 + rr() * 8) + '" transform="rotate(' + f(rr() * 180) + ' ' + f(p[0]) + ' ' + f(p[1]) + ')"/>'; }
+    g += '</g>';
+    // hoàng điểm sẫm màu + hố trung tâm
+    g += '<circle cx="' + Fv[0] + '" cy="' + Fv[1] + '" r="150" fill="url(#a-mac)"/>';
+    g += '<circle id="a-fovR" cx="' + Fv[0] + '" cy="' + Fv[1] + '" r="4" fill="#fff6e8" opacity=".85"/><circle cx="' + Fv[0] + '" cy="' + Fv[1] + '" r="18" fill="none" stroke="#ffd9b8" stroke-width="1.4" opacity=".35"/>';
+    // mạch lớn: cung thái dương trên / dưới, mạch phía mũi
+    var VV = [
+      [[[D[0] - 10, D[1] - 18], [906, 372], [836, 326], [740, 304], [632, 316], [530, 352], [440, 404]], 9, 5.5, 1],
+      [[[D[0] - 16, D[1] - 10], [890, 388], [826, 348], [734, 330], [640, 340], [546, 374], [462, 420]], 6.4, 3.8, 0],
+      [[[D[0] - 10, D[1] + 18], [904, 516], [834, 572], [738, 596], [628, 588], [528, 552], [444, 500]], 9, 5.5, 1],
+      [[[D[0] - 16, D[1] + 10], [888, 500], [822, 548], [730, 572], [636, 566], [544, 532], [466, 486]], 6.4, 3.8, 0],
+      [[[D[0] + 6, D[1] - 22], [990, 366], [1040, 300], [1096, 226], [1140, 170]], 7.6, 4.6, 1],
+      [[[D[0] + 12, D[1] - 16], [1004, 378], [1066, 318], [1130, 262], [1188, 214]], 5.6, 3.4, 0],
+      [[[D[0] + 6, D[1] + 22], [992, 512], [1046, 584], [1100, 660], [1140, 720]], 7.6, 4.6, 1],
+      [[[D[0] + 12, D[1] + 16], [1006, 500], [1070, 560], [1136, 620], [1196, 668]], 5.6, 3.4, 0],
+      [[[D[0] + 30, D[1] - 2], [1060, 432], [1140, 424], [1210, 420]], 4.8, 3, 1],
+      [[[D[0] + 30, D[1] + 6], [1060, 452], [1142, 458], [1210, 466]], 3.8, 2.4, 0]
+    ];
+    VV.forEach(function (v) { g += vessel(v[0], v[1], v[2], !!v[3]); });
+    // nhánh nhỏ từ cung mạch ra chu biên
+    [[[530, 352], [470, 300], [420, 260]], [[632, 316], [610, 250], [598, 190]], [[528, 552], [470, 600], [420, 640]], [[628, 588], [606, 650], [596, 710]], [[740, 304], [744, 240], [752, 170]], [[738, 596], [742, 660], [750, 730]]]
+      .forEach(function (v, k) { g += vessel(v, 3.4, 2.4, k % 2 === 0); });
+    // mạch quanh hoàng điểm
+    if (o.erm) g += '<g id="a-fvN" opacity="0">' + fvSet(false) + '</g><g id="a-fvT">' + fvSet(true) + '</g>';
+    else g += fvSet(false);
+    // gai thị: viền, lõm gai, mạch đi ra
+    g += '<circle cx="' + D[0] + '" cy="' + D[1] + '" r="' + (FU.dr + 4) + '" fill="#f0c38e" opacity=".55"/>';
+    g += '<circle cx="' + D[0] + '" cy="' + D[1] + '" r="' + FU.dr + '" fill="url(#a-disc)"/>';
+    g += '<ellipse cx="' + (D[0] + 4) + '" cy="' + D[1] + '" rx="13" ry="15" fill="#fffaf0" opacity=".9"/>';
+    g += '<path d="M' + (D[0] - 2) + ' ' + (D[1] - 30) + ' L' + (D[0] - 4) + ' ' + (D[1] + 30) + '" stroke="#8f2622" stroke-width="5" opacity=".75"/>';
+    if (o.erm) {
+      // màng trước võng mạc: tấm màng óng ánh phủ vùng hoàng điểm, nếp nhăn tỏa tia từ tâm co kéo
+      var blob = ermBlob(Fv[0], Fv[1], 132, 5), st = '', rs = rnd(31);
+      for (i = 0; i < 7; i++) { var c0 = pol(Fv[0], Fv[1], 50 + rs() * 50, rs() * 360), c1 = pol(c0[0], c0[1], 40 + rs() * 30, rs() * 360), c2 = pol(c0[0], c0[1], 30, rs() * 360); st += '<path d="M' + f(c1[0]) + ' ' + f(c1[1]) + 'Q' + f(c2[0]) + ' ' + f(c2[1]) + ' ' + f(c0[0]) + ' ' + f(c0[1]) + '" stroke-width="1.2"/>'; }
+      for (i = 0; i < 18; i++) { var a = i / 18 * 360 + rs() * 12, r0 = 22 + rs() * 18, r1 = 80 + rs() * 44, m = pol(Fv[0], Fv[1], (r0 + r1) / 2, a + (rs() - .5) * 10), q0 = pol(Fv[0], Fv[1], r0, a), q1 = pol(Fv[0], Fv[1], r1, a + (rs() - .5) * 6);
+        st += '<path d="M' + f(q0[0]) + ' ' + f(q0[1]) + 'Q' + f(m[0]) + ' ' + f(m[1]) + ' ' + f(q1[0]) + ' ' + f(q1[1]) + '" stroke-width="' + f(1 + rs() * 1.4) + '"/>'; }
+      g += '<g id="a-erm" clip-path="url(#a-ermClip)"><path d="' + blob + '" fill="url(#a-ermG)" stroke="#ffffff" stroke-opacity=".24" stroke-width="2"/>' +
+        '<g id="a-ermStr" stroke="#ffffff" stroke-opacity=".3" fill="none" stroke-linecap="round">' + st + '</g>' +
+        '<path id="a-ermS" d="' + blob + '" fill="#2f63c9" opacity="0"/>' +
+        '<ellipse cx="' + (Fv[0] - 40) + '" cy="' + (Fv[1] - 46) + '" rx="46" ry="14" fill="#ffffff" opacity=".28" transform="rotate(-24 ' + (Fv[0] - 40) + ' ' + (Fv[1] - 46) + ')"/></g>';
+    }
+    if (o.under) g += o.under;
+    g += '</g>';
+    g += '<circle cx="' + FU.cx + '" cy="' + FU.cy + '" r="' + FU.r + '" fill="url(#a-fvig)"/>';
+    g += '<circle cx="' + FU.cx + '" cy="' + FU.cy + '" r="' + (FU.r + 2) + '" fill="none" stroke="#1d2530" stroke-width="5"/>';
+    if (o.top) g += o.top;
+    return '<g class="a-fundus">' + g + '</g>';
+  }
+
+  /* ---------- 7 · Mặt cắt hoàng điểm phóng to (kiểu ảnh cắt lớp OCT vẽ màu theo mô học) ----------
+     Các lớp từ trong (phía dịch kính, trên) ra ngoài: sợi thần kinh · hạch · rối trong · nhân trong · rối ngoài · nhân ngoài · màng giới hạn ngoài / vùng ellipsoid · đoạn ngoài tế bào cảm thụ · biểu mô sắc tố, rồi hắc mạc.
+     Hố trung tâm ở x = 800 (các lớp trong mỏng dần, lớp nhân ngoài dày lên). o.erm ⇒ thêm trạng thái có màng: võng mạc dày, hố trung tâm nông, bề mặt nhăn (#a-retE),
+     màng sáng trên bề mặt (#a-ermL) + mũi tên co kéo (#a-ermArr); trạng thái sau bóc (#a-retN, mặc định ẩn khi o.erm). */
+  P.macula = { fov: [800, 0], base: 640, surf: function (x, erm) { return MAC.surf(x, erm); } };
+  var MAC = (function () {
+    var BASE = 640, LAY = [['#6b2a20', 10], ['#e7ab92', 16], ['#fbe6db', 7], ['#e9b39f', 74, 'onl']];
+    var INNER = [['#f0c4b2', 16], ['#e2a28f', 40], ['#f1c9b9', 34], ['#e6af9c', 34], ['#f7dfd3', 38]]; // rối ngoài · nhân trong · rối trong · hạch · sợi thần kinh
+    function gp(x, w) { var u = (x - 800) / w; return Math.exp(-u * u); }
+    function bounds(x, erm) {
+      var g = gp(x, erm ? 170 : 150), y = BASE, out = [y], k;
+      for (k = 0; k < LAY.length; k++) { var t = LAY[k][1]; if (LAY[k][2] === 'onl') t = t * (1 + .35 * g) * (erm ? 1.25 : 1); y -= t; out.push(y); }
+      var nfl = 1 + .5 * clamp01((x - 800) / 800); // sợi thần kinh dày hơn về phía gai thị (bên phải)
+      for (k = 0; k < INNER.length; k++) { var ti = INNER[k][1] * (1 - (erm ? .3 : .94) * g) * (erm ? 1.5 : 1) * (k === 4 ? nfl : 1); y -= ti; out.push(y); }
+      if (erm) { var amp = 7 * Math.max(0, 1 - Math.abs(x - 800) / 620), wv = Math.sin(x / 23) * amp + Math.sin(x / 9.5) * amp * .35; out = out.map(function (v, i) { return i > 4 ? v + wv * (i - 4) / 5 : v; }); }
+      return out;
+    }
+    function clamp01(v) { return v < 0 ? 0 : v > 1 ? 1 : v; }
+    function surf(x, erm) { var b = bounds(x, erm); return b[b.length - 1]; }
+    function layers(erm, id) {
+      var xs = [], x, k, cols = LAY.map(function (l) { return l[0]; }).concat(INNER.map(function (l) { return l[0]; })), B = [];
+      for (x = -40; x <= 1640; x += 8) { xs.push(x); B.push(bounds(x, erm)); }
+      var g = '<g id="' + id + '">';
+      for (k = 0; k < cols.length; k++) {
+        var d = '';
+        for (var i = 0; i < xs.length; i++) d += (i ? 'L' : 'M') + xs[i] + ' ' + f(B[i][k]);
+        for (i = xs.length - 1; i >= 0; i--) d += 'L' + xs[i] + ' ' + f(B[i][k + 1]);
+        g += '<path d="' + d + 'Z" fill="' + cols[k] + '"/>';
+      }
+      // vạch ranh giới mảnh + màng giới hạn trong (đường sáng trên cùng)
+      var top = '', ezl = '';
+      for (i = 0; i < xs.length; i++) { top += (i ? 'L' : 'M') + xs[i] + ' ' + f(B[i][B[i].length - 1]); ezl += (i ? 'L' : 'M') + xs[i] + ' ' + f(B[i][3]); }
+      g += '<path d="' + ezl + '" stroke="#fff4ec" stroke-width="2.4" fill="none" opacity=".9"/><path d="' + top + '" stroke="#fff6f0" stroke-width="3" fill="none"/>';
+      return g + '</g>';
+    }
+    return { surf: surf, layers: layers, BASE: BASE };
+  })();
+  function macula(o) {
+    o = o || {}; var g = '', rr = rnd(41), i;
+    g += '<rect x="-200" y="-400" width="2000" height="1700" fill="#eef4f9"/>';
+    // hắc mạc + củng mạc
+    g += '<rect x="-200" y="' + MAC.BASE + '" width="2000" height="150" fill="url(#a-chor)"/><rect x="-200" y="' + (MAC.BASE + 150) + '" width="2000" height="400" fill="url(#a-sclS)"/>';
+    g += '<g fill="#5a1714" opacity=".55">';
+    for (i = 0; i < 46; i++) { var x = -150 + rr() * 1900, y = MAC.BASE + 30 + rr() * 100; g += '<ellipse cx="' + f(x) + '" cy="' + f(y) + '" rx="' + f(10 + rr() * 18) + '" ry="' + f(6 + rr() * 8) + '"/>'; }
+    g += '</g>';
+    if (o.erm) {
+      g += MAC.layers(false, 'a-retN').replace('<g id="a-retN">', '<g id="a-retN" opacity="0">') + MAC.layers(true, 'a-retE');
+      // màng trước võng mạc: dải trắng bám bề mặt, có nếp gấp nhỏ
+      var d = '', dA = '';
+      for (var x2 = 120; x2 <= 1480; x2 += 6) { var y2 = MAC.surf(x2, true) - 5 - Math.abs(Math.sin(x2 / 31)) * 3; d += (x2 === 120 ? 'M' : 'L') + x2 + ' ' + f(y2); }
+      g += '<g id="a-ermL"><path d="' + d + '" stroke="#ffffff" stroke-width="10" fill="none" stroke-linecap="round"/><path d="' + d + '" stroke="#9db4c9" stroke-width="1.6" fill="none" opacity=".8" transform="translate(0 4)"/></g>';
+      g += '<g id="a-ermArr" fill="#b23c38">' + [[330, 1], [560, 1], [1040, -1], [1270, -1]].map(function (q) { var y3 = MAC.surf(q[0], true) - 34, s = q[1]; return '<path d="M' + (q[0] - 40 * s) + ' ' + f(y3) + ' L' + (q[0] + 26 * s) + ' ' + f(y3) + '" stroke="#b23c38" stroke-width="5"/><path d="M' + (q[0] + 44 * s) + ' ' + f(y3) + ' L' + (q[0] + 22 * s) + ' ' + f(y3 - 12) + ' L' + (q[0] + 22 * s) + ' ' + f(y3 + 12) + 'Z"/>'; }).join('') + '</g>';
+    } else g += MAC.layers(false, 'a-retN');
+    if (o.top) g += o.top;
+    return '<g class="a-macula">' + g + '</g>';
+  }
+
+  var VIEWS = { eyeFront: eyeFront, eyeSection: eyeSection, limbus: limbusSection, gonio: gonio, toothSection: toothSection, toothCrown: toothCrown, fundus: fundus, macula: macula };
   window.ANAT = {
     defs: DEFS, P: P, pol: pol, arc: arc, ring: ring, f: f,
-    draw: function (view, o) { return (VIEWS[view] || eyeFront)(o); },
+    draw: function (view, o) { return (VIEWS[view] || eyeFront)(o); }, crs: crs,
     T_PULP: T_PULP, T_OUT: T_OUT, T_DEJ: T_DEJ
   };
 })();
