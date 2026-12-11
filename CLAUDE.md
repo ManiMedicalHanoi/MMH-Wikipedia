@@ -43,3 +43,6 @@ App tĩnh: `index.html` + `app.js` + `app.css`, dữ liệu `data/*.js` do `tool
   đáy mắt `fundus` (mắt phải, gai thị bên phải, `erm` = màng + nếp nhăn + mạch co kéo / bình thường + mép bóc `#a-ermFront`) kèm khung phụ `macula` (cắt lớp hoàng điểm trước / sau bóc).
   `cine.js`: `shot.toolClip = [cx, cy, r]` che phần dụng cụ ngoài vùng nhìn. Nguồn từng điểm vẽ: `docs/tham-chieu/<thủ thuật>.md` — thủ thuật mới làm gói tham chiếu này trước khi vẽ.
   Lưu ý kỹ thuật: `<clipPath>` không nhận `<g>` (đặt transform lên hình); 2 hiệu ứng cùng thuộc tính trong 1 cảnh sẽ đè nhau (bọc thêm 1 nhóm).
+  v2.2 (11/12/2026, phản hồi người dùng: kìm mờ, vạt màng xanh lạ, phải bóc từ từ): kìm vi phẫu trong cảnh bóc = ảnh thật catalogue S0038 (VN) trang 2, đầu kìm mở / đóng (`img/p/kv-open`, `kv-shut`, dựng bằng `tools/assets_kv.py`, gần 1:1 nên nét),
+  hai ảnh chồng tại cùng điểm kẹp, đổi qua lại theo độ mở ngàm. Bóc màng = mô hình `peelFx` trong stories-erm.js: mép bóc cong tiến dần (cắt vùng màng còn lại bằng `#a-ermFront`), phần đã tách gấp ngược trong mờ về phía ngàm,
+  kẹp → kéo → nhả, kẹp lại → kéo → rời hẳn ⇒ nắm màng trong ngàm ⇒ rút ra ngoài qua cannula (màng không ở lại trong mắt). cine.js có thêm fx `k: 'fn'` (hàm tự vẽ theo tiến độ, tua chính xác).

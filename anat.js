@@ -339,7 +339,7 @@
   /* ---------- 6 · Đáy mắt phẫu thuật viên nhìn qua hệ thống góc rộng / thấu kính (mắt phải, gai thị bên phải) ----------
      Tỷ lệ 1 mm ≈ 40. Gai thị Ø ≈ 1,8 mm (r 36); hố trung tâm cách bờ thái dương gai thị ≈ 2,5 đường kính gai thị (≈ 4,5 mm tâm–tâm), thấp hơn tâm gai ~0,5 mm.
      Cung mạch thái dương trên / dưới ôm hoàng điểm. o.erm ⇒ thêm màng trước võng mạc (#a-erm: tấm màng, nếp nhăn tỏa tia, vạch nhuộm #a-ermS)
-     và 2 bộ mạch quanh hoàng điểm: bị co kéo ngoằn ngoèo (#a-fvT) / bình thường (#a-fvN). Vùng bóc: clip #a-ermClip; mép bóc #a-ermFront xoay 32° quanh hố trung tâm (kịch bản đặt tf [dx, dy, 32] với c = hố trung tâm). */
+     và 2 bộ mạch quanh hoàng điểm: bị co kéo ngoằn ngoèo (#a-fvT) / bình thường (#a-fvN). Vùng còn màng: clip #a-ermClip ▸ path #a-ermFront (kịch bản vẽ lại mép bóc theo tiến độ bằng fx 'fn'). */
   var FU = { cx: 800, cy: 450, r: 405, disc: [952, 440], dr: 36, fov: [772, 462] };
   P.fundus = { c: [FU.cx, FU.cy], r: FU.r, disc: FU.disc, fov: FU.fov, mm: 40 };
   function crs(pts) { // đường cong mượt qua các điểm (Catmull-Rom ⇒ Bézier)
@@ -380,7 +380,10 @@
       return vessel(pts, 3.6, 2.2, k % 2 === 0);
     }).join('');
   }
-  function ermBlob(cx, cy, r, seed) { var rr = rnd(seed), pts = []; for (var i = 0; i < 14; i++) { var a = i / 14 * 360, k = r * (.82 + rr() * .3); pts.push(pol(cx, cy, k, a)); } pts.push(pts[0], pts[1], pts[2]); return crs(pts) + 'Z'; }
+  var ERMR = [];
+  function ermBlob(cx, cy, r, seed) { var rr = rnd(seed), pts = []; ERMR = []; for (var i = 0; i < 14; i++) { var a = i / 14 * 360, k = r * (.82 + rr() * .3); ERMR.push(k); pts.push(pol(cx, cy, k, a)); } pts.push(pts[0], pts[1], pts[2]); return crs(pts) + 'Z'; }
+  // bán kính màng theo hướng (độ) — để kịch bản tìm chỗ mép bóc cắt bờ màng
+  P.fundus.ermR = function (a) { if (!ERMR.length) ermBlob(FU.fov[0], FU.fov[1], 132, 5); var x = ((a % 360) + 360) % 360 / (360 / 14), i = Math.floor(x), t = x - i; return ERMR[i % 14] * (1 - t) + ERMR[(i + 1) % 14] * t; };
   function fundus(o) {
     o = o || {}; var g = '', i, rr = rnd(23), D = FU.disc, Fv = FU.fov;
     g += '<defs><clipPath id="a-fclip"><circle cx="' + FU.cx + '" cy="' + FU.cy + '" r="' + FU.r + '"/></clipPath>' +
@@ -389,7 +392,7 @@
       '<radialGradient id="a-disc" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff4dc"/><stop offset=".38" stop-color="#fbe0b2"/><stop offset=".72" stop-color="#f2b67f"/><stop offset="1" stop-color="#e3925e"/></radialGradient>' +
       '<radialGradient id="a-fvig" cx=".5" cy=".5" r=".5"><stop offset=".72" stop-color="#000" stop-opacity="0"/><stop offset=".93" stop-color="#000" stop-opacity=".35"/><stop offset="1" stop-color="#000" stop-opacity=".85"/></radialGradient>' +
       '<radialGradient id="a-ermG" cx=".45" cy=".4" r=".6"><stop offset="0" stop-color="#ffffff" stop-opacity=".42"/><stop offset=".6" stop-color="#f3f6fa" stop-opacity=".26"/><stop offset="1" stop-color="#e9eef4" stop-opacity=".14"/></radialGradient>' +
-      '<clipPath id="a-ermClip"><rect id="a-ermFront" x="' + (Fv[0] - 175) + '" y="' + (Fv[1] - 400) + '" width="900" height="800" transform="rotate(32 ' + Fv[0] + ' ' + Fv[1] + ')"/></clipPath></defs>';
+      '<clipPath id="a-ermClip"><path id="a-ermFront" d="M0 0H1600V900H0Z"/></clipPath></defs>';
     g += '<rect x="-900" y="-700" width="3400" height="2300" fill="#05070a"/>';
     g += '<g clip-path="url(#a-fclip)">';
     g += '<circle cx="' + FU.cx + '" cy="' + FU.cy + '" r="' + FU.r + '" fill="url(#a-fund)"/>';

@@ -26,3 +26,9 @@ Liên kết: https://eyewiki.org/Epiretinal_Membrane · https://eyerounds.org/vi
 ## Chưa làm / cần bác sĩ duyệt
 - Mặt cắt dọc vẽ chung 3 cổng trên một mặt phẳng (sơ đồ); đèn nội nhãn đi qua cổng dưới.
 - Dạng hình màng và tốc độ bóc là minh họa; chưa đối chiếu với video ca mổ thật theo từng khung hình.
+
+## Cập nhật v2.2 (11/12/2026)
+
+- Ảnh kìm trong cảnh bóc: catalogue Kìm vi phẫu MANI S0038 (VN), trang 2 — ảnh đầu kìm mở và đóng (`img/p/kv-open.webp`, `kv-shut.webp`, `tools/assets_kv.py`).
+- Các thì bóc theo QTKT 6.5 + IFU kìm vi phẫu: đưa kìm vào khi đầu kìm đóng ⇒ mở ngàm sát mép màng, kẹp nhẹ tạo vạt ⇒ kéo song song bề mặt võng mạc ⇒ nhả, kẹp lại gần mép bóc ⇒ kéo tiếp đến khi màng rời hẳn ⇒ giữ nắm màng, đóng đầu kìm, rút ra qua cannula.
+- Phần cần bác sĩ duyệt: hướng kéo (tiếp tuyến), số lần kẹp lại, kích thước vạt.

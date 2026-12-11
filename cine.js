@@ -79,6 +79,8 @@
       el.style.opacity = lerp(from == null ? 0 : from, to == null ? 1 : to, q);
     } else if (fx.k === 'attr') {
       el.setAttribute(fx.attr, lerp(from, to, q).toFixed(3));
+    } else if (fx.k === 'fn') { // hình tính theo tiến độ (vd. mép bóc màng, vạt màng): fx.fn(el, q) — xác định theo q nên vẫn tua chính xác
+      fx.fn(el, q);
     } else if (fx.k === 'tf') {
       var f = from || [0, 0, 0, 1, 1], t = to || [0, 0, 0, 1, 1], c = fx.c || [0, 0];
       var v = f.map(function (x, i) { return lerp(x, t[i], q); });
