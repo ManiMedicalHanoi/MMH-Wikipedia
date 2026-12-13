@@ -49,3 +49,9 @@ App tĩnh: `index.html` + `app.js` + `app.css`, dữ liệu `data/*.js` do `tool
   v2.3 (11/12/2026, người dùng: kìm di chuyển bị giật): vị trí kìm + mép bóc tính từ MỘT dòng thời gian cho cả 6 cảnh bóc (nội suy bậc ba đơn điệu, `stG` trong stories-erm.js; dụng cụ khai `at(p)` thay `kf`),
   không lấy mẫu kf dày (mỗi đoạn kf tự tăng tốc / hãm ⇒ giật). Bóng đổ SVG (`#a-tool`) trên ảnh / dụng cụ rất lớn làm chậm khung hình ×3 ⇒ kìm ảnh thật + đèn nội nhãn ở đáy mắt `shadow: false`;
   dụng cụ trong suốt được ẩn hẳn (`display: none`). Video: dựng theo đồng hồ ảo của Playwright (`clock.install` + `pauseAt`, mỗi khung 1/30 s, hiệu ứng CSS đặt `currentTime`) — không dùng `recordVideo` (rơi khung).
+- **Mở bè từ phía trong bằng Móc mở vùng bè MANI (v2.4, 13/12/2026, người dùng yêu cầu — QĐ 3517 ngày 12/11/2025, quy trình 164, m9-168)**: `stories-trab.js`, 7 bước (5.4 chuẩn bị · 6.1 · 6.2 · 6.3 · 6.4 · 6.5 · kết quả theo định nghĩa mục 1),
+  3 lớp hình: mắt nhìn thẳng (đường mổ chính 10 giờ, phụ 7 giờ, vùng rạch 2 → 6 giờ nét đứt; mi + vành mi lấy từ Phaco qua `window.STORY_PARTS`) · kính soi góc `gonio` (`o.top`, `o.noFrame` để máy quay xuống dưới y 900)
+  · mặt cắt góc tiền phòng `angle` (mới trong anat.js, 1 mm ≈ 600: đường Schwalbe, vùng bè, ống Schlemm `A.P.angle.sc`, kênh góp, cựa củng mạc, thể mi, mống mắt).
+  Đầu móc trong kính soi góc = ảnh thật catalogue S0017 (`img/p/hk-g` / `hk-g2` lật đối xứng, `tools/assets_hk.py`); đầu móc đi trước, dải vùng bè mở phía sau, vạt vùng bè lật về tiền phòng — theo hoạt ảnh MANI trong catalogue.
+  Móc + vết rạch + vạt chạy theo MỘT dòng thời gian cho 5 cảnh (`timeline()` trong stories-trab.js). Gói tham chiếu + điểm cần bác sĩ duyệt (móc qua đường mổ nào, 1 hay 2 lượt rạch): `docs/tham-chieu/mo-be-tu-phia-trong.md`.
+  `window.STORIES` / `STORY_OF` nay gộp (stories.js không ghi đè kịch bản file khác).

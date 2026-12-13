@@ -238,9 +238,9 @@
 
   /* ---------- 3 · Góc tiền phòng qua kính soi góc ---------- */
   P.gonio = { c: [800, 1650], rTM: 1080, rSL: 1120, rSS: 1040 };
-  function gonio() {
-    var cx = 800, cy = 1650, g = '', i, rr = rnd(5);
-    g += '<rect x="0" y="0" width="1600" height="900" fill="#f4f6f8"/>';
+  function gonio(o) {
+    o = o || {}; var cx = 800, cy = 1650, g = '', i, rr = rnd(5);
+    g += '<rect x="0" y="0" width="1600" height="' + (o.noFrame ? 1200 : 900) + '" fill="#f4f6f8"/>';
     g += '<circle cx="' + cx + '" cy="' + cy + '" r="1230" fill="#eef3f7"/>';
     // giác mạc mặt sau (phía trên), đường Schwalbe
     g += '<path d="' + ring(cx, cy, 1120, 1230, 200, 340) + '" fill="#e9f1f7"/>';
@@ -258,8 +258,9 @@
     g += '<g stroke="#9cc8ef" stroke-opacity=".25">';
     for (i = 0; i < 90; i++) { var b = 202 + i * 1.53, q0 = pol(cx, cy, 760, b), q1 = pol(cx, cy, 958, b + (rr() - .5)); g += '<line x1="' + f(q0[0]) + '" y1="' + f(q0[1]) + '" x2="' + f(q1[0]) + '" y2="' + f(q1[1]) + '" stroke-width="' + f(1 + rr() * 2) + '"/>'; }
     g += '</g>';
+    if (o.top) g += o.top;
     // viền kính soi góc
-    g += '<rect x="0" y="0" width="1600" height="900" fill="none" stroke="#dfe5ec" stroke-width="30"/>';
+    if (!o.noFrame) g += '<rect x="0" y="0" width="1600" height="900" fill="none" stroke="#dfe5ec" stroke-width="30"/>';
     return '<g class="a-gonio">' + g + '</g>';
   }
 
@@ -504,7 +505,67 @@
     return '<g class="a-macula">' + g + '</g>';
   }
 
-  var VIEWS = { eyeFront: eyeFront, eyeSection: eyeSection, limbus: limbusSection, gonio: gonio, toothSection: toothSection, toothCrown: toothCrown, fundus: fundus, macula: macula };
+
+  /* ---------- 7 · Mặt cắt góc tiền phòng phóng đại (vùng bè, ống Schlemm) — 1 mm ≈ 600 ----------
+     Mặt phẳng cắt đi qua trục nhãn cầu (cắt dọc). Trên trái = khối củng mạc ⇄ giác mạc; dưới phải = tiền phòng.
+     Mặt trong: giác mạc ⇒ đường Schwalbe (tận cùng màng Descemet) ⇒ vùng bè (dài ≈ 0,75 mm, dày dần về phía sau) ⇒ cựa củng mạc ⇒ thể mi, chân mống mắt.
+     Ống Schlemm nằm ngay ngoài phần sau của vùng bè (dài ≈ 0,3 mm), có kênh góp đi ra ngoài củng mạc. */
+  P.angle = (function () {
+    var SW = [1040, 250], SS = [640, 560], L = Math.hypot(SS[0] - SW[0], SS[1] - SW[1]);
+    var u = [(SS[0] - SW[0]) / L, (SS[1] - SW[1]) / L], n = [-u[1], u[0]]; // n: từ mặt trong đi vào khối mô (ra ngoài nhãn cầu)
+    function at(t, d) { return [SW[0] + (SS[0] - SW[0]) * t + n[0] * d, SW[1] + (SS[1] - SW[1]) * t + n[1] * d]; }
+    function th(t) { return 26 + 92 * t; }
+    var sct = .6, scd = th(.6) + 18;
+    return { sw: SW, ss: SS, u: u, n: n, at: at, th: th, sc: at(sct, scd), sct: sct, scd: scd, scL: [.4, .8], scRx: 104, scRy: 17, rot: Math.atan2(u[1], u[0]) * 180 / Math.PI, mm: 600 };
+  })();
+  function angleView(o) {
+    o = o || {}; var g = '', rr = rnd(43), i, j, A = P.angle, at = A.at;
+    function pt(p) { return f(p[0]) + ' ' + f(p[1]); }
+    var ag = '<defs><linearGradient id="a-agS" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1600" y2="0"><stop offset="0" stop-color="#f6f7f9"/><stop offset=".55" stop-color="#eff2f5"/><stop offset=".7" stop-color="#e7eff6"/><stop offset="1" stop-color="#dce8f2"/></linearGradient>' +
+      '<linearGradient id="a-agTM" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dfc3a8"/><stop offset=".55" stop-color="#c39a78"/><stop offset="1" stop-color="#a87b59"/></linearGradient>' +
+      '<linearGradient id="a-agSC" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f9fd"/><stop offset="1" stop-color="#d3e2ef"/></linearGradient>' +
+      '<linearGradient id="a-agAQ" gradientUnits="userSpaceOnUse" x1="600" y1="200" x2="1600" y2="900"><stop offset="0" stop-color="#d9eaf7"/><stop offset="1" stop-color="#c3dbef"/></linearGradient></defs>';
+    g += ag + '<rect width="1600" height="900" fill="url(#a-agAQ)"/>';
+    var SW = A.sw, SS = A.ss;
+    // khối củng mạc ⇄ giác mạc: mặt trong giác mạc đi lên phải từ đường Schwalbe; phía sau cựa là mặt ngoài thể mi
+    var inner = 'C1250 175 1440 128 1640 96';
+    g += '<path d="M-20 -20 L1640 -20 L1640 96 C1440 128 1250 175 ' + pt(SW) + ' L' + pt(SS) + ' L' + pt(at(1.12, 30)) + ' C' + pt(at(1.3, 70)) + ' 620 780 600 920 L-20 920 Z" fill="url(#a-agS)"/>';
+    // vân sợi củng mạc (cong theo nhãn cầu) + lá nhu mô giác mạc
+    g += '<g stroke="#dfe4ea" stroke-width="2" fill="none">';
+    for (i = 0; i < 11; i++) g += '<path d="M-20 ' + (40 + i * 52) + ' C200 ' + (20 + i * 48) + ' 420 ' + (-10 + i * 42) + ' 700 ' + (-40 + i * 34) + '"/>';
+    g += '</g><g stroke="#d8e6f1" stroke-width="1.6" fill="none">';
+    for (i = 0; i < 7; i++) g += '<path d="M' + (980 - i * 40) + ' ' + (150 - i * 26) + ' C1200 ' + (110 - i * 24) + ' 1420 ' + (70 - i * 22) + ' 1640 ' + (44 - i * 20) + '"/>';
+    g += '</g>';
+    // nội mô + màng Descemet: dừng ở đường Schwalbe
+    g += '<path d="M1640 96 ' + 'C1440 128 1250 175 ' + pt(SW) + '" stroke="#9fb9d0" stroke-width="4" fill="none"/>';
+    g += '<path d="M' + pt(at(-.03, 6)) + 'L' + pt(at(.03, -4)) + '" stroke="#f2e6c4" stroke-width="12" stroke-linecap="round"/>';
+    // kênh góp: từ thành ngoài ống Schlemm đi ra ngoài củng mạc
+    var c1 = A.at(.5, A.scd + 14), c2 = A.at(.72, A.scd + 14);
+    g += '<g id="a-agCC" stroke="#bfd0e0" stroke-width="16" fill="none" stroke-linecap="round"><path d="M' + pt(c1) + ' C' + pt(at(.46, A.scd + 110)) + ' ' + pt(at(.32, A.scd + 160)) + ' ' + pt(at(.2, A.scd + 260)) + '"/><path d="M' + pt(c2) + ' C' + pt(at(.74, A.scd + 120)) + ' ' + pt(at(.66, A.scd + 200)) + ' ' + pt(at(.6, A.scd + 300)) + '"/></g>';
+    g += '<g stroke="#eef4fa" stroke-width="8" fill="none" stroke-linecap="round"><path d="M' + pt(c1) + ' C' + pt(at(.46, A.scd + 110)) + ' ' + pt(at(.32, A.scd + 160)) + ' ' + pt(at(.2, A.scd + 260)) + '"/><path d="M' + pt(c2) + ' C' + pt(at(.74, A.scd + 120)) + ' ' + pt(at(.66, A.scd + 200)) + ' ' + pt(at(.6, A.scd + 300)) + '"/></g>';
+    // ống Schlemm
+    g += '<g transform="rotate(' + f(A.rot) + ' ' + pt(A.sc) + ')"><ellipse id="a-agSCe" cx="' + f(A.sc[0]) + '" cy="' + f(A.sc[1]) + '" rx="' + A.scRx + '" ry="' + A.scRy + '" fill="url(#a-agSC)" stroke="#5f84ad" stroke-width="3.5"/></g>';
+    // vùng bè: lưới nhiều lớp (lá bè + khoang), mỏng ở đường Schwalbe, dày dần về cựa củng mạc
+    var d = 'M' + pt(at(0, 0)); for (i = 1; i <= 24; i++) d += 'L' + pt(at(i / 24, 0)); for (i = 24; i >= 0; i--) d += 'L' + pt(at(i / 24, A.th(i / 24))); d += 'Z';
+    g += '<path id="a-agTMp" d="' + d + '" fill="url(#a-agTM)"/>';
+    g += '<g stroke="#7b5238" stroke-width="1.5" opacity=".45" fill="none">';
+    for (i = 0; i < 8; i++) { var dd = 'M' + pt(at(.02, (i + .5) * A.th(.02) / 8)); for (j = 1; j <= 24; j++) dd += 'L' + pt(at(j / 24, (i + .5) * A.th(j / 24) / 8 + (rr() - .5) * 3)); g += '<path d="' + dd + '"/>'; }
+    g += '</g><g fill="#f5ead9" opacity=".75">';
+    for (i = 0; i < 70; i++) { var tt = .04 + rr() * .94, p0 = at(tt, rr() * A.th(tt) * .92); g += '<ellipse cx="' + f(p0[0]) + '" cy="' + f(p0[1]) + '" rx="' + f(3 + rr() * 5) + '" ry="' + f(1.6 + rr() * 2) + '" transform="rotate(' + f(A.rot) + ' ' + f(p0[0]) + ' ' + f(p0[1]) + ')"/>'; }
+    g += '</g>';
+    // cựa củng mạc
+    g += '<path d="' + 'M' + pt(at(.96, 4)) + ' L' + pt(at(1.03, -12)) + ' L' + pt(at(1.12, 30)) + ' L' + pt(at(1.02, 78)) + ' Z" fill="#f2f0ea" stroke="#d9d4c9" stroke-width="2"/>';
+    // thể mi (bám vào cựa củng mạc) + chân mống mắt
+    g += '<path d="M' + pt(at(1.12, 30)) + ' C' + pt(at(1.3, 70)) + ' 620 780 600 920 L880 920 C860 830 820 720 770 668 C740 640 710 600 ' + pt(at(1.12, 30)) + ' Z" fill="url(#a-cil)"/>';
+    g += '<g stroke="#7a3a30" stroke-width="2" opacity=".35" fill="none"><path d="M660 640 C690 720 700 800 690 920"/><path d="M700 630 C740 720 760 820 760 920"/></g>';
+    g += '<path d="M716 616 C820 604 1000 620 1640 664 L1640 734 C1100 706 900 690 800 680 C760 672 730 650 716 616 Z" fill="url(#a-gIris)"/>';
+    g += '<path d="M716 616 C820 604 1000 620 1640 664" stroke="#8cbbe8" stroke-width="3" fill="none" opacity=".7"/>';
+    g += '<g stroke="#0e2f5a" stroke-opacity=".25" fill="none" stroke-width="2">'; for (i = 0; i < 9; i++) g += '<path d="M' + (840 + i * 90) + ' ' + f(622 + i * 4) + ' q 16 30 0 ' + f(60 - i * 1.5) + '"/>'; g += '</g>';
+    if (o.top) g += o.top;
+    return '<g class="a-angle">' + g + '</g>';
+  }
+
+  var VIEWS = { eyeFront: eyeFront, eyeSection: eyeSection, limbus: limbusSection, gonio: gonio, toothSection: toothSection, toothCrown: toothCrown, fundus: fundus, macula: macula, angle: angleView };
   window.ANAT = {
     defs: DEFS, P: P, pol: pol, arc: arc, ring: ring, f: f,
     draw: function (view, o) { return (VIEWS[view] || eyeFront)(o); }, crs: crs,
