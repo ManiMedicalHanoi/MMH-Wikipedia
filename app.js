@@ -2,7 +2,7 @@
    Dữ liệu: data/*.js do tools/build.py sinh từ văn bản Bộ Y tế (nguon/raw) + sản phẩm MMH (nguon/mmh). */
 (function () {
   'use strict';
-  var VER = '2.1';
+  var VER = '2.2';
   var M = window.MW_META;
   var CK = { mat: { name: 'Nhãn khoa', full: 'Nhãn khoa (Mắt)', ch1: '14. MẮT', ch2: '9. Mắt' },
              rhm: { name: 'Nha khoa', full: 'Nha khoa · Răng hàm mặt', ch1: '16. RĂNG HÀM MẶT', ch2: '11. Mũi họng miệng' } };
@@ -497,7 +497,8 @@
       ['TT 04/2017/TT-BYT · 14/VBHN-BYT', '19/8/2025', 'Danh mục và tỷ lệ, điều kiện thanh toán thiết bị y tế BHYT (hợp nhất)', 'Hợp nhất TT 04/2017 và TT 24/2025/TT-BYT (30/6/2025, hiệu lực 01/9/2025). Phụ lục 01: nhóm N05 kim, chỉ khâu, dao; N06.03 thủy tinh thể nhân tạo (3.000.000 đ); N07.03 Mắt, TMH, RHM; N08 mũi khoan, stapler…', 'nguon/raw/vbhn14-2025-vtyt.pdf', 'Đang áp dụng'],
       ['TT 39/2024/TT-BYT', '17/11/2024', 'Sửa đổi TT 35/2016 về thanh toán dịch vụ kỹ thuật BHYT', 'Hiệu lực 01/01/2025. Nội dung đã có trong 17/VBHN-BYT.', 'nguon/raw/tt39-2024-b.pdf', 'Đang áp dụng']]],
     ['Mua sắm, đấu thầu thiết bị y tế', [
-      ['TT 57/2025/TT-BYT', '31/12/2025', 'Hướng dẫn về phân nhóm thiết bị y tế theo tiêu chuẩn kỹ thuật, chất lượng', 'Hướng dẫn điểm d khoản 2 Điều 146 NĐ 214/2025/NĐ-CP (lựa chọn nhà thầu). Hiệu lực 15/02/2026; việc phân nhóm thực hiện từ 01/01/2027 (Điều 6). Chia 6 nhóm theo cách chứng minh tiêu chuẩn kỹ thuật (Điều 2.2: chứng nhận hợp chuẩn · kết quả đánh giá sự phù hợp · tài liệu của chủ sở hữu) và nơi cho phép lưu hành (Phụ lục 9 nước, tổ chức tham chiếu). Người đứng đầu đơn vị quyết định phân nhóm; chủ sở hữu số lưu hành chịu trách nhiệm về tài liệu chứng minh (Điều 8).', 'nguon/raw/tt57-2025-phannhom.pdf', 'Áp dụng từ 2027']]],
+      ['TT 57/2025/TT-BYT', '31/12/2025', 'Hướng dẫn về phân nhóm thiết bị y tế theo tiêu chuẩn kỹ thuật, chất lượng', 'Hướng dẫn điểm d khoản 2 Điều 146 NĐ 214/2025/NĐ-CP (lựa chọn nhà thầu). Hiệu lực 15/02/2026; việc phân nhóm thực hiện từ 01/01/2027 (Điều 6). Chia 6 nhóm theo cách chứng minh tiêu chuẩn kỹ thuật (Điều 2.2: chứng nhận hợp chuẩn · kết quả đánh giá sự phù hợp · tài liệu của chủ sở hữu) và nơi cho phép lưu hành (Phụ lục 9 nước, tổ chức tham chiếu). Người đứng đầu đơn vị quyết định phân nhóm; chủ sở hữu số lưu hành chịu trách nhiệm về tài liệu chứng minh (Điều 8).', 'nguon/raw/tt57-2025-phannhom.pdf', 'Áp dụng từ 2027'],
+      ['Luật 70/2025/QH15', '14/6/2025', 'Sửa đổi, bổ sung một số điều của Luật Tiêu chuẩn và quy chuẩn kỹ thuật (68/2006/QH11, sửa bởi 35/2018/QH14)', 'Hiệu lực 01/01/2026. Căn cứ cho "chứng nhận hợp chuẩn" ở TT 57: định nghĩa (Điều 3), chứng nhận hợp chuẩn tự nguyện qua tổ chức chứng nhận (Điều 41, 44), công bố hợp chuẩn trên Cơ sở dữ liệu quốc gia (Điều 45), tổ chức đánh giá sự phù hợp và điều kiện hoạt động (Điều 50, 51), thừa nhận kết quả đánh giá của nước ngoài (Điều 57).', 'nguon/raw/luat70-2025-tcqckt.pdf', 'Đang áp dụng']]],
     ['Giá dịch vụ', [
       ['TT 21/2024/TT-BYT', '17/10/2024', 'Phương pháp định giá dịch vụ khám bệnh, chữa bệnh', 'Giá do cấp có thẩm quyền quyết định cho từng cơ sở; thay cơ chế giá thống nhất của TT 22/2023.', '', 'Đang áp dụng'],
       ['QĐ 311/QĐ-BYT', '24/01/2025', 'Giá dịch vụ khám bệnh, chữa bệnh tại BV Trường ĐH Y Dược Huế', 'Phụ lục III: giá dịch vụ kỹ thuật theo tên TT 23/2024, có mã tương đương và ghi chú "chưa bao gồm…". Dùng làm giá tham chiếu trong app.', 'nguon/raw/gia-hue-311-2025.pdf', 'Tham chiếu'],
@@ -519,7 +520,27 @@
       '<div class="grid g2" style="margin-top:12px">' +
       '<div class="card"><div class="lbl">3 hình thức chứng minh tiêu chuẩn kỹ thuật (Điều 2.2)</div><ul class="ul"><li>a) Chứng nhận hợp chuẩn theo pháp luật Việt Nam về tiêu chuẩn và quy chuẩn kỹ thuật.</li><li>b) Kết quả đánh giá sự phù hợp của tổ chức đánh giá sự phù hợp quốc tế, hoặc tổ chức trong nước / nước ngoài thành lập, hoạt động hợp pháp tại Việt Nam.</li><li>c) Tài liệu của chủ sở hữu thiết bị y tế chứng minh đáp ứng tiêu chuẩn kỹ thuật theo yêu cầu của đơn vị sử dụng.</li></ul><div class="small mute">Tiêu chuẩn kỹ thuật (Điều 2.1): tiêu chuẩn quốc gia, quốc tế, khu vực, nước ngoài, tiêu chuẩn cơ sở.</div></div>' +
       '<div class="card"><div class="lbl">Phụ lục — nước, tổ chức tham chiếu</div><ul class="ul"><li>FDA (Mỹ) · TGA (Úc) · Health Canada</li><li>MHLW hoặc PMDA (Nhật Bản)</li><li>Các nước thành viên EU · Anh · Thụy Sỹ</li><li>NMPA (Trung Quốc) · MFDS hoặc NIDS (Hàn Quốc)</li></ul><div class="small mute">Thiết bị sản xuất tại Việt Nam được vào mọi nhóm nếu đáp ứng tiêu chuẩn kỹ thuật bệnh viện chọn và lưu hành hợp pháp tại Việt Nam (Điều 3.2).</div></div></div>' +
-      '<div class="note" style="margin-top:12px"><b>Ý nghĩa với sản phẩm MMH</b> · Nhóm 1–2 chỉ nhận <b>chứng nhận hợp chuẩn</b>; chứng nhận CE do tổ chức chứng nhận (Notified Body) cấp là kết quả đánh giá sự phù hợp (hình thức b), không phải chứng nhận hợp chuẩn ⇒ chỉ đủ từ Nhóm 3. Hồ sơ mời thầu chọn Nhóm 1 ⇒ cần giấy chứng nhận hợp chuẩn cho đúng sản phẩm dự thầu. Năm 2026 bệnh viện vẫn mua sắm theo quy định cũ.</div>';
+      '<div class="note" style="margin-top:12px"><b>Ý nghĩa với sản phẩm MMH</b> · Nhóm 1–2 chỉ nhận <b>chứng nhận hợp chuẩn</b>; chứng nhận CE do tổ chức chứng nhận (Notified Body) cấp là kết quả đánh giá sự phù hợp (hình thức b), không phải chứng nhận hợp chuẩn ⇒ chỉ đủ từ Nhóm 3. Hồ sơ mời thầu chọn Nhóm 1 ⇒ cần giấy chứng nhận hợp chuẩn cho đúng sản phẩm dự thầu. Năm 2026 bệnh viện vẫn mua sắm theo quy định cũ.</div>' +
+      '<h2 class="h2">Hỏi đáp: hồ sơ phân nhóm, chứng nhận hợp chuẩn, CE</h2>' +
+      '<div class="card"><div class="lbl">1 · Cần cung cấp giấy tờ gì để xác định nhóm?</div><div class="small" style="margin-top:6px">TT 57 không ghi danh mục hồ sơ; bệnh viện nêu yêu cầu trong hồ sơ mời thầu, chủ sở hữu số lưu hành chịu trách nhiệm về tài liệu chứng minh (Điều 8.3).</div>' +
+      '<div class="tbl" style="margin-top:8px"><table><thead><tr><th>Phần</th><th>Cần chứng minh</th><th>Giấy tờ thường dùng</th></tr></thead><tbody>' +
+      '<tr><td><b>Điều kiện chung</b> (Điều 3)</td><td>Lưu hành hợp pháp tại Việt Nam</td><td>Số lưu hành / số công bố tiêu chuẩn áp dụng của thiết bị y tế</td></tr>' +
+      '<tr><td><b>Tiêu chuẩn kỹ thuật</b> (Điều 2.2)</td><td>Đáp ứng tiêu chuẩn đơn vị sử dụng chọn</td><td>Nhóm 1–2: giấy chứng nhận hợp chuẩn · Nhóm 3–4: thêm kết quả đánh giá sự phù hợp (chứng nhận CE của Notified Body, phiếu thử nghiệm của phòng thử nghiệm được công nhận) · Nhóm 5–6: thêm tài liệu của chủ sở hữu (bản tự công bố sự phù hợp, hồ sơ kỹ thuật, catalogue, phiếu thử nghiệm của hãng)</td></tr>' +
+      '<tr><td><b>Chất lượng</b> (Điều 2.3)</td><td>Được phép lưu hành ở ít nhất 01 nước, tổ chức</td><td>Nhóm lẻ: giấy phép lưu hành của nước, tổ chức trong Phụ lục (FDA, CE / EU, MHLW / PMDA Nhật Bản…) · Nhóm chẵn: nước ngoài Phụ lục</td></tr>' +
+      '</tbody></table></div></div>' +
+      '<div class="grid g2" style="margin-top:12px">' +
+      '<div class="card"><div class="lbl">2 · Ai cấp chứng nhận hợp chuẩn? (Luật 70/2025/QH15)</div><ul class="ul">' +
+      '<li>Chứng nhận hợp chuẩn: "việc đánh giá và xác nhận đối tượng … phù hợp với tiêu chuẩn tương ứng" (Điều 3.11); thực hiện <b>tự nguyện</b> theo thỏa thuận với <b>tổ chức chứng nhận</b> (Điều 41.2, 44.1).</li>' +
+      '<li>Tiêu chuẩn dùng để chứng nhận: tiêu chuẩn quốc gia, quốc tế, khu vực, nước ngoài, tiêu chuẩn cơ sở của hội, hiệp hội ngành, nghề hoạt động toàn quốc (Điều 44.2).</li>' +
+      '<li>Tổ chức đánh giá sự phù hợp: đơn vị sự nghiệp, tổ chức khoa học và công nghệ, tổ chức kinh tế, tổ chức xã hội – nghề nghiệp, tổ chức nước ngoài <b>được thành lập, hoạt động tại Việt Nam</b> (Điều 50); phải đăng ký hoạt động qua Cơ sở dữ liệu quốc gia về tiêu chuẩn, đo lường, chất lượng (Điều 51.1.c).</li>' +
+      '<li>Có chứng nhận ⇒ công bố hợp chuẩn trên Cơ sở dữ liệu quốc gia (Điều 45). Bộ Khoa học và Công nghệ là cơ quan đầu mối quản lý nhà nước (Điều 7a).</li>' +
+      '<li>Hợp quy chỉ áp dụng khi có quy chuẩn kỹ thuật (bắt buộc, do Bộ quản lý ngành ban hành — Điều 27, 48); TT 57 không yêu cầu hợp quy.</li></ul></div>' +
+      '<div class="card"><div class="lbl">3 · Chứng nhận CE có đủ cho Nhóm 1?</div><ul class="ul">' +
+      '<li><b>Không.</b> Nhóm 1 chỉ nhận "chứng nhận hợp chuẩn theo quy định của pháp luật Việt Nam" (TT 57, Điều 2.2.a và 4.1).</li>' +
+      '<li>Chứng nhận CE do Notified Body châu Âu cấp theo luật EU ⇒ là kết quả đánh giá sự phù hợp của tổ chức quốc tế (Điều 2.2.b) ⇒ đủ cho <b>Nhóm 3</b> (EU thuộc Phụ lục nên đạt cả tiêu chí chất lượng).</li>' +
+      '<li>CE hãng tự công bố, không qua Notified Body ⇒ chỉ là tài liệu của chủ sở hữu (Điều 2.2.c) ⇒ Nhóm 5.</li>' +
+      '<li>Luật cho Bộ, ngành tự quyết định thừa nhận đơn phương kết quả của tổ chức nước ngoài được công nhận theo ILAC, IAF, APAC (Điều 57.2) — chưa thấy Bộ Y tế ban hành quyết định thừa nhận CE.</li>' +
+      '<li>Muốn dự gói Nhóm 1–2: cần giấy chứng nhận hợp chuẩn do tổ chức chứng nhận đã đăng ký tại Việt Nam cấp cho đúng sản phẩm dự thầu, rồi công bố hợp chuẩn.</li></ul></div></div>';
   }
   function docsPage(ck) {
     space(ck); setNav('vb'); title('Văn bản · ' + CK[ck].name);
