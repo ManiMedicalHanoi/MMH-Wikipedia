@@ -2,7 +2,7 @@
    Dữ liệu: data/*.js do tools/build.py sinh từ văn bản Bộ Y tế (nguon/raw) + sản phẩm MMH (nguon/mmh). */
 (function () {
   'use strict';
-  var VER = '2.0';
+  var VER = '2.1';
   var M = window.MW_META;
   var CK = { mat: { name: 'Nhãn khoa', full: 'Nhãn khoa (Mắt)', ch1: '14. MẮT', ch2: '9. Mắt' },
              rhm: { name: 'Nha khoa', full: 'Nha khoa · Răng hàm mặt', ch1: '16. RĂNG HÀM MẶT', ch2: '11. Mũi họng miệng' } };
@@ -118,7 +118,7 @@
       '<h2 class="h2">Tìm trong cả hai khu</h2>' +
       '<form class="big-search" id="hs" style="margin-top:0"><input id="hsIn" type="search" placeholder="Ví dụ: phaco, cắt bè, cắt dịch kính, điều trị tủy, nhổ răng khôn…" autocomplete="off"><button class="chip q" style="padding:0 18px;font-size:15px">Tìm</button></form>' +
       '<div id="hsRes"></div>' +
-      '<div class="note" style="margin-top:22px"><b>Cập nhật pháp lý</b> · Danh mục kỹ thuật theo <b>TT 23/2024/TT-BYT</b>: Phụ lục 01 áp dụng đến hết 31/12/2027, Phụ lục 02 (xếp theo hệ cơ quan) từ 01/01/2028 (sửa đổi bởi TT 25/2026/TT-BYT). Quy trình kỹ thuật mới: Mắt <b>QĐ 3517/QĐ-BYT</b>, Răng Hàm Mặt <b>QĐ 3634/QĐ-BYT</b> (11/2025). Vật tư BHYT: <b>TT 04/2017 + TT 24/2025</b>.</div>' +
+      '<div class="note" style="margin-top:22px"><b>Cập nhật pháp lý</b> · Danh mục kỹ thuật theo <b>TT 23/2024/TT-BYT</b>: Phụ lục 01 áp dụng đến hết 31/12/2027, Phụ lục 02 (xếp theo hệ cơ quan) từ 01/01/2028 (sửa đổi bởi TT 25/2026/TT-BYT). Quy trình kỹ thuật mới: Mắt <b>QĐ 3517/QĐ-BYT</b>, Răng Hàm Mặt <b>QĐ 3634/QĐ-BYT</b> (11/2025). Vật tư BHYT: <b>TT 04/2017 + TT 24/2025</b>. Mua sắm thiết bị y tế: phân nhóm 1–6 theo <b>TT 57/2025/TT-BYT</b> từ 01/01/2027 (<a href="#/mat/vb">xem</a>).</div>' +
       '<h2 class="h2">Cách đọc một thủ thuật</h2>' +
       '<div class="grid g3">' +
       '<div class="card"><div class="lbl">1 · Danh mục &amp; quy trình</div><div style="margin-top:6px">Tên kỹ thuật theo Phụ lục 02 TT 23/2024, mã đang dùng (Phụ lục 01) và quy trình kỹ thuật 2025: chỉ định, thiết bị y tế, các bước.</div></div>' +
@@ -496,12 +496,31 @@
       ['TT 35/2016/TT-BYT · 17/VBHN-BYT', '31/12/2024', 'Danh mục và tỷ lệ, điều kiện thanh toán dịch vụ kỹ thuật y tế BHYT (hợp nhất)', 'Hợp nhất TT 35/2016, TT 50/2017, TT 13/2020, TT 39/2024 (hiệu lực 01/01/2025): nguyên tắc thanh toán, nhiều can thiệp trong 1 lần mổ, gây mê chuyên khoa Mắt, danh mục 1–3.', 'nguon/raw/vbhn17-2024-dvkt.pdf', 'Đang áp dụng'],
       ['TT 04/2017/TT-BYT · 14/VBHN-BYT', '19/8/2025', 'Danh mục và tỷ lệ, điều kiện thanh toán thiết bị y tế BHYT (hợp nhất)', 'Hợp nhất TT 04/2017 và TT 24/2025/TT-BYT (30/6/2025, hiệu lực 01/9/2025). Phụ lục 01: nhóm N05 kim, chỉ khâu, dao; N06.03 thủy tinh thể nhân tạo (3.000.000 đ); N07.03 Mắt, TMH, RHM; N08 mũi khoan, stapler…', 'nguon/raw/vbhn14-2025-vtyt.pdf', 'Đang áp dụng'],
       ['TT 39/2024/TT-BYT', '17/11/2024', 'Sửa đổi TT 35/2016 về thanh toán dịch vụ kỹ thuật BHYT', 'Hiệu lực 01/01/2025. Nội dung đã có trong 17/VBHN-BYT.', 'nguon/raw/tt39-2024-b.pdf', 'Đang áp dụng']]],
+    ['Mua sắm, đấu thầu thiết bị y tế', [
+      ['TT 57/2025/TT-BYT', '31/12/2025', 'Hướng dẫn về phân nhóm thiết bị y tế theo tiêu chuẩn kỹ thuật, chất lượng', 'Hướng dẫn điểm d khoản 2 Điều 146 NĐ 214/2025/NĐ-CP (lựa chọn nhà thầu). Hiệu lực 15/02/2026; việc phân nhóm thực hiện từ 01/01/2027 (Điều 6). Chia 6 nhóm theo cách chứng minh tiêu chuẩn kỹ thuật (Điều 2.2: chứng nhận hợp chuẩn · kết quả đánh giá sự phù hợp · tài liệu của chủ sở hữu) và nơi cho phép lưu hành (Phụ lục 9 nước, tổ chức tham chiếu). Người đứng đầu đơn vị quyết định phân nhóm; chủ sở hữu số lưu hành chịu trách nhiệm về tài liệu chứng minh (Điều 8).', 'nguon/raw/tt57-2025-phannhom.pdf', 'Áp dụng từ 2027']]],
     ['Giá dịch vụ', [
       ['TT 21/2024/TT-BYT', '17/10/2024', 'Phương pháp định giá dịch vụ khám bệnh, chữa bệnh', 'Giá do cấp có thẩm quyền quyết định cho từng cơ sở; thay cơ chế giá thống nhất của TT 22/2023.', '', 'Đang áp dụng'],
       ['QĐ 311/QĐ-BYT', '24/01/2025', 'Giá dịch vụ khám bệnh, chữa bệnh tại BV Trường ĐH Y Dược Huế', 'Phụ lục III: giá dịch vụ kỹ thuật theo tên TT 23/2024, có mã tương đương và ghi chú "chưa bao gồm…". Dùng làm giá tham chiếu trong app.', 'nguon/raw/gia-hue-311-2025.pdf', 'Tham chiếu'],
       ['QĐ 441/QĐ-BYT', '07/02/2025', 'Giá dịch vụ khám bệnh, chữa bệnh tại BV Đại học Y Dược – ĐHQG Hà Nội', 'Bản đăng trên Thư viện Pháp luật. Dùng làm giá tham chiếu thứ hai.', 'nguon/raw/gia-tvpl-642258.pdf', 'Tham chiếu'],
       ['TT 22/2023/TT-BYT', '17/11/2023', 'Giá dịch vụ BHYT thống nhất giữa bệnh viện cùng hạng (cũ)', 'Không còn áp dụng với cơ sở đã có quyết định giá mới.', 'nguon/raw/tt22-2023-pl.pdf', 'Hết áp dụng']]]
   ];
+  /* TT 57/2025/TT-BYT: 6 nhóm (Điều 2, 4, Phụ lục) — chữ theo văn bản gốc */
+  function tt57Table() {
+    var R = [
+      ['Nhóm 1', 'Chứng nhận hợp chuẩn', 'Trong Phụ lục'],
+      ['Nhóm 2', 'Chứng nhận hợp chuẩn', 'Ngoài Phụ lục'],
+      ['Nhóm 3', 'Chứng nhận hợp chuẩn hoặc kết quả đánh giá sự phù hợp', 'Trong Phụ lục'],
+      ['Nhóm 4', 'Chứng nhận hợp chuẩn hoặc kết quả đánh giá sự phù hợp', 'Ngoài Phụ lục'],
+      ['Nhóm 5', 'Chứng nhận hợp chuẩn, kết quả đánh giá sự phù hợp hoặc tài liệu của chủ sở hữu', 'Trong Phụ lục'],
+      ['Nhóm 6', 'Chứng nhận hợp chuẩn, kết quả đánh giá sự phù hợp hoặc tài liệu của chủ sở hữu', 'Ngoài Phụ lục']];
+    return '<h2 class="h2">6 nhóm thiết bị y tế theo TT 57/2025/TT-BYT</h2>' +
+      '<div class="tbl"><table><thead><tr><th>Nhóm</th><th>Tiêu chuẩn kỹ thuật — hình thức chứng minh (Điều 2.2)</th><th>Chất lượng — ít nhất 01 tổ chức, nước, vùng lãnh thổ cho phép lưu hành</th></tr></thead><tbody>' +
+      R.map(function (r) { return '<tr><td style="white-space:nowrap"><b>' + r[0] + '</b></td><td>' + r[1] + '</td><td>' + r[2] + '</td></tr>'; }).join('') + '</tbody></table></div>' +
+      '<div class="grid g2" style="margin-top:12px">' +
+      '<div class="card"><div class="lbl">3 hình thức chứng minh tiêu chuẩn kỹ thuật (Điều 2.2)</div><ul class="ul"><li>a) Chứng nhận hợp chuẩn theo pháp luật Việt Nam về tiêu chuẩn và quy chuẩn kỹ thuật.</li><li>b) Kết quả đánh giá sự phù hợp của tổ chức đánh giá sự phù hợp quốc tế, hoặc tổ chức trong nước / nước ngoài thành lập, hoạt động hợp pháp tại Việt Nam.</li><li>c) Tài liệu của chủ sở hữu thiết bị y tế chứng minh đáp ứng tiêu chuẩn kỹ thuật theo yêu cầu của đơn vị sử dụng.</li></ul><div class="small mute">Tiêu chuẩn kỹ thuật (Điều 2.1): tiêu chuẩn quốc gia, quốc tế, khu vực, nước ngoài, tiêu chuẩn cơ sở.</div></div>' +
+      '<div class="card"><div class="lbl">Phụ lục — nước, tổ chức tham chiếu</div><ul class="ul"><li>FDA (Mỹ) · TGA (Úc) · Health Canada</li><li>MHLW hoặc PMDA (Nhật Bản)</li><li>Các nước thành viên EU · Anh · Thụy Sỹ</li><li>NMPA (Trung Quốc) · MFDS hoặc NIDS (Hàn Quốc)</li></ul><div class="small mute">Thiết bị sản xuất tại Việt Nam được vào mọi nhóm nếu đáp ứng tiêu chuẩn kỹ thuật bệnh viện chọn và lưu hành hợp pháp tại Việt Nam (Điều 3.2).</div></div></div>' +
+      '<div class="note" style="margin-top:12px"><b>Ý nghĩa với sản phẩm MMH</b> · Nhóm 1–2 chỉ nhận <b>chứng nhận hợp chuẩn</b>; chứng nhận CE do tổ chức chứng nhận (Notified Body) cấp là kết quả đánh giá sự phù hợp (hình thức b), không phải chứng nhận hợp chuẩn ⇒ chỉ đủ từ Nhóm 3. Hồ sơ mời thầu chọn Nhóm 1 ⇒ cần giấy chứng nhận hợp chuẩn cho đúng sản phẩm dự thầu. Năm 2026 bệnh viện vẫn mua sắm theo quy định cũ.</div>';
+  }
   function docsPage(ck) {
     space(ck); setNav('vb'); title('Văn bản · ' + CK[ck].name);
     app.innerHTML = '<div class="crumb"><a href="#/">Trang chủ</a> › <a href="#/' + ck + '">' + CK[ck].name + '</a> › Văn bản</div>' + ckBadge(ck) + '<h1 class="h1" style="margin-top:8px">Văn bản pháp quy</h1><div class="sub">Văn bản mới nhất dùng cho ' + CK[ck].name.toLowerCase() + ' · bản gốc lưu trong kho để đối chiếu</div>' +
@@ -510,7 +529,7 @@
         return '<h2 class="h2">' + g[0] + '</h2><div class="grid g2">' + L.map(function (d) {
           var st = d[5] === 'Đang áp dụng' ? 'ok' : d[5] === 'Hết áp dụng' ? 'bad' : d[5] ? 'warn' : '';
           return '<div class="card"><div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start"><div><div class="lbl">' + esc(d[0]) + ' · ' + esc(d[1]) + '</div><div style="font-weight:700;color:var(--navy);margin-top:4px">' + esc(d[2]) + '</div></div>' + (d[5] ? '<span class="chip ' + st + '">' + esc(d[5]) + '</span>' : '') + '</div><div class="small" style="margin-top:8px">' + esc(d[3]) + '</div>' + (d[4] ? '<div style="margin-top:8px"><a class="small" href="' + d[4] + '" target="_blank" rel="noopener">Mở bản lưu ↗</a></div>' : '') + '</div>';
-        }).join('') + '</div>';
+        }).join('') + '</div>' + (g[0].indexOf('Mua sắm') === 0 ? tt57Table() : '');
       }).join('') +
       '<p class="small mute" style="margin-top:20px">Bản lưu lấy từ cổng thông tin cơ quan nhà nước, trang của bệnh viện công bố lại; tên file và đường dẫn gốc ghi ở nguon/fetch/log.json. Dữ liệu trong app trích tự động, dùng để tra cứu nhanh — khi dùng chính thức, đối chiếu văn bản gốc.</p>';
   }
