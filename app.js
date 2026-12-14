@@ -2,7 +2,7 @@
    Dữ liệu: data/*.js do tools/build.py sinh từ văn bản Bộ Y tế (nguon/raw) + sản phẩm MMH (nguon/mmh). */
 (function () {
   'use strict';
-  var VER = '2.4';
+  var VER = '2.5';
   var M = window.MW_META;
   var CK = { mat: { name: 'Nhãn khoa', full: 'Nhãn khoa (Mắt)', ch1: '14. MẮT', ch2: '9. Mắt' },
              rhm: { name: 'Nha khoa', full: 'Nha khoa · Răng hàm mặt', ch1: '16. RĂNG HÀM MẶT', ch2: '11. Mũi họng miệng' } };
@@ -408,18 +408,96 @@
     return h;
   }
 
-  /* ---------- Sản phẩm ---------- */
+  /* ---------- Sản phẩm (v2.5, giao diện điện ảnh: trang bìa tối, ảnh thật lớn, dòng sản phẩm, công nghệ, thủ thuật dùng) ----------
+     Nội dung + ảnh từng nhóm: prodx.js (window.MW_PROD), lấy từ dữ liệu sản phẩm MMH (catalogue, IFU); không giá, không so hãng khác. */
+  var PX = window.MW_PROD || {};
+  function pimg(f, cls, alt) { return '<img' + (cls ? ' class="' + cls + '"' : '') + ' src="img/p/' + f + '.webp" alt="' + esc(alt || '') + '" loading="lazy" decoding="async">'; }
+  function storiesOf(gid) {
+    var S = window.STORIES || {};
+    return Object.keys(S).map(function (k) { return S[k]; }).filter(function (s) { return s.kit.some(function (x) { return x.mani && x.mani.g === gid; }); });
+  }
+  function reveal(root) {
+    var els = (root || document).querySelectorAll('.rv');
+    if (!('IntersectionObserver' in window) || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) { els.forEach(function (e) { e.classList.add('in'); }); return; }
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -8% 0px' });
+    els.forEach(function (e) { io.observe(e); });
+  }
   function prodPage(ck) {
     space(ck); setNav('sp'); title('Sản phẩm MMH · ' + CK[ck].name);
-    app.innerHTML = '<div class="crumb"><a href="#/">Trang chủ</a> › <a href="#/' + ck + '">' + CK[ck].name + '</a> › Sản phẩm MMH</div>' + ckBadge(ck) + '<h1 class="h1" style="margin-top:8px">Sản phẩm MMH cho ' + CK[ck].name.toLowerCase() + '</h1><div class="sub">Mỗi nhóm sản phẩm được dùng ở những thủ thuật nào, theo quy trình Bộ Y tế và tài liệu MMH</div><div id="pg"><div class="loading">Đang tính…</div></div>';
+    var gs = M.groups.filter(function (g) { return g.ck === ck; });
+    var lead = gs.map(function (g) { return PX[g.id] && PX[g.id].hero; }).filter(Boolean).slice(0, 3);
+    app.innerHTML = '<div class="crumb"><a href="#/">Trang chủ</a> › <a href="#/' + ck + '">' + CK[ck].name + '</a> › Sản phẩm MMH</div>' +
+      '<section class="pcover pc-' + ck + '"><div class="pc-txt"><div class="pc-eye">MANI · ' + (ck === 'mat' ? 'Nhãn khoa · Ngoại khoa' : 'Nha khoa · MANI và MMG') + '</div>' +
+      '<h1>Sản phẩm MMH<br>cho ' + CK[ck].name.toLowerCase() + '</h1><p>' + gs.length + ' nhóm sản phẩm. Mỗi nhóm có ảnh sản phẩm thật, dòng sản phẩm, công nghệ, và danh sách thủ thuật dùng theo quy trình Bộ Y tế.</p>' +
+      '<div class="pc-kpi" id="pck"></div></div><div class="pc-pics">' + lead.map(function (f, i) { return pimg(f, 'pc-p' + i); }).join('') + '</div></section>' +
+      '<div class="pgrid" id="pg">' + gs.map(function (g, i) {
+        var x = PX[g.id] || {};
+        return '<a class="pcard rv' + (i === 0 ? ' wide' : '') + '" href="#/' + ck + '/sp/' + g.id + '" style="--d:' + (i % 3) * 70 + 'ms"><span class="pcard-pic">' + (x.hero ? pimg(x.hero, '', g.name) : '') + '</span>' +
+          '<span class="pcard-t"><small>' + esc(x.maker || 'MANI') + '</small><b>' + esc(g.short) + '</b><em>' + esc(x.tag || g.desc) + '</em>' + (i === 0 && x.facts ? '<span class="pcard-f">' + x.facts.slice(0, 4).map(function (f) { return '<div><b>' + esc(f[0]) + '</b>' + esc(f[1]) + '</div>'; }).join('') + '</span>' : '') + '<span class="pcard-c" data-g="' + g.id + '"></span><i>Xem sản phẩm ›</i></span></a>';
+      }).join('') + '</div><div id="pmx"></div>';
+    reveal(app);
     ensure(ck).then(function () {
-      var cnt = productCounts();
-      $('#pg').innerHTML = '<div class="grid g3" style="margin-top:18px">' + M.groups.filter(function (g) { return g.ck === ck; }).map(function (g) {
-        var c = cnt[g.id] || { n: 0, q: 0 };
-        return '<a class="prod" href="#/' + ck + '/sp/' + g.id + '"><div class="t">' + esc(g.name) + '</div><div class="c" style="margin:4px 0 8px">' + esc(g.desc) + '</div><div class="chips"><span class="chip q">' + c.q + ' theo QTKT</span><span class="chip">' + c.n + ' thủ thuật</span></div></a>';
-      }).join('') + '</div>' + matrix(ck);
+      var cnt = productCounts(), tot = 0, tq = 0;
+      gs.forEach(function (g) { var c = cnt[g.id] || { n: 0, q: 0 }; tot += c.n; tq += c.q; var e = app.querySelector('.pcard-c[data-g="' + g.id + '"]'); if (e) e.innerHTML = '<span>' + c.n + ' thủ thuật</span><span>' + c.q + ' theo QTKT</span>'; });
+      var used = DATA[ck].filter(function (i) { return i.pt.length; }).length;
+      var k = $('#pck'); if (k) k.innerHTML = '<div><b>' + gs.length + '</b>nhóm sản phẩm</div><div><b>' + used + '</b>thủ thuật dùng sản phẩm MMH</div>' + (storiesOf2(ck) ? '<div><b>' + storiesOf2(ck) + '</b>minh họa có sản phẩm MANI</div>' : '');
+      $('#pmx').innerHTML = matrix(ck);
     });
   }
+  function storiesOf2(ck) { var S = window.STORIES || {}; return Object.keys(S).filter(function (k) { return S[k].ck === ck; }).length; }
+  function prodOne(gid) {
+    var g = G[gid]; if (!g) { prodPage(CUR || 'mat'); return; }
+    space(g.ck); setNav('sp'); title(g.name);
+    var x = PX[gid] || {}, pics = [x.hero].concat(x.pics || []).filter(Boolean), sib = M.groups.filter(function (o) { return o.ck === g.ck; });
+    var si = sib.indexOf(g), prev = sib[(si - 1 + sib.length) % sib.length], next = sib[(si + 1) % sib.length];
+    var h = '<div class="crumb"><a href="#/">Trang chủ</a> › <a href="#/' + g.ck + '">' + CK[g.ck].name + '</a> › <a href="#/' + g.ck + '/sp">Sản phẩm MMH</a> › ' + esc(g.short) + '</div>' +
+      '<section class="phero pc-' + g.ck + '"><div class="ph-txt"><div class="pc-eye">' + esc(x.maker || 'MANI') + ' · ' + CK[g.ck].name + '</div><h1>' + esc(g.name) + '</h1><p class="ph-tag">' + esc(x.tag || g.desc) + '</p>' +
+      (x.facts && x.facts.length ? '<div class="ph-facts">' + x.facts.map(function (f) { return '<div><b>' + esc(f[0]) + '</b><span>' + esc(f[1]) + '</span></div>'; }).join('') + '</div>' : '') +
+      '<div class="ph-act"><a href="#pp-line">Dòng sản phẩm</a>' + (x.tech && x.tech.length ? '<a href="#pp-tech">Công nghệ</a>' : '') + '<a href="#pp-use">Thủ thuật dùng</a><a href="' + wiki(gid) + '" target="_blank" rel="noopener">MMH Wiki ↗</a></div></div>' +
+      '<div class="ph-stage">' + (pics.length ? '<div class="ph-main" id="phm">' + pimg(pics[0], '', g.name) + '</div>' : '') +
+      (pics.length > 1 ? '<div class="ph-thumbs">' + pics.map(function (p, i) { return '<button type="button" data-p="' + p + '" class="' + (i ? '' : 'on') + '" aria-label="Ảnh ' + (i + 1) + '">' + pimg(p) + '</button>'; }).join('') + '</div>' : '') + '</div></section>';
+    if (x.strip && x.strip.length) h += '<div class="pstrip rv" aria-label="Các dòng theo màu cán">' + x.strip.map(function (s) { return '<figure>' + pimg(s[0], '', s[1]) + '<figcaption>' + esc(s[1]) + '</figcaption></figure>'; }).join('') + '</div>';
+    h += '<section class="psec" id="pp-line"><div class="lbl">Dòng sản phẩm</div><h2 class="h2">' + esc(g.short) + ': các mã chính</h2><div class="pline">' +
+      (x.line && x.line.length ? x.line : [[g.short, g.desc]]).map(function (l, i) { return '<div class="pl rv" style="--d:' + (i % 4) * 60 + 'ms">' + (l[2] ? '<span class="pl-pic">' + pimg(l[2], '', l[0]) + '</span>' : '') + '<b>' + esc(l[0]) + '</b><span>' + esc(l[1]) + '</span></div>'; }).join('') + '</div>' +
+      (x.use && x.use.length ? '<div class="puse rv"><div class="lbl">Dùng khi</div><ul>' + x.use.map(function (u) { return '<li>' + esc(u) + '</li>'; }).join('') + '</ul></div>' : '') + '</section>';
+    if (x.tech && x.tech.length) h += '<section class="psec ptech-s" id="pp-tech"><div class="lbl">Công nghệ</div><h2 class="h2">Điều làm nên ' + esc(g.short) + '</h2><div class="ptech">' +
+      x.tech.map(function (t, i) { return '<article class="pt rv' + (t[2] ? ' has' : '') + '" style="--d:' + (i % 2) * 80 + 'ms">' + (t[2] ? '<div class="pt-pic">' + pimg(t[2], '', t[0]) + '</div>' : '<div class="pt-no">' + (i + 1 < 10 ? '0' : '') + (i + 1) + '</div>') + '<div><b>' + esc(t[0]) + '</b><p>' + esc(t[1]) + '</p></div></article>'; }).join('') + '</div></section>';
+    var st = storiesOf(gid);
+    if (st.length) h += '<section class="psec"><div class="lbl">Xem trong minh họa thủ thuật</div><div class="cinec" style="margin-top:10px">' + st.map(function (s) {
+      var m = s.kit.filter(function (k) { return k.mani && k.mani.g === gid; })[0];
+      return '<a class="cinec-i" href="#/k/' + s.main + '"><span class="cinec-pic">' + pimg(m.mani.thumb) + '</span><span class="cinec-t"><small>' + s.steps.length + ' bước · ' + esc(m.mani.n) + '</small><b>' + esc(s.short) + '</b><em>' + esc(s.qd) + '</em><i>Xem minh họa →</i></span></a>';
+    }).join('') + '</div></section>';
+    h += '<section class="psec" id="pp-use"><div class="lbl">Thủ thuật dùng ' + esc(g.short) + '</div><div id="po"><div class="loading">Đang tải…</div></div></section>' +
+      (x.src ? '<p class="small mute psrc">Nguồn thông tin sản phẩm: ' + esc(x.src) + '. Thông tin để tra cứu, không thay hướng dẫn sử dụng (IFU) đi kèm sản phẩm.</p>' : '') +
+      '<nav class="pnext"><a href="#/' + g.ck + '/sp/' + prev.id + '"><small>‹ Nhóm trước</small><b>' + esc(prev.short) + '</b></a><a href="#/' + g.ck + '/sp"><small>Tất cả</small><b>Sản phẩm MMH</b></a><a href="#/' + g.ck + '/sp/' + next.id + '"><small>Nhóm sau ›</small><b>' + esc(next.short) + '</b></a></nav>';
+    app.innerHTML = h;
+    var tb = app.querySelector('.ph-thumbs');
+    if (tb) tb.onclick = function (e) { var b = e.target.closest('button'); if (!b) return; tb.querySelectorAll('button').forEach(function (o) { o.classList.toggle('on', o === b); }); var m = $('#phm'); m.classList.remove('sw'); void m.offsetWidth; m.innerHTML = pimg(b.getAttribute('data-p'), '', g.name); m.classList.add('sw'); };
+    app.querySelectorAll('.ph-act a[href^="#pp-"]').forEach(function (a) { a.onclick = function (e) { e.preventDefault(); var t = $(a.getAttribute('href')); if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }; });
+    reveal(app);
+    ensure(g.ck).then(function (a) {
+      var r = a.filter(function (i) { return i.pt.some(function (p) { return p.g === gid; }); });
+      var q = r.filter(function (i) { return i.pt.some(function (p) { return p.g === gid && p.lv.indexOf('q') >= 0; }); });
+      var vt = (g.vtyt || []).filter(function (c) { return VT[c]; });
+      var h = '<div class="pkpi"><div><b>' + r.length + '</b><span>thủ thuật dùng</span></div><div><b>' + q.length + '</b><span>quy trình Bộ Y tế ghi rõ</span></div><div><b>' + r.filter(function (i) { return i.pr.length; }).length + '</b><span>có giá dịch vụ tham chiếu</span></div><div><b>' + vt.length + '</b><span>nhóm thiết bị y tế BHYT</span></div></div>';
+      if (vt.length) h += '<h2 class="h2">Nhóm thiết bị y tế BHYT liên quan</h2><div class="tbl"><table><thead><tr><th>Mã nhóm</th><th>Tên nhóm (TT 04/2017 + TT 24/2025)</th><th>ĐVT</th><th>Điều kiện, mức thanh toán</th></tr></thead><tbody>' + vt.map(function (c) { var v = VT[c]; return '<tr><td><span class="code">' + c + '</span></td><td>' + esc(v[2]) + '</td><td>' + esc(v[3]) + '</td><td class="small">' + esc(v[4] || 'Theo giá mua vào qua đấu thầu, phạm vi và mức hưởng BHYT; không thanh toán riêng nếu đã tính trong giá dịch vụ.') + '</td></tr>'; }).join('') + '</tbody></table></div>';
+      var bySec = {}; r.forEach(function (i) { (bySec[i.sec] = bySec[i.sec] || []).push(i); });
+      h += '<h2 class="h2">Thủ thuật theo nhóm</h2>'; var op = 0;
+      M.sec[g.ck].forEach(function (s) {
+        var L = bySec[s[0]]; if (!L) return;
+        var rk = function (i) { var p = i.pt.filter(function (p) { return p.g === gid; })[0]; return p.lv.indexOf('q') >= 0 ? 0 : p.lv.indexOf('m') >= 0 ? 1 : 2; };
+        L.sort(function (x, y) { return rk(x) - rk(y) || x.t.localeCompare(y.t, 'vi'); });
+        var nq = L.filter(function (i) { return rk(i) === 0; }).length;
+        h += '<details class="psecl"' + (++op === 1 ? ' open' : '') + '><summary><span>' + esc(s[1]) + '<small>' + L.length + ' thủ thuật' + (nq ? ' · ' + nq + ' theo QTKT' : '') + '</small></span></summary><div class="rows">' + L.map(function (i) {
+          var p = i.pt.filter(function (p) { return p.g === gid; })[0], ev = p.ev[0];
+          return '<a class="row" href="#/k/' + i.id + '"><div><div class="t">' + esc(i.t) + '</div><div class="meta">' + lvChip(p.lv) + (ev ? '<span class="small mute">' + esc(ev[0]) + ': ' + esc(ev[1].slice(0, 120)) + '</span>' : p.sug[0] ? '<span class="small mute">' + esc(p.sug[0]) + '</span>' : '') + '</div></div><div class="pr">' + (priceMain(i) || '<small>chưa có giá</small>') + '</div></a>';
+        }).join('') + '</div></details>';
+      });
+      if (!r.length) h += '<p class="small mute">Chưa đối chiếu được thủ thuật nào trong danh mục Bộ Y tế dùng nhóm sản phẩm này.</p>';
+      var po = $('#po'); if (po) po.innerHTML = h;
+    });
+  }
+
   function matrix(ck) {
     var gs = M.groups.filter(function (g) { return g.ck === ck; }), secs = M.sec[ck], a = DATA[ck];
     var cell = function (s, g) { return a.filter(function (i) { return i.sec === s && i.pt.some(function (p) { return p.g === g; }); }).length; };
@@ -427,31 +505,6 @@
     var lev = function (n) { return n === 0 ? 0 : n <= mx * 0.15 ? 1 : n <= mx * 0.4 ? 2 : n <= mx * 0.7 ? 3 : 4; };
     return '<div class="lbl" style="margin-top:18px">Ma trận nhóm thủ thuật × sản phẩm (số kỹ thuật)</div><div class="tbl matrix" style="margin-top:8px"><table><thead><tr><th>Nhóm</th>' + gs.map(function (g) { return '<th>' + esc(g.short) + '</th>'; }).join('') + '</tr></thead><tbody>' +
       rows.map(function (r) { return '<tr><td>' + esc(r[0][1]) + '</td>' + r[1].map(function (n, j) { return '<td>' + (n ? '<a class="mx l' + lev(n) + '" href="#/' + ck + '?p=' + gs[j].id + '&s=' + r[0][0] + '">' + n + '</a>' : '<span class="mx l0">·</span>') + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div>';
-  }
-  function prodOne(gid) {
-    var g = G[gid]; if (!g) { prodPage(CUR || 'mat'); return; }
-    space(g.ck); setNav('sp'); title(g.name);
-    app.innerHTML = '<div class="crumb"><a href="#/">Trang chủ</a> › <a href="#/' + g.ck + '">' + CK[g.ck].name + '</a> › <a href="#/' + g.ck + '/sp">Sản phẩm MMH</a> › ' + esc(g.short) + '</div><div class="dhead">' + ckBadge(g.ck) + '<h1 class="h1" style="margin-top:8px">' + esc(g.name) + '</h1><div class="sub">' + esc(g.desc) + '</div>' +
-      '<div class="chips"><a class="chip" href="' + wiki(gid) + '" target="_blank" rel="noopener">Thông tin sản phẩm trên MMH Wiki ↗</a>' + (g.vtyt || []).map(function (c) { return VT[c] ? '<span class="chip" title="' + esc(VT[c][2]) + '">BHYT ' + c + '</span>' : ''; }).join('') + '</div></div><div id="po"><div class="loading">Đang tải…</div></div>';
-    ensure(g.ck).then(function (a) {
-      var r = a.filter(function (i) { return i.pt.some(function (p) { return p.g === gid; }); });
-      var q = r.filter(function (i) { return i.pt.some(function (p) { return p.g === gid && p.lv.indexOf('q') >= 0; }); });
-      var vt = (g.vtyt || []).filter(function (c) { return VT[c]; });
-      var h = '<div class="grid g3" style="margin-top:16px"><div class="card"><div class="lbl">Thủ thuật dùng</div><div class="h1" style="font-size:28px">' + r.length + '</div></div><div class="card"><div class="lbl">Quy trình Bộ Y tế ghi rõ</div><div class="h1" style="font-size:28px">' + q.length + '</div></div><div class="card"><div class="lbl">Có giá BHYT tham chiếu</div><div class="h1" style="font-size:28px">' + r.filter(function (i) { return i.pr.length; }).length + '</div></div></div>';
-      if (vt.length) h += '<h2 class="h2">Nhóm thiết bị y tế BHYT liên quan</h2><div class="tbl"><table><thead><tr><th>Mã nhóm</th><th>Tên nhóm (TT 04/2017 + TT 24/2025)</th><th>ĐVT</th><th>Điều kiện, mức thanh toán</th></tr></thead><tbody>' + vt.map(function (c) { var v = VT[c]; return '<tr><td><span class="code">' + c + '</span></td><td>' + esc(v[2]) + '</td><td>' + esc(v[3]) + '</td><td class="small">' + esc(v[4] || 'Theo giá mua vào qua đấu thầu, phạm vi và mức hưởng BHYT; không thanh toán riêng nếu đã tính trong giá dịch vụ.') + '</td></tr>'; }).join('') + '</tbody></table></div>';
-      var bySec = {}; r.forEach(function (i) { (bySec[i.sec] = bySec[i.sec] || []).push(i); });
-      h += '<h2 class="h2">Thủ thuật theo nhóm</h2>';
-      M.sec[g.ck].forEach(function (s) {
-        var L = bySec[s[0]]; if (!L) return;
-        var rk = function (i) { var p = i.pt.filter(function (p) { return p.g === gid; })[0]; return p.lv.indexOf('q') >= 0 ? 0 : p.lv.indexOf('m') >= 0 ? 1 : 2; };
-        L.sort(function (x, y) { return rk(x) - rk(y) || x.t.localeCompare(y.t, 'vi'); });
-        h += '<div class="lbl" style="margin:16px 0 6px">' + esc(s[1]) + ' · ' + L.length + '</div><div class="rows">' + L.map(function (i) {
-          var p = i.pt.filter(function (p) { return p.g === gid; })[0], ev = p.ev[0];
-          return '<a class="row" href="#/k/' + i.id + '"><div><div class="t">' + esc(i.t) + '</div><div class="meta">' + lvChip(p.lv) + (ev ? '<span class="small mute">' + esc(ev[0]) + ': ' + esc(ev[1].slice(0, 120)) + '</span>' : p.sug[0] ? '<span class="small mute">' + esc(p.sug[0]) + '</span>' : '') + '</div></div><div class="pr">' + (priceMain(i) || '<small>chưa có giá</small>') + '</div></a>';
-        }).join('') + '</div>';
-      });
-      $('#po').innerHTML = h;
-    });
   }
 
   /* ---------- BHYT (theo khu) ---------- */

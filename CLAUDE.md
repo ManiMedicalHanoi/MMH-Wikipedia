@@ -1,6 +1,9 @@
 # MMH Wikipedia — quy tắc cho Claude
 
 Kho CÔNG KHAI (GitHub Pages). Người dùng là nhân sự MANI Medical Hanoi — **trả lời bằng tiếng Việt**.
+- **Mã truy cập cho người ngoài (v2.5, 14/12/2026, người dùng yêu cầu)**: `gate.js` (nạp đầu `<head>`) che app bằng màn nhập mã 6 số; đúng mã ⇒ nhớ 30 ngày (`localStorage mmhw_gate`);
+  nhân sự có phiên Training Hub `mmh_tk` vào thẳng. Mã lưu dạng băm `HASH = sha256("mmhw:" + mã)`; đổi mã ⇒ thay `HASH` + tăng `GEN`. Chỉ chặn ở trình duyệt, KHÔNG phải bảo mật thật
+  (ai đọc mã nguồn vẫn xem được dữ liệu) ⇒ kho chỉ chứa thông tin công khai như trước.
 App tĩnh: `index.html` + `app.js` + `app.css`, dữ liệu `data/*.js` do `tools/build.py` sinh (không sửa tay). Quy trình đầy đủ: `README.md`.
 
 - Phần **Thủ thuật** (v1.0, 22/11/2026): Mắt + Răng Hàm Mặt theo TT 23/2024/TT-BYT (PL01 + PL02, sửa bởi TT 25/2026), QTKT 2025 (QĐ 3517, QĐ 3634),
@@ -55,3 +58,7 @@ App tĩnh: `index.html` + `app.js` + `app.css`, dữ liệu `data/*.js` do `tool
   Đầu móc trong kính soi góc = ảnh thật catalogue S0017 (`img/p/hk-g` / `hk-g2` lật đối xứng, `tools/assets_hk.py`); đầu móc đi trước, dải vùng bè mở phía sau, vạt vùng bè lật về tiền phòng — theo hoạt ảnh MANI trong catalogue.
   Móc + vết rạch + vạt chạy theo MỘT dòng thời gian cho 5 cảnh (`timeline()` trong stories-trab.js). Gói tham chiếu + điểm cần bác sĩ duyệt (móc qua đường mổ nào, 1 hay 2 lượt rạch): `docs/tham-chieu/mo-be-tu-phia-trong.md`.
   `window.STORIES` / `STORY_OF` nay gộp (stories.js không ghi đè kịch bản file khác).
+- **Sản phẩm MMH · giao diện điện ảnh (v2.5, 14/12/2026, người dùng yêu cầu)**: `#/<khu>/sp` = trang bìa tối (màu theo khu `.pc-mat` / `.pc-rhm`) + lưới thẻ ảnh thật `.pcard`
+  (thẻ đầu rộng gấp đôi) + ma trận nhóm thủ thuật × sản phẩm; `#/<khu>/sp/<nhóm>` (`prodOne`) = khung lớn `.phero` (con số, ảnh lớn đổi theo ảnh nhỏ) · dải màu cán (dao) ·
+  Dòng sản phẩm · Công nghệ (ảnh kính hiển vi khi có) · minh họa thủ thuật có sản phẩm · thủ thuật dùng theo nhóm · BHYT · nhóm trước / sau. Hiện dần khi cuộn (`.rv`, tắt khi giảm chuyển động).
+  Nội dung + ảnh: `prodx.js` (`window.MW_PROD`), lấy từ dữ liệu sản phẩm MMH (catalogue, brochure, IFU) — không giá, thị phần, so hãng khác, lịch ra mắt, tài liệu Confidential.
