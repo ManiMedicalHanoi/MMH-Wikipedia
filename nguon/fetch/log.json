@@ -176,5 +176,73 @@
   "sha1": "d06654133b57c4d41a719f87a19b6298b04be9a8",
   "at": "2026-12-14 03:58",
   "pages": 6
+ },
+ "luat70-2025-tcqckt": {
+  "tries": [
+   {
+    "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/70-qh15.signed.pdf",
+    "err": "HTTP Error 404: Not Found"
+   },
+   {
+    "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/70-qh15.signed.pdf",
+    "err": "HTTP Error 404: Not Found"
+   },
+   {
+    "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/06/70-qh15.signed.pdf",
+    "err": "HTTP Error 404: Not Found"
+   }
+  ],
+  "ok": true,
+  "url": "https://tulieuvankien.dangcongsan.vn/upload/3000006/20251024/85b7a146ecc30e520557e024c712983e70.L.2025-Luat-sdbs-Luat-Tieu-chuan-v%C3%A0-Quy-chuan-ky-thuat.pdf",
+  "ext": "pdf",
+  "bytes": 7173967,
+  "sha1": "445e0dd377d8afaa9b3b9bddf0368810c960636a",
+  "at": "2026-12-14 04:32",
+  "pages": 22
+ },
+ "qd3982-2025-bkhcn-hdluat": {
+  "tries": [
+   {
+    "url": "https://tcvn.gov.vn/quyet-dinh-ve-viec-ban-hanh-tai-lieu-huong-dan-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-tieu-chuan-va-quy-chuan-ky-thuat/03/12/2025/",
+    "err": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+   }
+  ],
+  "ok": false
+ },
+ "tt04-2025-bkhcn-hopchuan": {
+  "tries": [],
+  "ok": true,
+  "url": "https://hue.gov.vn/Portals/0/Uploads/VBPL/Nam2025/Thang7/04-tt.signed.pdf",
+  "ext": "pdf",
+  "bytes": 189349,
+  "sha1": "b4a690722cea473b78ba17ef056ecbb367988271",
+  "at": "2026-12-14 04:32",
+  "pages": 2
+ },
+ "luat68-2006-tcqckt": {
+  "tries": [
+   {
+    "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/68-qh11.pdf",
+    "err": "HTTP Error 404: Not Found"
+   },
+   {
+    "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/68.pdf",
+    "err": "HTTP Error 404: Not Found"
+   }
+  ],
+  "ok": false
+ },
+ "nd107-2016-dgspph": {
+  "tries": [
+   {
+    "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/07/107.signed.pdf",
+    "err": "HTTP Error 404: Not Found"
+   },
+   {
+    "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/07/107-cp.signed.pdf",
+    "err": "HTTP Error 404: Not Found"
+   }
+  ],
+  "ok": false
  }
 }
