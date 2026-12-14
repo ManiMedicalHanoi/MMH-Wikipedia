@@ -149,5 +149,32 @@
   "sha1": "30e55d283e08feec41de559f672c209fe91feb0c",
   "at": "2026-11-22 05:24",
   "pages": 920
+ },
+ "tt57-2025-phannhom": {
+  "tries": [
+   {
+    "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/1/57-byt.signed.pdf",
+    "err": "HTTP Error 404: Not Found"
+   },
+   {
+    "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/57-byt.signed.pdf",
+    "err": "HTTP Error 404: Not Found"
+   },
+   {
+    "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/57-byt.signed.pdf",
+    "err": "HTTP Error 404: Not Found"
+   },
+   {
+    "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/1/57-byt.pdf",
+    "err": "HTTP Error 404: Not Found"
+   }
+  ],
+  "ok": true,
+  "url": "https://pnt.edu.vn/Resources/Docs/SubDomain/khoaduoc/Th%C3%B4ng%20t%C6%B0%2057-2025-TT-BYT_%20H%C6%B0%E1%BB%9Bng%20d%E1%BA%ABn%20ph%C3%A2n%20nh%C3%B3m%20thi%E1%BA%BFt%20b%E1%BB%8B%20y%20t%E1%BA%BF%20theo%20ti%C3%AAu%20chu%E1%BA%A9n%20k%E1%BB%B9%20thu%E1%BA%ADt.pdf",
+  "ext": "pdf",
+  "bytes": 204554,
+  "sha1": "d06654133b57c4d41a719f87a19b6298b04be9a8",
+  "at": "2026-12-14 03:58",
+  "pages": 6
  }
 }
