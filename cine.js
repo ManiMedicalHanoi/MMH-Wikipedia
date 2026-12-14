@@ -50,7 +50,7 @@
     return kf[kf.length - 1];
   }
   function placeTool(T, k, time) {
-    if (!k) { T.node.setAttribute('opacity', 0); return; }
+    if (!k) { T.node.setAttribute('opacity', 0); T.node.style.display = 'none'; return; }
     var x = k[1], y = k[2], a = k[3], o = k[4] == null ? 1 : k[4];
     if (T.spec.spin) { x += Math.sin(time / 23) * .8; y += Math.cos(time / 19) * .8; }
     // dụng cụ đi qua vết mổ: thân luôn xoay quanh vết mổ (điểm tựa), không đi lệch khỏi đường rạch
@@ -61,7 +61,7 @@
       if (w > 0) { var pa = Math.atan2(y - P0[1], x - P0[0]) * 180 / Math.PI, da = ((pa - a) % 360 + 540) % 360 - 180; a += da * w; }
     }
     if (T.spec.wiggle) a += Math.sin(time / 120) * T.spec.wiggle;
-    T.node.setAttribute('opacity', o);
+    T.node.setAttribute('opacity', o); T.node.style.display = o < .004 ? 'none' : ''; // ẩn hẳn khi trong suốt: không tốn công vẽ
     T.node.setAttribute('transform', 'translate(' + x.toFixed(2) + ' ' + y.toFixed(2) + ') rotate(' + (a - T.nat).toFixed(2) + ') translate(' + (-T.tip[0]).toFixed(2) + ' ' + (-T.tip[1]).toFixed(2) + ')');
   }
 
@@ -79,6 +79,8 @@
       el.style.opacity = lerp(from == null ? 0 : from, to == null ? 1 : to, q);
     } else if (fx.k === 'attr') {
       el.setAttribute(fx.attr, lerp(from, to, q).toFixed(3));
+    } else if (fx.k === 'fn') { // hình tính theo tiến độ (vd. mép bóc màng, vạt màng): fx.fn(el, q) — xác định theo q nên vẫn tua chính xác
+      fx.fn(el, q);
     } else if (fx.k === 'tf') {
       var f = from || [0, 0, 0, 1, 1], t = to || [0, 0, 0, 1, 1], c = fx.c || [0, 0];
       var v = f.map(function (x, i) { return lerp(x, t[i], q); });
@@ -118,6 +120,8 @@
     var root = el.querySelector('.cine'), svg = root.querySelector('.cine-svg'), views = svg.querySelector('.cine-views'), toolsG = svg.querySelector('.cine-tools');
     var inset = root.querySelector('.cine-inset'), isvg = inset.querySelector('svg'), iviews = isvg.querySelector('.cine-views'), itools = isvg.querySelector('.cine-tools');
     svg.querySelector('defs').outerHTML = window.ANAT.defs + window.INST.defs;
+    // vùng che dụng cụ (vd. đáy mắt qua lăng kính: phần thân ngoài vùng nhìn không thấy) — shot.toolClip = [cx, cy, r]
+    var tclip = document.createElementNS(NS, 'clipPath'); tclip.setAttribute('id', 'cine-tclip'); tclip.innerHTML = '<circle cx="800" cy="450" r="400"/>'; svg.insertBefore(tclip, svg.firstChild);
     // mỗi view 1 lớp (+ lớp phủ của kịch bản)
     var VL = {}, IVL = {};
     Object.keys(S.views).forEach(function (v) {
@@ -130,7 +134,7 @@
     });
     // công cụ: dựng sẵn theo cảnh
     shots.forEach(function (sh) {
-      sh.T = (sh.tools || []).map(function (sp) { var T = makeTool(sp); T.node.setAttribute('opacity', 0); (sp.inset ? itools : toolsG).appendChild(T.node); return T; });
+      sh.T = (sh.tools || []).map(function (sp) { var T = makeTool(sp); T.node.setAttribute('opacity', 0); T.node.style.display = 'none'; (sp.inset ? itools : toolsG).appendChild(T.node); return T; });
     });
     var stepsEl = root.querySelectorAll('.cine-steps li'), kitEl = root.querySelectorAll('.ck-i');
     var cap = { step: root.querySelector('.cc-step'), h: root.querySelector('.cc-h'), q: root.querySelector('.cc-q'), mani: root.querySelector('.cc-mani') };
@@ -154,7 +158,7 @@
       camFrom = keepCam && prev >= 0 ? curCam() : camOf(prev < 0 ? cur : prev);
       if (prev < 0 || Math.abs(prev - cur) !== 1 || cur < prev) camFrom = prev < 0 ? camOf(cur) : camFrom;
       setState(cur);
-      shots.forEach(function (s2, j) { s2.T.forEach(function (T) { if (j !== cur) T.node.setAttribute('opacity', 0); }); });
+      shots.forEach(function (s2, j) { s2.T.forEach(function (T) { if (j !== cur) { T.node.setAttribute('opacity', 0); T.node.style.display = 'none'; } }); });
       t0 = performance.now(); tShot = 0;
       // bước
       stepsEl.forEach(function (li, j) { li.classList.toggle('on', j === sh.si); li.classList.toggle('done', j < sh.si); });
@@ -172,6 +176,8 @@
       if (m) { cap.mani.innerHTML = '<a href="#/' + S.ck + '/sp/' + m.g + '"><img src="img/p/' + m.img + '.webp" alt=""><span><b>' + esc(m.n) + '</b>' + (m.code ? '<small>' + esc(m.code) + '</small>' : '') + (m.why ? '<em>' + esc(m.why) + '</em>' : '') + '</span></a>'; cap.mani.classList.remove('go'); void cap.mani.offsetWidth; cap.mani.classList.add('go'); }
       else if (lastStep !== sh.si) { cap.mani.innerHTML = ''; }
       lastStep = sh.si;
+      if (sh.toolClip) { var cc = tclip.firstChild; cc.setAttribute('cx', sh.toolClip[0]); cc.setAttribute('cy', sh.toolClip[1]); cc.setAttribute('r', sh.toolClip[2]); toolsG.setAttribute('clip-path', 'url(#cine-tclip)'); }
+      else toolsG.removeAttribute('clip-path');
       // khung phụ (mặt cắt)
       if (sh.inset) { inset.hidden = false; Object.keys(IVL).forEach(function (v) { IVL[v].style.opacity = v === sh.inset.view ? 1 : 0; }); isvg.setAttribute('viewBox', sh.inset.cam.join(' ')); inset.querySelector('.ci-l').textContent = sh.inset.label || ''; }
       else inset.hidden = true;
@@ -203,7 +209,7 @@
       // hiệu ứng
       (sh.fx || []).forEach(function (fx) { var a = fx.t ? fx.t[0] : 0, b = fx.t ? fx.t[1] : 1; fxApply(scope(fx), fx, clamp((p - a) / ((b - a) || 1), 0, 1)); });
       // dụng cụ
-      sh.T.forEach(function (T) { placeTool(T, kfAt(T.spec.kf, p), now); });
+      sh.T.forEach(function (T) { placeTool(T, T.spec.at ? T.spec.at(p) : kfAt(T.spec.kf, p), now); });
       // thanh tiến độ bước
       var si = sh.si, n = S.steps[si].shots.length, sp = (sh.k + p) / n;
       var bar = stepsEl[si].querySelector('i'); if (bar) bar.style.width = (sp * 100).toFixed(1) + '%';
@@ -211,7 +217,7 @@
         if (cur < shots.length - 1) enter(cur + 1); else { playing = false; root.classList.add('ended'); syncPlay(); }
       }
     }
-    function loop(now) { frame(now); raf = requestAnimationFrame(loop); }
+    function loop() { frame(performance.now()); raf = requestAnimationFrame(loop); }
     function syncPlay() { root.classList.toggle('paused', !playing); }
     function play(on) { if (on && root.classList.contains('ended')) { root.classList.remove('ended'); enter(0); } playing = on; if (on) t0 = performance.now() - tShot; syncPlay(); }
     root.querySelector('.cb-play').onclick = function () { play(!playing); };

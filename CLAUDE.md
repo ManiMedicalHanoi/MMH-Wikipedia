@@ -38,3 +38,20 @@ App tĩnh: `index.html` + `app.js` + `app.css`, dữ liệu `data/*.js` do `tool
     khung mặt cắt dọc (`eyeSection` + `o.lens`) cho thấy TTT trong túi bao; khâu = kim cong 3/8 vòng xoay quanh tâm kim (`ndlR1` / `ndlR2`, kìm kẹp kim đổi tay), chỉ thả lỏng.
     Dụng cụ vào tiền phòng khai `port: M | SP` ⇒ cine.js xoay thân quanh vết mổ (không đi lệch vết mổ phụ). Giới thiệu sản phẩm MANI (`hero`) đặt SAU cảnh dao / chỉ thao tác, 13 giây, chữ hiện từng dòng (người dùng chốt).
   - Đã có: Phaco (QĐ 3517 số 185; gắn m9-191, 192, 193, 195, 196, 189, 190, 188, 197, 198, 199, 137). Giao diện tổng thể kiểu MMH Market Radar (trang bìa 2 nhánh, nhóm thủ thuật, trang sản phẩm điện ảnh) — chưa làm, chờ người dùng chốt Phaco.
+- **Bóc màng trước võng mạc (v2.1, 11/12/2026, người dùng yêu cầu — bản thử theo cách làm "gói tham chiếu")**: `stories-erm.js` (m9-207, QĐ 3517 số 201), 8 bước, 3 lớp hình:
+  nhìn chính diện (3 cổng pars plana 3,5 mm) · mặt cắt dọc (`eyeSection` thêm `ora` = ora serrata đúng mm, `cav` = lớp trong buồng dịch kính: gel, mặt nạ cắt `vmc`, màng hyaloid sau) ·
+  đáy mắt `fundus` (mắt phải, gai thị bên phải, `erm` = màng + nếp nhăn + mạch co kéo / bình thường + mép bóc `#a-ermFront`) kèm khung phụ `macula` (cắt lớp hoàng điểm trước / sau bóc).
+  `cine.js`: `shot.toolClip = [cx, cy, r]` che phần dụng cụ ngoài vùng nhìn. Nguồn từng điểm vẽ: `docs/tham-chieu/<thủ thuật>.md` — thủ thuật mới làm gói tham chiếu này trước khi vẽ.
+  Lưu ý kỹ thuật: `<clipPath>` không nhận `<g>` (đặt transform lên hình); 2 hiệu ứng cùng thuộc tính trong 1 cảnh sẽ đè nhau (bọc thêm 1 nhóm).
+  v2.2 (11/12/2026, phản hồi người dùng: kìm mờ, vạt màng xanh lạ, phải bóc từ từ): kìm vi phẫu trong cảnh bóc = ảnh thật catalogue S0038 (VN) trang 2, đầu kìm mở / đóng (`img/p/kv-open`, `kv-shut`, dựng bằng `tools/assets_kv.py`, gần 1:1 nên nét),
+  hai ảnh chồng tại cùng điểm kẹp, đổi qua lại theo độ mở ngàm. Bóc màng = mô hình `peelFx` trong stories-erm.js: mép bóc cong tiến dần (cắt vùng màng còn lại bằng `#a-ermFront`), phần đã tách gấp ngược trong mờ về phía ngàm,
+  kẹp → kéo → nhả, kẹp lại → kéo → rời hẳn ⇒ nắm màng trong ngàm ⇒ rút ra ngoài qua cannula (màng không ở lại trong mắt). cine.js có thêm fx `k: 'fn'` (hàm tự vẽ theo tiến độ, tua chính xác).
+  v2.3 (11/12/2026, người dùng: kìm di chuyển bị giật): vị trí kìm + mép bóc tính từ MỘT dòng thời gian cho cả 6 cảnh bóc (nội suy bậc ba đơn điệu, `stG` trong stories-erm.js; dụng cụ khai `at(p)` thay `kf`),
+  không lấy mẫu kf dày (mỗi đoạn kf tự tăng tốc / hãm ⇒ giật). Bóng đổ SVG (`#a-tool`) trên ảnh / dụng cụ rất lớn làm chậm khung hình ×3 ⇒ kìm ảnh thật + đèn nội nhãn ở đáy mắt `shadow: false`;
+  dụng cụ trong suốt được ẩn hẳn (`display: none`). Video: dựng theo đồng hồ ảo của Playwright (`clock.install` + `pauseAt`, mỗi khung 1/30 s, hiệu ứng CSS đặt `currentTime`) — không dùng `recordVideo` (rơi khung).
+- **Mở bè từ phía trong bằng Móc mở vùng bè MANI (v2.4, 13/12/2026, người dùng yêu cầu — QĐ 3517 ngày 12/11/2025, quy trình 164, m9-168)**: `stories-trab.js`, 7 bước (5.4 chuẩn bị · 6.1 · 6.2 · 6.3 · 6.4 · 6.5 · kết quả theo định nghĩa mục 1),
+  3 lớp hình: mắt nhìn thẳng (đường mổ chính 10 giờ, phụ 7 giờ, vùng rạch 2 → 6 giờ nét đứt; mi + vành mi lấy từ Phaco qua `window.STORY_PARTS`) · kính soi góc `gonio` (`o.top`, `o.noFrame` để máy quay xuống dưới y 900)
+  · mặt cắt góc tiền phòng `angle` (mới trong anat.js, 1 mm ≈ 600: đường Schwalbe, vùng bè, ống Schlemm `A.P.angle.sc`, kênh góp, cựa củng mạc, thể mi, mống mắt).
+  Đầu móc trong kính soi góc = ảnh thật catalogue S0017 (`img/p/hk-g` / `hk-g2` lật đối xứng, `tools/assets_hk.py`); đầu móc đi trước, dải vùng bè mở phía sau, vạt vùng bè lật về tiền phòng — theo hoạt ảnh MANI trong catalogue.
+  Móc + vết rạch + vạt chạy theo MỘT dòng thời gian cho 5 cảnh (`timeline()` trong stories-trab.js). Gói tham chiếu + điểm cần bác sĩ duyệt (móc qua đường mổ nào, 1 hay 2 lượt rạch): `docs/tham-chieu/mo-be-tu-phia-trong.md`.
+  `window.STORIES` / `STORY_OF` nay gộp (stories.js không ghi đè kịch bản file khác).

@@ -55,6 +55,7 @@
     '<g id="lidL">' + lid(LL, false) + '<g id="speL" opacity="0">' + blade(LL, false) + '</g></g>' +
     '<g id="speS" opacity="0"><circle cx="292" cy="470" r="26" fill="none" stroke="#8a96a3" stroke-width="9"/><circle cx="292" cy="470" r="26" fill="none" stroke="url(#i-metal)" stroke-width="7"/><circle cx="292" cy="470" r="14" fill="none" stroke="url(#i-metal)" stroke-width="5"/></g>';
   var LID_U0 = [0, 0, 0, 1, .6], LID_L0 = [0, 0, 0, 1, .78], LID_1 = [0, 0, 0, 1, 1];
+  window.STORY_PARTS = { lids: lids, LID_U0: LID_U0, LID_L0: LID_L0, LID_1: LID_1 }; // dùng lại ở kịch bản khác (mở vùng bè)
 
   /* ---------- thủy tinh thể đục, bao, chất nhầy, TTT nhân tạo (lớp dưới giác mạc) ---------- */
   var nuc = '<circle id="nqb" cx="800" cy="470" r="80" fill="url(#p-nuc)"/>' + [0, 1, 2, 3].map(function (k) { return '<path id="nq' + k + '" d="' + wedge(80, -90 + k * 90, k * 90) + '" fill="url(#p-nuc)" stroke="#c8913c" stroke-width="1.5" stroke-opacity="0"/>'; }).join('');
@@ -317,7 +318,7 @@
     ]
   };
 
-  window.STORIES = { phaco: phaco };
-  window.STORY_OF = {}; // id kỹ thuật ⇒ kịch bản
+  window.STORIES = window.STORIES || {}; window.STORIES.phaco = phaco;
+  window.STORY_OF = window.STORY_OF || {}; // id kỹ thuật ⇒ kịch bản
   Object.keys(window.STORIES).forEach(function (k) { window.STORIES[k].ids.forEach(function (id) { window.STORY_OF[id] = k; }); });
 })();
