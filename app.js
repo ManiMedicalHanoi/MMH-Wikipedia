@@ -2,7 +2,7 @@
    Dữ liệu: data/*.js do tools/build.py sinh từ văn bản Bộ Y tế (nguon/raw) + sản phẩm MMH (nguon/mmh). */
 (function () {
   'use strict';
-  var VER = '2.5';
+  var VER = '2.6';
   var M = window.MW_META;
   var CK = { mat: { name: 'Nhãn khoa', full: 'Nhãn khoa (Mắt)', ch1: '14. MẮT', ch2: '9. Mắt' },
              rhm: { name: 'Nha khoa', full: 'Nha khoa · Răng hàm mặt', ch1: '16. RĂNG HÀM MẶT', ch2: '11. Mũi họng miệng' } };
@@ -244,7 +244,7 @@
     var pm = priceMain(it);
     return '<a class="row" href="#/k/' + it.id + '"><div><div class="t">' + esc(it.t) + '</div><div class="meta">' +
       '<span class="chip k">' + esc(SEC[it.ck][it.sec] || '') + '</span>' + codes + (it.q ? '<span class="chip ok">QTKT ' + it.q.n + '</span>' : '') +
-      (NOTES[it.id] ? '<span class="chip so">Sổ tay minh họa</span>' : '') + (it.bh.length ? '<span class="chip warn">Lưu ý BHYT</span>' : '') + chipsPT(it, 5) + '</div></div>' +
+      (NOTES[it.id] ? '<span class="chip so">Sổ tay minh họa</span>' : '') + (window.GC && window.GC.hasProc(it.id) ? '<span class="chip gcx">Ghi chép minh họa</span>' : '') + (it.bh.length ? '<span class="chip warn">Lưu ý BHYT</span>' : '') + chipsPT(it, 5) + '</div></div>' +
       '<div class="pr">' + (pm ? pm + '<small>giá tham chiếu 2025</small>' : '<small>chưa có giá tham chiếu</small>') + '</div></a>';
   }
 
@@ -254,14 +254,14 @@
     byId(id).then(function (it) {
       if (!it) { app.innerHTML = '<div class="empty">Không tìm thấy kỹ thuật.</div>'; return; }
       var ck = it.ck; space(ck); setNav('tt'); title(it.t);
-      var NT = NOTES[id], def = NT ? 'so' : 'mmh'; tab = tab || def;
+      var NT = NOTES[id], GCX = !!(window.GC && window.GC.hasProc(id)), def = NT ? 'so' : (GCX ? 'gc' : 'mmh'); tab = tab || def;
       var hd = '<div class="crumb"><a href="#/">Trang chủ</a> › <a href="#/' + ck + '">' + CK[ck].name + '</a> › ' + esc(SEC[ck][it.sec] || '') + '</div>' +
         '<div class="dhead">' + ckBadge(ck) + '<div class="lbl" style="margin-top:8px">' + KIND[it.k] + ' · ' + esc(SEC[ck][it.sec] || '') + '</div><h1 class="h1" style="text-transform:none;letter-spacing:0;margin-top:4px">' + esc(it.t) + '</h1>' +
         '<div class="chips">' + (it.s2 != null && !it.only1 ? '<span class="chip">Phụ lục 02 · ' + esc(it.c2 || CK[ck].ch2) + ' · STT ' + it.s2 + '</span>' : '') +
         it.l.map(function (l) { return '<span class="chip" title="' + esc(l[2] + ' — ' + l[3]) + '">Mã <b>' + esc(l[1]) + '</b></span>'; }).join('') +
         (it.q ? '<span class="chip ok">Quy trình ' + M.qtdoc[ck].qd + ' · số ' + it.q.n + '</span>' : '<span class="chip">Chưa có quy trình 2025 tập 1</span>') +
         (it.only1 ? '<span class="chip warn">Chỉ ở Phụ lục 01 (đến 31/12/2027)</span>' : '') + '</div></div>' +
-        '<div class="tabs" id="tabs">' + (NT ? [['so', 'Sổ tay minh họa']] : []).concat([['mmh', 'MMH đáp ứng (' + it.pt.length + ')'], ['gia', 'Giá & BHYT'], ['qt', 'Quy trình kỹ thuật'], ['dm', 'Danh mục & mã']]).map(function (t) { return '<button data-t="' + t[0] + '" class="' + (tab === t[0] ? 'on' : '') + '">' + t[1] + '</button>'; }).join('') + '</div><div id="tb"></div>';
+        '<div class="tabs" id="tabs">' + (GCX ? [['gc', 'Ghi chép minh họa']] : []).concat(NT ? [['so', 'Sổ tay minh họa']] : []).concat([['mmh', 'MMH đáp ứng (' + it.pt.length + ')'], ['gia', 'Giá & BHYT'], ['qt', 'Quy trình kỹ thuật'], ['dm', 'Danh mục & mã']]).map(function (t) { return '<button data-t="' + t[0] + '" class="' + (tab === t[0] ? 'on' : '') + '">' + t[1] + '</button>'; }).join('') + '</div><div id="tb"></div>';
       var SK = window.STORY_OF && window.STORY_OF[id];
       app.innerHTML = (SK ? '<div class="cine-host" id="cineHost"></div>' : '') + hd;
       if (SK && window.CINE) { try { window.__cine = window.CINE.mount($('#cineHost'), window.STORIES[SK]); } catch (e) { console.error(e); } }
@@ -269,7 +269,8 @@
         document.querySelectorAll('#tabs button').forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-t') === t); });
         history.replaceState(null, '', '#/k/' + id + (t === def ? '' : '/' + t));
         var box = $('#tb');
-        if (t === 'so') { box.innerHTML = tabSo(it, NT); eyeFit(); var pb = $('#soPrint'); if (pb) pb.onclick = function () { window.print(); }; }
+        if (t === 'gc') { box.innerHTML = window.GC.proc(id); window.GC.paint(box); var gp = $('#gcPrint'); if (gp) gp.onclick = function () { window.print(); }; }
+        else if (t === 'so') { box.innerHTML = tabSo(it, NT); eyeFit(); var pb = $('#soPrint'); if (pb) pb.onclick = function () { window.print(); }; }
         else if (t === 'mmh') box.innerHTML = tabMMH(it);
         else if (t === 'gia') box.innerHTML = tabGia(it);
         else if (t === 'dm') box.innerHTML = tabDM(it);
@@ -453,7 +454,7 @@
     var h = '<div class="crumb"><a href="#/">Trang chủ</a> › <a href="#/' + g.ck + '">' + CK[g.ck].name + '</a> › <a href="#/' + g.ck + '/sp">Sản phẩm MMH</a> › ' + esc(g.short) + '</div>' +
       '<section class="phero pc-' + g.ck + '"><div class="ph-txt"><div class="pc-eye">' + esc(x.maker || 'MANI') + ' · ' + CK[g.ck].name + '</div><h1>' + esc(g.name) + '</h1><p class="ph-tag">' + esc(x.tag || g.desc) + '</p>' +
       (x.facts && x.facts.length ? '<div class="ph-facts">' + x.facts.map(function (f) { return '<div><b>' + esc(f[0]) + '</b><span>' + esc(f[1]) + '</span></div>'; }).join('') + '</div>' : '') +
-      '<div class="ph-act"><a href="#pp-line">Dòng sản phẩm</a>' + (x.tech && x.tech.length ? '<a href="#pp-tech">Công nghệ</a>' : '') + '<a href="#pp-use">Thủ thuật dùng</a><a href="' + wiki(gid) + '" target="_blank" rel="noopener">MMH Wiki ↗</a></div></div>' +
+      '<div class="ph-act"><a href="#pp-line">Dòng sản phẩm</a>' + (x.tech && x.tech.length ? '<a href="#pp-tech">Công nghệ</a>' : '') + (window.GC && window.GC.hasProd(gid) ? '<a href="#pp-gc">Ghi chép</a>' : '') + '<a href="#pp-use">Thủ thuật dùng</a><a href="' + wiki(gid) + '" target="_blank" rel="noopener">MMH Wiki ↗</a></div></div>' +
       '<div class="ph-stage">' + (pics.length ? '<div class="ph-main" id="phm">' + pimg(pics[0], '', g.name) + '</div>' : '') +
       (pics.length > 1 ? '<div class="ph-thumbs">' + pics.map(function (p, i) { return '<button type="button" data-p="' + p + '" class="' + (i ? '' : 'on') + '" aria-label="Ảnh ' + (i + 1) + '">' + pimg(p) + '</button>'; }).join('') + '</div>' : '') + '</div></section>';
     if (x.strip && x.strip.length) h += '<div class="pstrip rv" aria-label="Các dòng theo màu cán">' + x.strip.map(function (s) { return '<figure>' + pimg(s[0], '', s[1]) + '<figcaption>' + esc(s[1]) + '</figcaption></figure>'; }).join('') + '</div>';
@@ -462,6 +463,7 @@
       (x.use && x.use.length ? '<div class="puse rv"><div class="lbl">Dùng khi</div><ul>' + x.use.map(function (u) { return '<li>' + esc(u) + '</li>'; }).join('') + '</ul></div>' : '') + '</section>';
     if (x.tech && x.tech.length) h += '<section class="psec ptech-s" id="pp-tech"><div class="lbl">Công nghệ</div><h2 class="h2">Điều làm nên ' + esc(g.short) + '</h2><div class="ptech">' +
       x.tech.map(function (t, i) { return '<article class="pt rv' + (t[2] ? ' has' : '') + '" style="--d:' + (i % 2) * 80 + 'ms">' + (t[2] ? '<div class="pt-pic">' + pimg(t[2], '', t[0]) + '</div>' : '<div class="pt-no">' + (i + 1 < 10 ? '0' : '') + (i + 1) + '</div>') + '<div><b>' + esc(t[0]) + '</b><p>' + esc(t[1]) + '</p></div></article>'; }).join('') + '</div></section>';
+    if (window.GC && window.GC.hasProd(gid)) h += '<section class="psec" id="pp-gc"><div class="lbl">Ghi chép minh họa</div><h2 class="h2">Đặc tính, công nghệ và lợi ích lâm sàng</h2>' + window.GC.prod(gid) + '</section>';
     var st = storiesOf(gid);
     if (st.length) h += '<section class="psec"><div class="lbl">Xem trong minh họa thủ thuật</div><div class="cinec" style="margin-top:10px">' + st.map(function (s) {
       var m = s.kit.filter(function (k) { return k.mani && k.mani.g === gid; })[0];
@@ -471,6 +473,7 @@
       (x.src ? '<p class="small mute psrc">Nguồn thông tin sản phẩm: ' + esc(x.src) + '. Thông tin để tra cứu, không thay hướng dẫn sử dụng (IFU) đi kèm sản phẩm.</p>' : '') +
       '<nav class="pnext"><a href="#/' + g.ck + '/sp/' + prev.id + '"><small>‹ Nhóm trước</small><b>' + esc(prev.short) + '</b></a><a href="#/' + g.ck + '/sp"><small>Tất cả</small><b>Sản phẩm MMH</b></a><a href="#/' + g.ck + '/sp/' + next.id + '"><small>Nhóm sau ›</small><b>' + esc(next.short) + '</b></a></nav>';
     app.innerHTML = h;
+    if (window.GC) window.GC.paint(app);
     var tb = app.querySelector('.ph-thumbs');
     if (tb) tb.onclick = function (e) { var b = e.target.closest('button'); if (!b) return; tb.querySelectorAll('button').forEach(function (o) { o.classList.toggle('on', o === b); }); var m = $('#phm'); m.classList.remove('sw'); void m.offsetWidth; m.innerHTML = pimg(b.getAttribute('data-p'), '', g.name); m.classList.add('sw'); };
     app.querySelectorAll('.ph-act a[href^="#pp-"]').forEach(function (a) { a.onclick = function (e) { e.preventDefault(); var t = $(a.getAttribute('href')); if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }; });

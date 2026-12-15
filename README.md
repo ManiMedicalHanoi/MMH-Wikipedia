@@ -33,3 +33,10 @@ Dữ liệu trích tự động để tra cứu nhanh — khi dùng chính thứ
 ## Minh họa thủ thuật toàn màn hình (v2.0)
 Trang thủ thuật có kịch bản mở đầu bằng phần minh họa: danh sách dụng cụ, thiết bị theo quy trình Bộ Y tế (bên trái) · hình giải phẫu nổi biến đổi theo từng bước (giữa) · các bước của quy trình (dưới).
 Sản phẩm MANI dùng ảnh thật từ catalogue; dụng cụ khác vẽ vector. Mẫu đầu tiên: Phẫu thuật Phaco (`#/k/m9-191`). Mã: `anat.js`, `inst.js`, `stories.js`, `cine.js`, `cine.css`; ảnh `img/p/` (công cụ ở `tools/assets*.py`, `tools/img_meta.py`).
+
+## Ghi chép minh họa (v2.6, bản demo)
+Kiểu vở ghi chép: chữ viết tay + hình vẽ nét tay. Trang thủ thuật có tab **Ghi chép minh họa** (chỉ định có hình, đồ nghề theo quy trình vẽ thành biểu tượng, từng bước có hình + chữ quy trình nguyên văn + sản phẩm MANI); trang sản phẩm có mục **Ghi chép minh họa** (đặc tính ⇒ vì sao ⇒ lợi ích lâm sàng).
+- Mã: `ghichep.js` (bộ vẽ + bộ hình dùng chung nha khoa), `ghichep.css`, `vendor/rough.js` (MIT), phông `fonts/gc-*.woff2` (OFL).
+- Nội dung: `ghichep-data.js`. Mẫu: `#/k/r11-429` và `#/rhm/sp/chink`.
+- Kiểm: `node tools/gc_check.js` (chữ QTKT nguyên văn, câu sản phẩm không lặp, đủ nguồn).
+

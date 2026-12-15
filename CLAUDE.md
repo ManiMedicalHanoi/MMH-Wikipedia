@@ -62,3 +62,9 @@ App tĩnh: `index.html` + `app.js` + `app.css`, dữ liệu `data/*.js` do `tool
   (thẻ đầu rộng gấp đôi) + ma trận nhóm thủ thuật × sản phẩm; `#/<khu>/sp/<nhóm>` (`prodOne`) = khung lớn `.phero` (con số, ảnh lớn đổi theo ảnh nhỏ) · dải màu cán (dao) ·
   Dòng sản phẩm · Công nghệ (ảnh kính hiển vi khi có) · minh họa thủ thuật có sản phẩm · thủ thuật dùng theo nhóm · BHYT · nhóm trước / sau. Hiện dần khi cuộn (`.rv`, tắt khi giảm chuyển động).
   Nội dung + ảnh: `prodx.js` (`window.MW_PROD`), lấy từ dữ liệu sản phẩm MMH (catalogue, brochure, IFU) — không giá, thị phần, so hãng khác, lịch ra mắt, tài liệu Confidential.
+- **Ghi chép minh họa (v2.6, 15/12/2026, người dùng yêu cầu — bản DEMO, chờ duyệt rồi mới nhân ra)**: kiểu "vở ghi chép" (giấy ô ly, chữ viết tay `fonts/gc-hand.woff2` Patrick Hand + `gc-head.woff2` Pangolin, OFL, đã cắt chữ Việt) + hình vẽ nét tay (`vendor/rough.js`, MIT, hạt giống cố định).
+  `ghichep.js` = bộ vẽ + bộ hình DÙNG CHUNG nha khoa `GC.ART` (`ridge` mặt cắt sống hàm: lợi đóng / mở, kiểu thiếu xương w | h | hw, xương ghép, màng, đinh, lỗ khoan, mũi khâu · `buccal` nhìn phía ngoài: vạt bao / vạt hình thang · `xray` · `icon` 20 dụng cụ, vật tư, thiết bị · `sut` hình giải thích chỉ khâu) — thủ thuật mới chỉ khai báo tham số, không vẽ SVG riêng trong dữ liệu; thiếu kiểu hình thì thêm vào `GC.ART`.
+  Nội dung `ghichep-data.js` (`window.MW_GC`, viết tay như stories.js): `k[<id kỹ thuật>]` ⇒ tab "Ghi chép minh họa" (tab đầu tiên) ở trang thủ thuật; `sp[<nhóm>]` ⇒ mục "Ghi chép minh họa" ở trang sản phẩm `#/<khu>/sp/<nhóm>` (đặc tính ⇒ vì sao, nhìn hình ⇒ lợi ích trên ghế, mỗi đặc tính có nguồn).
+  Demo: `r11-429` Tái tạo xương có hướng dẫn để cấy ghép implant (QĐ 3634 số 156) + `chink` Chỉ khâu nha khoa MANI.
+  BẮT BUỘC sau khi sửa nội dung: `node tools/gc_check.js` — chữ khung QTKT phải khớp nguyên văn quy trình, câu mô tả sản phẩm không lặp cụm 5 từ ở bất kỳ đâu (kể cả giữa các sản phẩm), đủ nguồn.
+

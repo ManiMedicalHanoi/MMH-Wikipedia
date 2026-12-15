@@ -1,0 +1,3 @@
+gc-hand.woff2 = Patrick Hand (Patrick Wagesreiter) · gc-head.woff2 = Pangolin (Kevin Burke)
+Cả 2 phông theo SIL Open Font License 1.1 (https://openfontlicense.org), lấy từ github.com/google/fonts,
+đã cắt bớt chỉ giữ chữ Latin + tiếng Việt (pyftsubset) cho phần Ghi chép minh họa.
