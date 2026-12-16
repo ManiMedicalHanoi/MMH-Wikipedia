@@ -1,0 +1,1 @@
+(window.MW_LAWDOC=window.MW_LAWDOC||{})["22-2023-tt-byt"]={"head":{"date":"2023-11-21"},"bases":[],"tree":[],"defs":[],"facts":{},"tags":{},"eff":[],"amend":[],"appx":[],"stats":{"dieu":0,"khoan":0,"chars":171399,"appx_chars":0},"amby":{},"rel":[],"dan":{}};

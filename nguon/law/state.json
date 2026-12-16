@@ -1,4 +1,17 @@
 {
+ "1-2024-tt-bkhdt": {
+  "at": "2026-12-16 00:44",
+  "pages": 26,
+  "ocr": 26,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/02/01-bkhdt.signed.pdf",
+  "ext": "pdf",
+  "sha1": "a4e24fd63d9c985e43444ec9c7b09b9aaac3b516",
+  "bytes": 1200554,
+  "changed": false,
+  "ok": true,
+  "chars": 54652
+ },
  "1-2025-tt-byt": {
   "at": "2026-12-16 00:21",
   "pages": 40,
@@ -22,6 +35,57 @@
   "changed": false,
   "ok": true,
   "chars": 5062
+ },
+ "10-2015-tt-bkhdt": {
+  "at": "2026-12-16 01:11",
+  "pages": 27,
+  "ocr": 27,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2015/12/10-bkhdt.signed.pdf",
+  "ext": "pdf",
+  "sha1": "0db021c307d587e566f08123870847b00600e4a4",
+  "bytes": 967099,
+  "changed": false,
+  "ok": true,
+  "chars": 40473
+ },
+ "10-2023-tt-byt": {
+  "at": "2026-12-16 00:52",
+  "pages": 43,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/5/10-byt.pdf",
+  "ext": "pdf",
+  "sha1": "df0953c07357673e1e1d2fe1676554bc500a09cd",
+  "bytes": 22278994,
+  "changed": false,
+  "ok": true,
+  "chars": 57740
+ },
+ "107-2016-nd-cp": {
+  "at": "2026-12-16 01:05",
+  "pages": 44,
+  "ocr": 44,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/09/107.signed.pdf",
+  "ext": "pdf",
+  "sha1": "af2bbfc3c01256d1029fd407e0fda9f2aec811a8",
+  "bytes": 1597342,
+  "changed": false,
+  "ok": true,
+  "chars": 76169
+ },
+ "11-2019-tt-bkhdt": {
+  "at": "2026-12-16 00:57",
+  "pages": 27,
+  "ocr": 27,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/01/11-bkhdt.signed.pdf",
+  "ext": "pdf",
+  "sha1": "b684a7e94701e3da96ba2aa99b8792a42be55033",
+  "bytes": 1432783,
+  "changed": false,
+  "ok": true,
+  "chars": 50206
  },
  "12-2026-tt-btc": {
   "at": "2026-12-16 00:16",
@@ -49,6 +113,29 @@
   "ok": true,
   "chars": 28291
  },
+ "138-2024-nd-cp": {
+  "at": "2026-12-16 00:34",
+  "pages": 21,
+  "ocr": 21,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/10/138-cp.signed.pdf",
+  "ext": "pdf",
+  "sha1": "92b26be7eba942a6894e4c3c3ba55439637c45ba",
+  "bytes": 953854,
+  "changed": false,
+  "ok": true,
+  "chars": 44074
+ },
+ "14-2025-vbhn-byt": {
+  "at": "2026-12-16 01:18",
+  "src": "local",
+  "file": "nguon/raw/vbhn14-2025-vtyt.pdf",
+  "sha1": "3c9b8b7dda449efea9e9b96378e2623497ce5112",
+  "bytes": 1637428,
+  "pages": 53,
+  "ok": true,
+  "chars": 85982
+ },
  "14-2026-tt-bkhcn": {
   "at": "2026-12-16 00:15",
   "pages": 33,
@@ -60,6 +147,55 @@
   "changed": false,
   "ok": true,
   "chars": 66072
+ },
+ "15-2023-qh15": {
+  "at": "2026-12-16 00:52",
+  "pages": 75,
+  "ocr": 75,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/02/15luat.signed.pdf",
+  "ext": "pdf",
+  "sha1": "50f1cdae98005c83490055f1004401216c309d2c",
+  "bytes": 3067180,
+  "changed": false,
+  "ok": true,
+  "chars": 151836
+ },
+ "169-2018-nd-cp": {
+  "at": "2026-12-16 00:58",
+  "pages": 46,
+  "ocr": 46,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/01/169.signed.pdf",
+  "ext": "pdf",
+  "sha1": "feea3d462e854204ebd00e3d46c9aa031f6236af",
+  "bytes": 3903842,
+  "changed": false,
+  "ok": true,
+  "chars": 95809
+ },
+ "17-2019-qd-ttg": {
+  "at": "2026-12-16 00:57",
+  "pages": 8,
+  "ocr": 8,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/04/17.signed.pdf",
+  "ext": "pdf",
+  "sha1": "d946ade64bed86708b7448c294a9566355b1de95",
+  "bytes": 529283,
+  "changed": false,
+  "ok": true,
+  "chars": 16439
+ },
+ "17-2024-vbhn-byt": {
+  "at": "2026-12-16 01:18",
+  "src": "local",
+  "file": "nguon/raw/vbhn17-2024-dvkt.pdf",
+  "sha1": "a27274608439ee5b2964b752cbb8a4f4171c6d28",
+  "bytes": 19264555,
+  "pages": 52,
+  "ok": true,
+  "chars": 106091
  },
  "17-2025-nd-cp": {
   "at": "2026-12-16 00:20",
@@ -87,6 +223,19 @@
   "ok": true,
   "chars": 228959
  },
+ "19-2015-tt-bkhdt": {
+  "at": "2026-12-16 01:09",
+  "pages": 67,
+  "ocr": 67,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2015/12/19-bkhdt.signed.pdf",
+  "ext": "pdf",
+  "sha1": "2f95e1da53cae443f5e71c4e805eea5021370754",
+  "bytes": 1896757,
+  "changed": false,
+  "ok": true,
+  "chars": 91239
+ },
  "19-2024-tt-byt": {
   "at": "2026-12-16 00:25",
   "pages": 9,
@@ -100,6 +249,32 @@
   "ok": true,
   "chars": 13774
  },
+ "190-2015-tt-btc": {
+  "at": "2026-12-16 01:10",
+  "pages": 12,
+  "ocr": 12,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/01/190-btc.signed.pdf",
+  "ext": "pdf",
+  "sha1": "871b6c8eab814c23b6ae3b608a2e8dfc68fa07ff",
+  "bytes": 508714,
+  "changed": false,
+  "ok": true,
+  "chars": 20729
+ },
+ "2-2017-tt-bkhcn": {
+  "at": "2026-12-16 01:04",
+  "pages": 8,
+  "ocr": 8,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/07/02-bkhcn.signed.pdf",
+  "ext": "pdf",
+  "sha1": "afd90af2bb1f1be93b8754385eb90b418b345bb9",
+  "bytes": 484591,
+  "changed": false,
+  "ok": true,
+  "chars": 18559
+ },
  "2-2025-nd-cp": {
   "at": "2026-12-16 00:20",
   "pages": 8,
@@ -112,6 +287,19 @@
   "changed": false,
   "ok": true,
   "chars": 20137
+ },
+ "21-2023-tt-byt": {
+  "at": "2026-12-16 00:50",
+  "pages": 101,
+  "ocr": 101,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/12/21-byt.pdf",
+  "ext": "pdf",
+  "sha1": "94a15a5e6334e2b7ed91df0aa8ffbfcd4eec4fff",
+  "bytes": 40616102,
+  "changed": false,
+  "ok": true,
+  "chars": 224189
  },
  "21-2024-tt-byt": {
   "at": "2026-12-16 00:25",
@@ -150,6 +338,16 @@
   "changed": false,
   "ok": true,
   "chars": 178088
+ },
+ "22-2023-tt-byt": {
+  "at": "2026-12-16 00:50",
+  "src": "local",
+  "file": "nguon/raw/tt22-2023-pl.pdf",
+  "sha1": "fa6908044f2694b4a93e1f8ee314bd4ca47c594d",
+  "bytes": 710408,
+  "pages": 45,
+  "ok": true,
+  "chars": 197891
  },
  "22-2024-tt-bkhdt": {
   "at": "2026-12-16 00:24",
@@ -212,6 +410,19 @@
   "ok": true,
   "chars": 2323117
  },
+ "24-2024-nd-cp": {
+  "at": "2026-12-16 00:41",
+  "pages": 165,
+  "ocr": 165,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/3/24-nd.signed.pdf",
+  "ext": "pdf",
+  "sha1": "155d6a9d2740694378bc059cdceca4dffa401622",
+  "bytes": 7372594,
+  "changed": false,
+  "ok": true,
+  "chars": 373952
+ },
  "24-2025-tt-byt": {
   "at": "2026-12-16 00:19",
   "pages": 10,
@@ -236,6 +447,29 @@
   "ok": true,
   "chars": 4836
  },
+ "25-2026-tt-byt": {
+  "at": "2026-12-16 01:18",
+  "src": "local",
+  "file": "nguon/raw/tt25-2026.pdf",
+  "sha1": "cb553fd9f1f471e26b607cd2dc83c0535f63ed89",
+  "bytes": 851444,
+  "pages": 6,
+  "ok": true,
+  "chars": 11964
+ },
+ "27-2013-tt-byt": {
+  "at": "2026-12-16 01:17",
+  "pages": 21,
+  "ocr": 21,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2013/10/tt-27.pdf",
+  "ext": "pdf",
+  "sha1": "39d914d7415b011eb25d84873dfc58ff3b6d6372",
+  "bytes": 1577641,
+  "changed": false,
+  "ok": true,
+  "chars": 38964
+ },
  "29-2024-tt-byt": {
   "at": "2026-12-16 00:24",
   "pages": 5,
@@ -247,6 +481,51 @@
   "changed": false,
   "ok": true,
   "chars": 5861
+ },
+ "3-2020-nd-cp": {
+  "at": "2026-12-16 00:57",
+  "pages": 4,
+  "ocr": 4,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/01/03.signed_01.pdf",
+  "ext": "pdf",
+  "sha1": "f6bdca75437762a6de6071013aa055e19aeec9b1",
+  "bytes": 291267,
+  "changed": false,
+  "ok": true,
+  "chars": 7087
+ },
+ "3-2022-qh15": {
+  "at": "2026-12-16 00:54",
+  "pages": 15,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/07/03-2022-qh15..pdf",
+  "ext": "pdf",
+  "sha1": "37ca4118e8ce53868c339ac45810f0cbcee0960b",
+  "bytes": 399232,
+  "changed": false,
+  "ok": true,
+  "chars": 26049
+ },
+ "311-2025-qd-byt": {
+  "at": "2026-12-16 01:18",
+  "src": "local",
+  "file": "nguon/raw/gia-hue-311-2025.pdf",
+  "sha1": "5e8385e134a74fac1606814dc2dff4d824cea873",
+  "bytes": 19212427,
+  "pages": 955,
+  "ok": true,
+  "chars": 1238743
+ },
+ "3207-2013-qd-byt": {
+  "at": "2026-12-16 01:18",
+  "src": "local",
+  "file": "nguon/raw/qd3207-rhm-2013.pdf",
+  "sha1": "30e55d283e08feec41de559f672c209fe91feb0c",
+  "bytes": 4286735,
+  "pages": 920,
+  "ok": true,
+  "chars": 786445
  },
  "34-2025-tt-bkhcn": {
   "at": "2026-12-16 00:17",
@@ -274,6 +553,117 @@
   "ok": true,
   "chars": 55685
  },
+ "35-2016-tt-byt": {
+  "at": "2026-12-16 01:04",
+  "pages": 26,
+  "ocr": 26,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/11/35-byt.signed.pdf",
+  "ext": "pdf",
+  "sha1": "b855d2dc042825de87a2608611469daca490a76d",
+  "bytes": 1121799,
+  "changed": false,
+  "ok": true,
+  "chars": 49609
+ },
+ "35-2021-tt-byt": {
+  "at": "2026-12-16 00:55",
+  "pages": 6,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/01/35-byt.pdf",
+  "ext": "pdf",
+  "sha1": "85ad94de118b3e02c3f70ce29a073a0299b3c878",
+  "bytes": 5420356,
+  "changed": false,
+  "ok": true,
+  "chars": 10910
+ },
+ "3517-2025-qd-byt": {
+  "at": "2026-12-16 01:18",
+  "src": "local",
+  "file": "nguon/raw/qtkt-mat-tap1.pdf",
+  "sha1": "14f983861c2ecb06aed58a41392d9ee4efc8aa41",
+  "bytes": 10345344,
+  "pages": 1322,
+  "ok": true,
+  "chars": 2144703
+ },
+ "3518-2025-qd-byt": {
+  "at": "2026-12-16 01:18",
+  "src": "local",
+  "file": "nguon/raw/kcb-98755.pdf",
+  "sha1": "160af4f32ead31fcbdb458253a5c6747d6a638b5",
+  "bytes": 575121,
+  "pages": 4,
+  "ok": true,
+  "chars": 8012
+ },
+ "36-2016-nd-cp": {
+  "at": "2026-12-16 01:08",
+  "pages": 81,
+  "ocr": 81,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/07/36.signed.pdf",
+  "ext": "pdf",
+  "sha1": "041bb49c881034046e85fcb8c7ceb04a65b21224",
+  "bytes": 2649403,
+  "changed": false,
+  "ok": true,
+  "chars": 132585
+ },
+ "36-2021-tt-byt": {
+  "at": "2026-12-16 00:55",
+  "pages": 14,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/01/36-byt.pdf",
+  "ext": "pdf",
+  "sha1": "cb1b912872d1db355f6ce7fa2a071cf063d02828",
+  "bytes": 9770544,
+  "changed": false,
+  "ok": true,
+  "chars": 29934
+ },
+ "3634-2025-qd-byt": {
+  "at": "2026-12-16 01:18",
+  "src": "local",
+  "file": "nguon/raw/qtkt-rhm-tap1.pdf",
+  "sha1": "9c941ed38c4a6a97df9bd6969e27579f6e42dbb0",
+  "bytes": 23075449,
+  "pages": 1119,
+  "ok": true,
+  "chars": 1453149
+ },
+ "3635-2025-qd-byt": {
+  "at": "2026-12-16 01:18",
+  "ok": false,
+  "err": "không tải được file nào"
+ },
+ "37-2018-tt-byt": {
+  "at": "2026-12-16 01:01",
+  "pages": 111,
+  "ocr": 111,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/01/37-byt.signed.pdf",
+  "ext": "pdf",
+  "sha1": "d91726c05f7b0730c7c307e3d907749f99c5942f",
+  "bytes": 7251968,
+  "changed": false,
+  "ok": true,
+  "chars": 200115
+ },
+ "39-2018-tt-byt": {
+  "at": "2026-12-16 01:00",
+  "pages": 113,
+  "ocr": 113,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/01/39-byt.signed.pdf",
+  "ext": "pdf",
+  "sha1": "282f4e8463e9a2986a77256be6379b82b7c3cab5",
+  "bytes": 7347001,
+  "changed": false,
+  "ok": true,
+  "chars": 192115
+ },
  "39-2024-tt-byt": {
   "at": "2026-12-16 00:24",
   "src": "local",
@@ -283,6 +673,24 @@
   "pages": 12,
   "ok": true,
   "chars": 29463
+ },
+ "3906-2012-qd-byt": {
+  "at": "2026-12-16 01:18",
+  "ok": false,
+  "err": "không tải được file nào"
+ },
+ "4-2017-tt-bkhdt": {
+  "at": "2026-12-16 01:04",
+  "pages": 16,
+  "ocr": 16,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/12/04-bkhdt.signed_01.pdf",
+  "ext": "pdf",
+  "sha1": "e766d7cb814c5592c8d228be8a3e9c67fc70bb74",
+  "bytes": 646330,
+  "changed": false,
+  "ok": true,
+  "chars": 27245
  },
  "4-2025-nd-cp": {
   "at": "2026-12-16 00:20",
@@ -323,6 +731,29 @@
   "ok": true,
   "chars": 11592
  },
+ "43-2013-qh13": {
+  "at": "2026-12-16 01:16",
+  "pages": 61,
+  "ocr": 61,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2013/12/43_dauthau.pdf",
+  "ext": "pdf",
+  "sha1": "7b46422037d4ce32d98df9ef36c4020b8b6b8214",
+  "bytes": 4012908,
+  "changed": false,
+  "ok": true,
+  "chars": 125520
+ },
+ "441-2025-qd-byt": {
+  "at": "2026-12-16 01:18",
+  "src": "local",
+  "file": "nguon/raw/gia-tvpl-642258.pdf",
+  "sha1": "81ede85ce35d9f10a0d9b80e558afaac94799619",
+  "bytes": 2716920,
+  "pages": 543,
+  "ok": true,
+  "chars": 675130
+ },
  "46-2025-tt-byt": {
   "at": "2026-12-16 00:17",
   "pages": 2,
@@ -335,6 +766,63 @@
   "ok": true,
   "chars": 4878
  },
+ "5-2015-tt-bkhdt": {
+  "at": "2026-12-16 01:12",
+  "pages": 140,
+  "ocr": 140,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2015/06/05-tt-bkhdt-1.signed.pdf",
+  "ext": "pdf",
+  "sha1": "82dbcc83600eba1b91381fa4bed7b7731e925ac6",
+  "bytes": 4549837,
+  "changed": false,
+  "ok": true,
+  "chars": 206711
+ },
+ "5-2018-tt-bkhdt": {
+  "at": "2026-12-16 00:58",
+  "pages": 97,
+  "ocr": 97,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/12/05-bkhdt.signed.pdf",
+  "ext": "pdf",
+  "sha1": "05c97dc0a69cabc9e81571311ef79644b7e9f14f",
+  "bytes": 7584880,
+  "changed": false,
+  "ok": true,
+  "chars": 97738
+ },
+ "5-2020-tt-bkhdt": {
+  "at": "2026-12-16 00:57",
+  "pages": 7,
+  "ocr": 7,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/07/05-bkhdt.signed.pdf",
+  "ext": "pdf",
+  "sha1": "de0136629000bd8c8abb00668d19db34aa3ba4dd",
+  "bytes": 553749,
+  "changed": false,
+  "ok": true,
+  "chars": 17388
+ },
+ "5-2024-tt-bkhdt": {
+  "at": "2026-12-16 00:41",
+  "pages": 10,
+  "ocr": 10,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/4/05-2024-bkhdt.signed.pdf",
+  "ext": "pdf",
+  "sha1": "19e007d2644c86d054af55d6e6410a16e2a0c180",
+  "bytes": 437000,
+  "changed": false,
+  "ok": true,
+  "chars": 15432
+ },
+ "50-2014-tt-byt": {
+  "at": "2026-12-16 01:18",
+  "ok": false,
+  "err": "không tải được file nào"
+ },
  "51-2024-qh15": {
   "at": "2026-12-16 00:24",
   "pages": 25,
@@ -346,6 +834,19 @@
   "changed": false,
   "ok": true,
   "chars": 51489
+ },
+ "56-2021-nd-cp": {
+  "at": "2026-12-16 00:56",
+  "pages": 2,
+  "ocr": 2,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2021/06/56.signed.pdf",
+  "ext": "pdf",
+  "sha1": "dc407ce0557e806df435276464ca076be6b4bf03",
+  "bytes": 179289,
+  "changed": false,
+  "ok": true,
+  "chars": 3058
  },
  "57-2024-qh15": {
   "at": "2026-12-16 00:24",
@@ -368,6 +869,123 @@
   "pages": 6,
   "ok": true,
   "chars": 9697
+ },
+ "6-2017-tt-bkhdt": {
+  "at": "2026-12-16 01:03",
+  "pages": 22,
+  "ocr": 22,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/01/06-bkhdt.signed.pdf",
+  "ext": "pdf",
+  "sha1": "a0f58fc205a5124243d40ce7d9aa89750b723395",
+  "bytes": 705107,
+  "changed": false,
+  "ok": true,
+  "chars": 27687
+ },
+ "6-2021-tt-bkhdt": {
+  "at": "2026-12-16 00:56",
+  "pages": 15,
+  "ocr": 15,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2021/10/06-bkhdt.pdf",
+  "ext": "pdf",
+  "sha1": "754eb702dc96c68aa89f613268e19fb23a2aa182",
+  "bytes": 1072249,
+  "changed": false,
+  "ok": true,
+  "chars": 27783
+ },
+ "6-2024-tt-bkhdt": {
+  "at": "2026-12-16 00:40",
+  "pages": 26,
+  "ocr": 26,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/5/06-bkhdt.pdf",
+  "ext": "pdf",
+  "sha1": "7f0198b5bc105df5c6bb9d0420ab1004c7dc3fb4",
+  "bytes": 3258185,
+  "changed": false,
+  "ok": true,
+  "chars": 55398
+ },
+ "63-2014-nd-cp": {
+  "at": "2026-12-16 01:14",
+  "pages": 112,
+  "ocr": 112,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2014/06/63-nd.signed.pdf",
+  "ext": "pdf",
+  "sha1": "ff3dc77bdd20e16de8cd1dc53c8585a5f2244958",
+  "bytes": 4500036,
+  "changed": false,
+  "ok": true,
+  "chars": 232150
+ },
+ "69-2024-tt-btc": {
+  "at": "2026-12-16 00:34",
+  "pages": 2,
+  "ocr": 2,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/9/69-btc.pdf",
+  "ext": "pdf",
+  "sha1": "3180d19f105d708f742dd13dc599d8357f8984e9",
+  "bytes": 598019,
+  "changed": false,
+  "ok": true,
+  "chars": 3393
+ },
+ "7-2015-ttlt-bkhdt-btc": {
+  "at": "2026-12-16 01:11",
+  "pages": 71,
+  "ocr": 71,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2015/09/07-ttlt-bkhdt-btc.signed.pdf",
+  "ext": "pdf",
+  "sha1": "2abc9e8fe2a9e4eee225afbf5a33f013c210f9b0",
+  "bytes": 2651008,
+  "changed": false,
+  "ok": true,
+  "chars": 123328
+ },
+ "7-2016-tt-bkhdt": {
+  "at": "2026-12-16 01:05",
+  "pages": 174,
+  "ocr": 174,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/08/07-bkhdt.signed.pdf",
+  "ext": "pdf",
+  "sha1": "ef276fa49560f2546df5cae4e18bda9e857a3e98",
+  "bytes": 2262501,
+  "changed": false,
+  "ok": true,
+  "chars": 258108
+ },
+ "7-2023-nd-cp": {
+  "at": "2026-12-16 00:52",
+  "pages": 12,
+  "ocr": 12,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/3/07-nd.signed.pdf",
+  "ext": "pdf",
+  "sha1": "152c4b28b56f17b31419001f29f4db1c74f62150",
+  "bytes": 613937,
+  "changed": false,
+  "ok": true,
+  "chars": 26255
+ },
+ "7-2024-tt-bkhdt": {
+  "at": "2026-12-16 00:34",
+  "pages": 394,
+  "ocr": 394,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/5/07-bkhdt.pdf",
+  "ext": "pdf",
+  "sha1": "3b0c685409398de861619dc5d53d29895e31c687",
+  "bytes": 25211154,
+  "changed": false,
+  "ok": true,
+  "chars": 511282
  },
  "70-2025-qh15": {
   "at": "2026-12-16 00:08",
@@ -392,6 +1010,19 @@
   "ok": true,
   "chars": 43235
  },
+ "75-2023-nd-cp": {
+  "at": "2026-12-16 00:52",
+  "pages": 17,
+  "ocr": 17,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/10/75-cp-nd.signed.pdf",
+  "ext": "pdf",
+  "sha1": "9b3301fdfb9c7493c7debd39e4c9bb6736fda010",
+  "bytes": 752335,
+  "changed": false,
+  "ok": true,
+  "chars": 34620
+ },
  "77-2024-tt-btc": {
   "at": "2026-12-16 00:24",
   "pages": 2,
@@ -405,6 +1036,18 @@
   "ok": true,
   "chars": 3544
  },
+ "78-2018-nd-cp": {
+  "at": "2026-12-16 01:03",
+  "pages": 12,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/05/78-2018-nd-cp.signed.pdf",
+  "ext": "pdf",
+  "sha1": "016eac2f00438dee11fca8c3f9d497d615300e4a",
+  "bytes": 818597,
+  "changed": false,
+  "ok": true,
+  "chars": 20465
+ },
  "79-2025-tt-btc": {
   "at": "2026-12-16 00:18",
   "pages": 30,
@@ -417,6 +1060,32 @@
   "changed": false,
   "ok": true,
   "chars": 68368
+ },
+ "8-2016-qd-ttg": {
+  "at": "2026-12-16 01:09",
+  "pages": 8,
+  "ocr": 8,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/02/08.signed_01.pdf",
+  "ext": "pdf",
+  "sha1": "f6861284a06460151c45345b5610818c07cfe19e",
+  "bytes": 419891,
+  "changed": false,
+  "ok": true,
+  "chars": 16423
+ },
+ "8-2022-tt-bkhdt": {
+  "at": "2026-12-16 00:54",
+  "pages": 35,
+  "ocr": 35,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/06/08-bkhdt.pdf",
+  "ext": "pdf",
+  "sha1": "5c4db35bbfa163fe9ad1ff877959d1769ff73a90",
+  "bytes": 1947160,
+  "changed": false,
+  "ok": true,
+  "chars": 76331
  },
  "80-2025-tt-btc": {
   "at": "2026-12-16 00:18",
@@ -443,5 +1112,53 @@
   "changed": false,
   "ok": true,
   "chars": 143482
+ },
+ "96-2023-nd-cp": {
+  "at": "2026-12-16 00:45",
+  "pages": 287,
+  "ocr": 287,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/96-nd.signed.pdf",
+  "ext": "pdf",
+  "sha1": "60a30defe7232a86cd80b55e150ed66bb2f4e885",
+  "bytes": 10680628,
+  "changed": false,
+  "ok": true,
+  "chars": 549553
+ },
+ "98-2021-nd-cp": {
+  "at": "2026-12-16 00:55",
+  "pages": 62,
+  "ocr": 62,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2021/11/98.signed.pdf",
+  "ext": "pdf",
+  "sha1": "d3ede96f24722c7642432b3814b246ca6f85ea02",
+  "bytes": 3324795,
+  "changed": false,
+  "ok": true,
+  "chars": 129456
+ },
+ "98-2025-nd-cp": {
+  "at": "2026-12-16 00:33",
+  "pages": 24,
+  "ocr": 24,
+  "src": "web",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/5/98-ndcp.signed.pdf",
+  "ext": "pdf",
+  "sha1": "1d7757942e74d06079ec861966c5157bd053664f",
+  "bytes": 1090066,
+  "changed": false,
+  "ok": true,
+  "chars": 51037
+ },
+ "luat-bhyt-vbhn-2026": {
+  "at": "2026-12-16 01:18",
+  "src": "local",
+  "file": "nguon/raw/luat-bhyt-vbhn-2026.docx",
+  "sha1": "2f0c94ecba4ab27227eb96882493f6b8a39a5852",
+  "bytes": 45146,
+  "ok": true,
+  "chars": 117592
  }
 }

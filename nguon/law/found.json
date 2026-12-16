@@ -9,7 +9,7 @@
   ],
   "id": "60-2026-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "thiết bị y tế"
   ],
@@ -32,7 +32,7 @@
   ],
   "id": "54-2026-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "khám bệnh, chữa bệnh"
   ],
@@ -54,7 +54,7 @@
   ],
   "id": "46-2026-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "khám bệnh, chữa bệnh"
   ],
@@ -78,8 +78,9 @@
   ],
   "id": "168-2026-tt-btc",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
+   "gói thầu",
    "đấu thầu"
   ],
   "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220312",
@@ -102,7 +103,7 @@
   ],
   "id": "48-2026-nq-cp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế"
   ],
@@ -123,7 +124,7 @@
   ],
   "id": "28-2026-tt-bnv",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế"
   ],
@@ -144,7 +145,7 @@
   ],
   "id": "75-2026-tt-bxd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
@@ -165,7 +166,7 @@
   ],
   "id": "374-2026-nd-cp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "đấu thầu"
   ],
@@ -189,7 +190,7 @@
   ],
   "id": "21-2026-tt-bnv",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế"
   ],
@@ -210,7 +211,7 @@
   ],
   "id": "349-2026-nd-cp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "Luật Đấu thầu",
    "lựa chọn nhà thầu",
@@ -236,7 +237,7 @@
   ],
   "id": "134-2026-tt-btc",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "đấu thầu"
   ],
@@ -250,6 +251,27 @@
   ],
   "level": "core"
  },
+ "73-2026-tt-bgddt": {
+  "docid": "219361",
+  "code": "73/2026/TT-BGDĐT",
+  "date": "2026-08-28",
+  "title": "Quy định phân cấp thẩm quyền của Bộ trưởng Bộ Giáo dục và Đào tạo trong lĩnh vực quản lý, sử dụng tài sản công; mua sắm, sửa chữa, cải tạo, nâng cấp tài sản công sử dụng kinh phí chi thường xuyên ngân sách nhà nước; phê duyệt dự toán nhiệm vụ quy hoạch, nhiệm vụ chuẩn bị đầu tư dự án đầu tư công không có cấu phần xây dựng",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/73-bgddt.signed.pdf"
+  ],
+  "id": "73-2026-tt-bgddt",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "mua sắm"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219361",
+  "type": "Thông tư",
+  "topics": [
+   "dauthau"
+  ],
+  "level": "loai"
+ },
  "129-2026-tt-btc": {
   "docid": "219364",
   "code": "129/2026/TT-BTC",
@@ -260,7 +282,7 @@
   ],
   "id": "129-2026-tt-btc",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "đấu thầu"
   ],
@@ -281,7 +303,7 @@
   ],
   "id": "125-2026-tt-btc",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
@@ -300,7 +322,7 @@
   ],
   "id": "17-2026-tt-bnv",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
@@ -320,7 +342,7 @@
   ],
   "id": "301-2026-nd-cp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế"
   ],
@@ -341,13 +363,55 @@
   ],
   "id": "274-2026-nd-cp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "Luật Đấu thầu",
    "đấu thầu"
   ],
   "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218807",
   "type": "Nghị định",
+  "topics": [
+   "dauthau"
+  ],
+  "level": "loai"
+ },
+ "41-2026-tt-bkhcn": {
+  "docid": "218794",
+  "code": "41/2026/TT-BKHCN",
+  "date": "2026-07-01",
+  "title": "Quy định chi tiết về phát triển thử nghiệm trong chuyển đổi số và quản lý chất lượng các hoạt động đầu tư, mua sắm, thuê dịch vụ cho chuyển đổi số sử dụng ngân sách nhà nước",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/41-bkhcn.signed.pdf"
+  ],
+  "id": "41-2026-tt-bkhcn",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "mua sắm"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218794",
+  "type": "Thông tư",
+  "topics": [
+   "dauthau"
+  ],
+  "level": "loai"
+ },
+ "39-2026-tt-bkhcn": {
+  "docid": "218792",
+  "code": "39/2026/TT-BKHCN",
+  "date": "2026-07-01",
+  "title": "Quy định lập và quản lý chi phí trong hoạt động đầu tư, mua sắm, thuê dịch vụ cho chuyển đổi số sử dụng ngân sách nhà nước",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/39-bkhcn.signed.pdf"
+  ],
+  "id": "39-2026-tt-bkhcn",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "mua sắm"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218792",
+  "type": "Thông tư",
   "topics": [
    "dauthau"
   ],
@@ -363,7 +427,7 @@
   ],
   "id": "35-2026-tt-bct",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "kê khai giá"
   ],
@@ -382,7 +446,7 @@
   ],
   "id": "257-2026-nd-cp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "khám bệnh, chữa bệnh"
   ],
@@ -404,7 +468,7 @@
   ],
   "id": "25-2026-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "danh mục kỹ thuật",
    "khám bệnh, chữa bệnh"
@@ -427,7 +491,7 @@
   ],
   "id": "24-2026-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "thiết bị y tế"
   ],
@@ -451,7 +515,7 @@
   ],
   "id": "30-2026-tt-bct",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
@@ -459,6 +523,28 @@
   "type": "Thông tư",
   "topics": [
    "gia"
+  ],
+  "level": "loai"
+ },
+ "27-2026-tt-bxd": {
+  "docid": "218377",
+  "code": "27/2026/TT-BXD",
+  "date": "2026-06-05",
+  "title": "Quy định phân cấp thẩm quyền của Bộ trưởng Bộ Xây dựng trong lĩnh vực quản lý, sử dụng tài sản công; đầu tư xây dựng, mua sắm, sửa chữa, cải tạo, nâng cấp tài sản, trang thiết bị sử dụng kinh phí chi thường xuyên ngân sách nhà nước",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/27-bxd.pdf",
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/dinh-chinh-tt-27-bxd.pdf"
+  ],
+  "id": "27-2026-tt-bxd",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "mua sắm"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218377",
+  "type": "Thông tư",
+  "topics": [
+   "dauthau"
   ],
   "level": "loai"
  },
@@ -474,7 +560,7 @@
   ],
   "id": "16-2026-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "khám bệnh, chữa bệnh"
   ],
@@ -495,11 +581,30 @@
   ],
   "id": "23-2026-tt-bxd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
   "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218279",
+  "type": "Thông tư",
+  "topics": [],
+  "level": "loai"
+ },
+ "7-2026-tt-bnv": {
+  "docid": "218037",
+  "code": "7/2026/TT-BNV",
+  "date": "2026-05-05",
+  "title": "Quy định mức lương của chuyên gia tư vấn trong nước làm cơ sở cho việc xác định giá gói thầu",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/07-bnv.pdf"
+  ],
+  "id": "7-2026-tt-bnv",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "gói thầu"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218037",
   "type": "Thông tư",
   "topics": [],
   "level": "loai"
@@ -514,7 +619,7 @@
   ],
   "id": "16-2026-tt-bkhcn",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "đánh giá sự phù hợp"
   ],
@@ -538,7 +643,7 @@
   ],
   "id": "14-2026-tt-bkhcn",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "hợp chuẩn",
    "đánh giá sự phù hợp"
@@ -563,7 +668,7 @@
   ],
   "id": "4-2026-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "danh mục kỹ thuật"
   ],
@@ -587,7 +692,7 @@
   ],
   "id": "12-2026-tt-btc",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế",
    "khám bệnh, chữa bệnh"
@@ -613,7 +718,7 @@
   ],
   "id": "2-2026-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "khám bệnh, chữa bệnh"
   ],
@@ -637,7 +742,7 @@
   ],
   "id": "22-2026-nd-cp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "tiêu chuẩn và quy chuẩn"
   ],
@@ -661,8 +766,9 @@
   ],
   "id": "1-2026-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
+   "mua sắm",
    "thiết bị y tế"
   ],
   "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216611",
@@ -686,7 +792,7 @@
   ],
   "id": "66-2025-tt-bct",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "đấu thầu"
   ],
@@ -707,7 +813,7 @@
   ],
   "id": "57-2025-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "thiết bị y tế"
   ],
@@ -731,7 +837,7 @@
   ],
   "id": "55-2025-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "khám bệnh, chữa bệnh"
   ],
@@ -755,7 +861,7 @@
   ],
   "id": "46-2025-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "thiết bị y tế"
   ],
@@ -779,7 +885,7 @@
   ],
   "id": "126-2025-tt-btc",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế"
   ],
@@ -800,7 +906,7 @@
   ],
   "id": "116-2025-tt-btc",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế"
   ],
@@ -821,7 +927,7 @@
   ],
   "id": "62-2025-tt-bct",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
@@ -842,7 +948,7 @@
   ],
   "id": "58-2025-tt-bct",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
@@ -863,7 +969,7 @@
   ],
   "id": "40-2025-tt-bxd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
@@ -882,7 +988,7 @@
   ],
   "id": "54-2025-tt-bct",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
@@ -903,7 +1009,7 @@
   ],
   "id": "38-2025-tt-bxd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
@@ -922,7 +1028,7 @@
   ],
   "id": "37-2025-tt-bxd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
@@ -941,7 +1047,7 @@
   ],
   "id": "36-2025-tt-bxd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
@@ -960,7 +1066,7 @@
   ],
   "id": "35-2025-tt-bxd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
@@ -979,9 +1085,10 @@
   ],
   "id": "34-2025-tt-bkhcn",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
-   "lựa chọn nhà thầu"
+   "lựa chọn nhà thầu",
+   "mua sắm"
   ],
   "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216032",
   "kind": "Thông tư",
@@ -1003,7 +1110,7 @@
   ],
   "id": "107-2025-tt-btc",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế"
   ],
@@ -1024,7 +1131,7 @@
   ],
   "id": "106-2025-tt-btc",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
@@ -1043,7 +1150,7 @@
   ],
   "id": "105-2025-tt-btc",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "đấu thầu"
   ],
@@ -1064,7 +1171,7 @@
   ],
   "id": "98-2025-tt-btc",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "đấu thầu"
   ],
@@ -1085,7 +1192,7 @@
   ],
   "id": "17-2025-tt-bnv",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
@@ -1104,7 +1211,7 @@
   ],
   "id": "238-2025-nd-cp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
@@ -1123,7 +1230,7 @@
   ],
   "id": "233-2025-nd-cp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế"
   ],
@@ -1144,7 +1251,7 @@
   ],
   "id": "225-2025-nd-cp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "Luật Đấu thầu",
    "đấu thầu"
@@ -1166,7 +1273,7 @@
   ],
   "id": "80-2025-tt-btc",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "đấu thầu"
   ],
@@ -1190,8 +1297,9 @@
   ],
   "id": "37-2025-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
+   "gói thầu",
    "lựa chọn nhà thầu",
    "thiết bị y tế"
   ],
@@ -1216,7 +1324,7 @@
   ],
   "id": "79-2025-tt-btc",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "đấu thầu"
   ],
@@ -1240,7 +1348,7 @@
   ],
   "id": "214-2025-nd-cp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "Luật Đấu thầu",
    "lựa chọn nhà thầu",
@@ -1266,7 +1374,7 @@
   ],
   "id": "212-2025-nd-cp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế"
   ],
@@ -1287,7 +1395,7 @@
   ],
   "id": "27-2025-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế"
   ],
@@ -1311,7 +1419,7 @@
   ],
   "id": "188-2025-nd-cp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế"
   ],
@@ -1337,7 +1445,7 @@
   ],
   "id": "31-2025-tt-bnnmt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "kê khai giá"
   ],
@@ -1356,7 +1464,7 @@
   ],
   "id": "26-2025-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "khám bệnh, chữa bệnh"
   ],
@@ -1380,7 +1488,7 @@
   ],
   "id": "24-2025-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế",
    "vật tư y tế"
@@ -1406,7 +1514,7 @@
   ],
   "id": "90-2025-qh15",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "Luật Đấu thầu",
    "đấu thầu"
@@ -1431,7 +1539,7 @@
   ],
   "id": "9-2025-tt-bkhcn",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "quy trình kỹ thuật"
   ],
@@ -1452,7 +1560,7 @@
   ],
   "id": "70-2025-qh15",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "tiêu chuẩn và quy chuẩn"
   ],
@@ -1476,7 +1584,7 @@
   ],
   "id": "32-2025-tt-bct",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "đấu thầu"
   ],
@@ -1497,7 +1605,7 @@
   ],
   "id": "4-2025-tt-bkhcn",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "hợp chuẩn",
    "đánh giá sự phù hợp"
@@ -1522,7 +1630,7 @@
   ],
   "id": "45-2025-qd-ubnd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
@@ -1541,7 +1649,7 @@
   ],
   "id": "100-2025-nd-cp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "đấu thầu"
   ],
@@ -1551,6 +1659,49 @@
    "dauthau"
   ],
   "level": "loai"
+ },
+ "4-2025-tt-bnv": {
+  "docid": "213678",
+  "code": "004/2025/TT-BNV",
+  "date": "2025-05-07",
+  "title": "Quy định mức lương của chuyên gia tư vấn trong nước làm cơ sở cho việc xác định giá gói thầu",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/5/004-bnv.pdf"
+  ],
+  "id": "4-2025-tt-bnv",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "gói thầu"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=213678",
+  "type": "Thông tư",
+  "topics": [],
+  "level": "loai"
+ },
+ "98-2025-nd-cp": {
+  "docid": "213555",
+  "code": "98/2025/NĐ-CP",
+  "date": "2025-05-06",
+  "title": "Quy định việc lập dự toán, quản lý, sử dụng và quyết toán chi thường xuyên ngân sách nhà nước để mua sắm, sửa chữa, cải tạo, nâng cấp tài sản, trang thiết bị; chi thuê hàng hóa, dịch vụ; sửa chữa, cải tạo, nâng cấp, mở rộng, xây dựng mới hạng mục công trình trong các dự án đã đầu tư xây dựng và các nhiệm vụ cần thiết khác",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/5/98-ndcp.signed.pdf"
+  ],
+  "id": "98-2025-nd-cp",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "mua sắm"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=213555",
+  "kind": "Nghị định",
+  "org": "Chính phủ",
+  "signer": "Hồ Đức Phớc",
+  "type": "Nghị định",
+  "topics": [
+   "dauthau"
+  ],
+  "level": "core"
  },
  "21-2025-qd-ubnd": {
   "docid": "213601",
@@ -1562,7 +1713,7 @@
   ],
   "id": "21-2025-qd-ubnd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
@@ -1570,6 +1721,27 @@
   "type": "Quyết định",
   "topics": [
    "gia"
+  ],
+  "level": "loai"
+ },
+ "3-2025-nq-hdnd": {
+  "docid": "213293",
+  "code": "03/2025/NQ-HĐND",
+  "date": "2025-04-03",
+  "title": "Ban hành Quy định phân cấp thẩm quyền quyết định mua sắm, thuê, khai thác, sử dụng và xử lý tài sản công tại các cơ quan, tổ chức, đơn vị, dự án sử dụng vốn nhà nước thuộc phạm vi quản lý của tỉnh Trà Vinh",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/3/saoy-03-2025-nq-hdnd.pdf"
+  ],
+  "id": "3-2025-nq-hdnd",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "mua sắm"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=213293",
+  "type": "",
+  "topics": [
+   "dauthau"
   ],
   "level": "loai"
  },
@@ -1583,7 +1755,7 @@
   ],
   "id": "74-2025-nd-cp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế"
   ],
@@ -1607,7 +1779,7 @@
   ],
   "id": "56-2025-nd-cp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "đấu thầu"
   ],
@@ -1628,7 +1800,7 @@
   ],
   "id": "17-2025-nd-cp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "Luật Đấu thầu",
    "đấu thầu"
@@ -1653,7 +1825,7 @@
   ],
   "id": "15-2025-tt-bct",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
@@ -1672,7 +1844,7 @@
   ],
   "id": "14-2025-tt-bct",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
@@ -1691,7 +1863,7 @@
   ],
   "id": "12-2025-tt-bct",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
@@ -1712,7 +1884,7 @@
   ],
   "id": "11-2025-tt-bct",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
@@ -1731,7 +1903,7 @@
   ],
   "id": "1-2025-nq-hdnd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế",
    "giá dịch vụ",
@@ -1756,7 +1928,7 @@
   ],
   "id": "4-2025-nd-cp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "thiết bị y tế"
   ],
@@ -1780,7 +1952,7 @@
   ],
   "id": "2-2025-nd-cp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế"
   ],
@@ -1804,7 +1976,7 @@
   ],
   "id": "1-2025-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế"
   ],
@@ -1828,7 +2000,7 @@
   ],
   "id": "99-2024-tt-bca",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế",
    "khám bệnh, chữa bệnh"
@@ -1851,7 +2023,7 @@
   ],
   "id": "57-2024-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "khám bệnh, chữa bệnh"
   ],
@@ -1875,7 +2047,7 @@
   ],
   "id": "53-2024-tt-btnmt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "quy trình kỹ thuật"
   ],
@@ -1897,7 +2069,7 @@
   ],
   "id": "51-2024-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "khám bệnh, chữa bệnh"
   ],
@@ -1921,7 +2093,7 @@
   ],
   "id": "23-2024-tt-bkhdt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "đấu thầu"
   ],
@@ -1945,7 +2117,7 @@
   ],
   "id": "20-2024-tt-btp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
@@ -1964,7 +2136,7 @@
   ],
   "id": "35-2024-tt-btnmt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "quy trình kỹ thuật"
   ],
@@ -1985,7 +2157,7 @@
   ],
   "id": "26-2024-nq-hdnd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế",
    "giá dịch vụ",
@@ -2000,6 +2172,69 @@
   ],
   "level": "loai"
  },
+ "18-2024-nq-hdnd": {
+  "docid": "212026",
+  "code": "18/2024/NQ-HĐND",
+  "date": "2024-12-09",
+  "title": "Quy định thẩm quyền quyết định việc mua sắm tài sản, hàng hóa, dịch vụ của các nhiệm vụ khoa học và công nghệ; mua sắm hàng hóa, dịch vụ của cơ quan, tổ chức, đơn vị thuộc phạm vi quản lý của tỉnh Trà Vinh",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/12/saoy-18-2024-nq-hdnd.pdf"
+  ],
+  "id": "18-2024-nq-hdnd",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "mua sắm"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212026",
+  "type": "",
+  "topics": [
+   "dauthau"
+  ],
+  "level": "loai"
+ },
+ "28-2024-nq-hdnd": {
+  "docid": "212305",
+  "code": "28/2024/NQ-HĐND",
+  "date": "2024-12-04",
+  "title": "Quy định thẩm quyền quyết định phê duyệt nhiệm vụ và dự toán kinh phí chi thường xuyên ngân sách nhà nước thực hiện mua sắm tài sản, trang thiết bị; phân cấp thẩm quyền quyết định phê duyệt nhiệm vụ và dự toán kinh phí chi thường xuyên ngân sách nhà nước thực hiện nhiệm vụ cải tạo, nâng cấp, mở rộng, xây dựng mới hạng mục công trình trong các dự án đã đầu tư xây dựng thuộc phạm vi quản lý của tỉnh Ninh Bình",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/28-nb.signed.pdf"
+  ],
+  "id": "28-2024-nq-hdnd",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "mua sắm"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212305",
+  "type": "",
+  "topics": [
+   "dauthau"
+  ],
+  "level": "loai"
+ },
+ "27-2024-nq-hdnd": {
+  "docid": "212294",
+  "code": "27/2024/NQ-HĐND",
+  "date": "2024-12-04",
+  "title": "Sửa đổi, bổ sung Nghị quyết số 12/2024/NQ-HĐND ngày 20 tháng 9 năm 2024 của Hội đồng nhân dân tỉnh Ninh Bình ban hành Quy định phân cấp thẩm quyền quyết định trong việc quản lý, sử dụng tài sản công và thẩm quyền quyết định việc mua sắm hàng hóa, dịch vụ thuộc phạm vi quản lý của tỉnh Ninh Bình",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/27-nb.signed.pdf"
+  ],
+  "id": "27-2024-nq-hdnd",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "mua sắm"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212294",
+  "type": "",
+  "topics": [
+   "dauthau"
+  ],
+  "level": "loai"
+ },
  "57-2024-qh15": {
   "docid": "212485",
   "code": "57/2024/QH15",
@@ -2010,7 +2245,7 @@
   ],
   "id": "57-2024-qh15",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "Luật Đấu thầu",
    "đấu thầu"
@@ -2035,7 +2270,7 @@
   ],
   "id": "51-2024-qh15",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế"
   ],
@@ -2059,7 +2294,7 @@
   ],
   "id": "83-2024-tt-btc",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
@@ -2081,7 +2316,7 @@
   ],
   "id": "27-2024-tt-bct",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "đấu thầu"
   ],
@@ -2103,7 +2338,7 @@
   ],
   "id": "39-2024-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế",
    "dịch vụ kỹ thuật y tế"
@@ -2128,7 +2363,7 @@
   ],
   "id": "22-2024-tt-bkhdt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "lựa chọn nhà thầu",
    "đấu thầu"
@@ -2153,7 +2388,7 @@
   ],
   "id": "38-2024-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "khám bệnh, chữa bệnh"
   ],
@@ -2178,7 +2413,7 @@
   ],
   "id": "37-2024-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế"
   ],
@@ -2202,7 +2437,7 @@
   ],
   "id": "44-2024-tt-bgtvt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
@@ -2221,7 +2456,7 @@
   ],
   "id": "33-2024-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "kê khai giá"
   ],
@@ -2240,7 +2475,7 @@
   ],
   "id": "33-2024-tt-bgtvt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
@@ -2259,7 +2494,7 @@
   ],
   "id": "32-2024-tt-bgtvt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
@@ -2278,7 +2513,7 @@
   ],
   "id": "77-2024-tt-btc",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "lựa chọn nhà thầu"
   ],
@@ -2302,7 +2537,7 @@
   ],
   "id": "29-2024-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "kê khai giá",
    "thiết bị y tế"
@@ -2327,7 +2562,7 @@
   ],
   "id": "28-2024-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "khám bệnh, chữa bệnh",
    "kê khai giá"
@@ -2352,7 +2587,7 @@
   ],
   "id": "14-2024-tt-bgddt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
@@ -2373,7 +2608,7 @@
   ],
   "id": "31-2024-tt-bgtvt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
@@ -2392,7 +2627,7 @@
   ],
   "id": "15-2024-nq-hdnd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "đấu thầu"
   ],
@@ -2402,6 +2637,30 @@
    "dauthau"
   ],
   "level": "loai"
+ },
+ "138-2024-nd-cp": {
+  "docid": "211501",
+  "code": "138/2024/NĐ-CP",
+  "date": "2024-10-24",
+  "title": "Quy định việc lập dự toán, quản lý, sử dụng chi thường xuyên ngân sách nhà nước để mua sắm tài sản, trang thiết bị; cải tạo, nâng cấp, mở rộng, xây dựng mới hạng mục công trình trong các dự án đã đầu tư xây dựng",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/10/138-cp.signed.pdf"
+  ],
+  "id": "138-2024-nd-cp",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "mua sắm"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=211501",
+  "kind": "Nghị định",
+  "org": "Chính phủ",
+  "signer": "Hồ Đức Phớc",
+  "type": "Nghị định",
+  "topics": [
+   "dauthau"
+  ],
+  "level": "core"
  },
  "23-2024-tt-byt": {
   "docid": "211508",
@@ -2415,7 +2674,7 @@
   ],
   "id": "23-2024-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "danh mục kỹ thuật",
    "khám bệnh, chữa bệnh"
@@ -2441,7 +2700,7 @@
   ],
   "id": "22-2024-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế",
    "khám bệnh, chữa bệnh",
@@ -2469,7 +2728,7 @@
   ],
   "id": "21-2024-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ",
    "khám bệnh, chữa bệnh"
@@ -2485,6 +2744,30 @@
   ],
   "level": "core"
  },
+ "69-2024-tt-btc": {
+  "docid": "211336",
+  "code": "69/2024/TT-BTC",
+  "date": "2024-10-01",
+  "title": "Quy định danh mục hàng hóa, dịch vụ áp dụng mua sắm tập trung cấp quốc gia",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/9/69-btc.pdf"
+  ],
+  "id": "69-2024-tt-btc",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "mua sắm"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=211336",
+  "kind": "Thông tư",
+  "org": "Bộ Tài chính",
+  "signer": "Bùi Văn Khắng",
+  "type": "Thông tư",
+  "topics": [
+   "dauthau"
+  ],
+  "level": "core"
+ },
  "19-2024-tt-byt": {
   "docid": "211347",
   "code": "19/2024/TT-BYT",
@@ -2495,7 +2778,7 @@
   ],
   "id": "19-2024-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "thiết bị y tế"
   ],
@@ -2520,12 +2803,33 @@
   ],
   "id": "15-2024-tt-bkhdt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "đấu thầu"
   ],
   "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=211335",
   "type": "Thông tư",
+  "topics": [
+   "dauthau"
+  ],
+  "level": "loai"
+ },
+ "12-2024-nq-hdnd": {
+  "docid": "211318",
+  "code": "12/2024/NQ-HĐND",
+  "date": "2024-09-20",
+  "title": "Ban hành Quy định phân cấp thẩm quyền quyết định trong việc quản lý, sử dụng tài sản công và thẩm quyền quyết định việc mua sắm hàng hóa, dịch vụ thuộc phạm vi quản lý của tỉnh Ninh Bình",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/9/12-hdnd.signed.pdf"
+  ],
+  "id": "12-2024-nq-hdnd",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "mua sắm"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=211318",
+  "type": "",
   "topics": [
    "dauthau"
   ],
@@ -2541,7 +2845,7 @@
   ],
   "id": "115-2024-nd-cp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "Luật Đấu thầu",
    "đấu thầu"
@@ -2563,7 +2867,7 @@
   ],
   "id": "14-2024-nq-hdnd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "đấu thầu"
   ],
@@ -2584,7 +2888,7 @@
   ],
   "id": "55-2024-tt-btc",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "khám bệnh, chữa bệnh"
   ],
@@ -2598,6 +2902,48 @@
   ],
   "level": "far"
  },
+ "54-2024-tt-btc": {
+  "docid": "210831",
+  "code": "54/2024/TT-BTC",
+  "date": "2024-07-24",
+  "title": "Bãi bỏ các thông tư của Bộ Tài chính quy định chi tiết việc sử dụng vốn nhà nước để mua sắm nhằm duy trì hoạt động thường xuyên của cơ quan nhà nước, đơn vị thuộc lực lượng vũ trang nhân dân, đơn vị sự nghiệp công lập, tổ chức chính trị, tổ chức chính trị - xã hội, tổ chức chính trị - xã hội - nghề nghiệp, tổ chức xã hội, tổ chức xã hội - nghề nghiệp",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/8/54-btc.pdf"
+  ],
+  "id": "54-2024-tt-btc",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "mua sắm"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=210831",
+  "type": "Thông tư",
+  "topics": [
+   "dauthau"
+  ],
+  "level": "loai"
+ },
+ "6-2024-nq-hdnd": {
+  "docid": "210720",
+  "code": "06/2024/NQ-HĐND",
+  "date": "2024-07-10",
+  "title": "Quy định thẩm quyền quyết định việc mua sắm tài sản của các nhiệm vụ khoa học và công nghệ sử dụng ngân sách nhà nước đối với nguồn kinh phí thuộc phạm vi quản lý của tỉnh Ninh Bình; mua sắm hàng hóa, dịch vụ sử dụng nguồn kinh phí khoa học công nghệ thuộc phạm vi quản lý của tỉnh Ninh Bình",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/7/06-nb.signed.pdf"
+  ],
+  "id": "6-2024-nq-hdnd",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "mua sắm"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=210720",
+  "type": "",
+  "topics": [
+   "dauthau"
+  ],
+  "level": "loai"
+ },
  "10-2024-tt-bkhdt": {
   "docid": "210412",
   "code": "10/2024/TT-BKHĐT",
@@ -2608,7 +2954,7 @@
   ],
   "id": "10-2024-tt-bkhdt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "đấu thầu"
   ],
@@ -2629,7 +2975,7 @@
   ],
   "id": "63-2024-nd-cp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế"
   ],
@@ -2652,7 +2998,7 @@
   ],
   "id": "7-2024-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "đấu thầu"
   ],
@@ -2676,7 +3022,7 @@
   ],
   "id": "13-2024-tt-bgtvt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
@@ -2695,7 +3041,7 @@
   ],
   "id": "12-2024-tt-bgtvt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
@@ -2714,8 +3060,9 @@
   ],
   "id": "5-2024-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
+   "gói thầu",
    "lựa chọn nhà thầu",
    "thiết bị y tế"
   ],
@@ -2740,7 +3087,7 @@
   ],
   "id": "7-2024-tt-bkhdt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "đấu thầu"
   ],
@@ -2764,7 +3111,7 @@
   ],
   "id": "6-2024-tt-bkhdt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "lựa chọn nhà thầu",
    "đấu thầu"
@@ -2789,7 +3136,7 @@
   ],
   "id": "11-2024-tt-bgtvt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
@@ -2808,7 +3155,7 @@
   ],
   "id": "5-2024-tt-bkhdt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "lựa chọn nhà thầu",
    "đấu thầu"
@@ -2833,7 +3180,7 @@
   ],
   "id": "2-2024-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "khám bệnh, chữa bệnh"
   ],
@@ -2854,7 +3201,7 @@
   ],
   "id": "3-2024-tt-bkhdt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "đấu thầu"
   ],
@@ -2875,7 +3222,7 @@
   ],
   "id": "2-2024-tt-bkhdt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "đấu thầu"
   ],
@@ -2896,7 +3243,7 @@
   ],
   "id": "24-2024-nd-cp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "Luật Đấu thầu",
    "lựa chọn nhà thầu",
@@ -2922,7 +3269,7 @@
   ],
   "id": "23-2024-nd-cp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "Luật Đấu thầu",
    "đấu thầu"
@@ -2944,9 +3291,10 @@
   ],
   "id": "5-2024-nq-hdnd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
-   "bảo hiểm y tế"
+   "bảo hiểm y tế",
+   "mua sắm"
   ],
   "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=209827",
   "type": "",
@@ -2965,7 +3313,7 @@
   ],
   "id": "2-2024-nq-hdnd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế",
    "giá dịch vụ",
@@ -2990,7 +3338,7 @@
   ],
   "id": "16-2024-nd-cp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "khám bệnh, chữa bệnh"
   ],
@@ -3011,7 +3359,7 @@
   ],
   "id": "1-2024-tt-bkhdt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "lựa chọn nhà thầu",
    "đấu thầu"
@@ -3036,7 +3384,7 @@
   ],
   "id": "97-2023-nd-cp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
@@ -3055,7 +3403,7 @@
   ],
   "id": "96-2023-nd-cp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "khám bệnh, chữa bệnh"
   ],
@@ -3079,7 +3427,7 @@
   ],
   "id": "27-2023-tt-btnmt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "quy trình kỹ thuật"
   ],
@@ -3100,7 +3448,7 @@
   ],
   "id": "39-2023-tt-bgtvt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
@@ -3121,7 +3469,7 @@
   ],
   "id": "57-2023-qd-ubnd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
@@ -3140,7 +3488,7 @@
   ],
   "id": "56-2023-qd-ubnd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
@@ -3159,7 +3507,7 @@
   ],
   "id": "55-2023-qd-ubnd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
@@ -3178,7 +3526,7 @@
   ],
   "id": "34-2023-tt-bgtvt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
@@ -3199,7 +3547,7 @@
   ],
   "id": "32-2023-tt-bgtvt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "đấu thầu"
   ],
@@ -3220,7 +3568,7 @@
   ],
   "id": "22-2023-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế",
    "giá dịch vụ",
@@ -3248,7 +3596,7 @@
   ],
   "id": "21-2023-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ",
    "khám bệnh, chữa bệnh"
@@ -3274,7 +3622,7 @@
   ],
   "id": "50-2023-qd-ubnd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "kê khai giá"
   ],
@@ -3293,7 +3641,7 @@
   ],
   "id": "75-2023-nd-cp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế"
   ],
@@ -3317,7 +3665,7 @@
   ],
   "id": "25-2023-tt-bgtvt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
@@ -3336,7 +3684,7 @@
   ],
   "id": "8-2023-nq-hdnd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế"
   ],
@@ -3357,7 +3705,7 @@
   ],
   "id": "12-2023-tt-bgtvt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "đấu thầu"
   ],
@@ -3378,7 +3726,7 @@
   ],
   "id": "22-2023-qh15",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "Luật Đấu thầu",
    "đấu thầu"
@@ -3403,7 +3751,7 @@
   ],
   "id": "7-2023-tt-bgtvt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
@@ -3422,7 +3770,7 @@
   ],
   "id": "10-2023-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "thiết bị y tế",
    "trang thiết bị y tế"
@@ -3437,6 +3785,25 @@
   ],
   "level": "core"
  },
+ "15-2023-nd-cp": {
+  "docid": "207795",
+  "code": "15/2023/NĐ-CP",
+  "date": "2023-04-25",
+  "title": "Quy định về thí điểm thưởng hợp đồng đối với gói thầu xây lắp thuộc các dự án giao thông trong Chương trình phục hồi và phát triển kinh tế - xã hội",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/4/15-nd.signed.pdf"
+  ],
+  "id": "15-2023-nd-cp",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "gói thầu"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=207795",
+  "type": "Nghị định",
+  "topics": [],
+  "level": "loai"
+ },
  "6-2023-tt-byt": {
   "docid": "207655",
   "code": "06/2023/TT-BYT",
@@ -3447,7 +3814,7 @@
   ],
   "id": "6-2023-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "đấu thầu"
   ],
@@ -3471,7 +3838,7 @@
   ],
   "id": "1-2023-tt-bgtvt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "đấu thầu"
   ],
@@ -3492,7 +3859,7 @@
   ],
   "id": "7-2023-nd-cp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "thiết bị y tế",
    "trang thiết bị y tế"
@@ -3517,7 +3884,7 @@
   ],
   "id": "15-2023-qh15",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "khám bệnh, chữa bệnh"
   ],
@@ -3541,7 +3908,7 @@
   ],
   "id": "19-2022-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "khám bệnh, chữa bệnh"
   ],
@@ -3565,7 +3932,7 @@
   ],
   "id": "37-2022-tt-bgtvt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
@@ -3586,7 +3953,7 @@
   ],
   "id": "25-2022-tt-btnmt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "quy trình kỹ thuật"
   ],
@@ -3607,7 +3974,7 @@
   ],
   "id": "17-2022-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "khám bệnh, chữa bệnh"
   ],
@@ -3628,7 +3995,7 @@
   ],
   "id": "42-2022-qd-ubnd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
@@ -3649,7 +4016,7 @@
   ],
   "id": "19-2022-nq-hdnd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế",
    "giá dịch vụ"
@@ -3671,7 +4038,7 @@
   ],
   "id": "15-2022-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "đấu thầu"
   ],
@@ -3695,7 +4062,7 @@
   ],
   "id": "31-2022-tt-bgtvt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "giá dịch vụ"
   ],
@@ -3703,6 +4070,75 @@
   "type": "Thông tư",
   "topics": [],
   "level": "loai"
+ },
+ "68-2022-tt-btc": {
+  "docid": "206948",
+  "code": "68/2022/TT-BTC",
+  "date": "2022-11-11",
+  "title": "Sửa đổi, bổ sung một số điều của Thông tư số 58/2016/TT-BTC ngày 29 tháng 3 năm 2016 quy định chi tiết việc sử dụng vốn nhà nước để mua sắm nhằm duy trì hoạt động thường xuyên của cơ quan nhà nước, đơn vị thuộc lực lượng vũ trang nhân dân, đơn vị sự nghiệp công lập, tổ chức chính trị, tổ chức chính trị - xã hội, tổ chức chính trị xã hội - nghề nghiệp, tổ chức xã hội, tổ chức xã hội - nghề nghiệp",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/12/68-btc.pdf"
+  ],
+  "id": "68-2022-tt-btc",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "mua sắm"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=206948",
+  "type": "Thông tư",
+  "topics": [
+   "dauthau"
+  ],
+  "level": "loai"
+ },
+ "21-2022-tt-bkhdt": {
+  "docid": "206676",
+  "code": "21/2022/TT-BKHĐT",
+  "date": "2022-09-30",
+  "title": "Quy định chi tiết về lập hồ sơ mời thầu dịch vụ phi tư vấn đối với gói thầu thuộc phạm vi điều chỉnh của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương, Hiệp định Thương mại tự do giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Liên minh Châu Âu, Hiệp định Thương mại tự do giữa Việt Nam và Liên hiệp Vương quốc Anh và Bắc Ai-len",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/10/21-bkhdt.signed.pdf"
+  ],
+  "id": "21-2022-tt-bkhdt",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "gói thầu"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=206676",
+  "kind": "Thông tư",
+  "org": "Bộ Kế hoạch và Đầu tư",
+  "signer": "Nguyễn Chí Dũng",
+  "type": "Thông tư",
+  "topics": [
+   "dauthau"
+  ],
+  "level": "far"
+ },
+ "20-2022-tt-bkhdt": {
+  "docid": "206675",
+  "code": "20/2022/TT-BKHĐT",
+  "date": "2022-09-30",
+  "title": "Quy định chi tiết về lập hồ sơ mời thầu dịch vụ tư vấn đối với gói thầu thuộc phạm vi điều chỉnh của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương, Hiệp định Thương mại tự do giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Liên minh Châu Âu, Hiệp định Thương mại tự do giữa Việt Nam và Liên hiệp Vương quốc Anh và Bắc Ai-len",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/10/20-bkhdt.signed.pdf"
+  ],
+  "id": "20-2022-tt-bkhdt",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "gói thầu"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=206675",
+  "kind": "Thông tư",
+  "org": "Bộ Kế hoạch và Đầu tư",
+  "signer": "Nguyễn Chí Dũng",
+  "type": "Thông tư",
+  "topics": [
+   "dauthau"
+  ],
+  "level": "far"
  },
  "19-2022-qd-ttg": {
   "docid": "206590",
@@ -3714,7 +4150,7 @@
   ],
   "id": "19-2022-qd-ttg",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế"
   ],
@@ -3724,6 +4160,34 @@
    "bhyt"
   ],
   "level": "loai"
+ },
+ "9-2022-tt-byt": {
+  "docid": "206532",
+  "code": "09/2022/TT-BYT",
+  "date": "2022-09-09",
+  "title": "Quy định chi tiết mẫu hồ sơ mời thầu mua sắm dược liệu và vị thuốc cổ truyền tại cơ sở y tế công lập",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/09/09-byt.signed.pdf",
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/09/09-bytphulucit.signed.pdf",
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/09/09-bytphulucii.signed.pdf",
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/09/09-bytphuluciii.signed.pdf",
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/09/09-bytphuluciv.signed.pdf"
+  ],
+  "id": "9-2022-tt-byt",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "mua sắm"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=206532",
+  "kind": "Thông tư",
+  "org": "Bộ Y tế",
+  "signer": "Đỗ Xuân Tuyên",
+  "type": "Thông tư",
+  "topics": [
+   "dauthau"
+  ],
+  "level": "far"
  },
  "16-2022-tt-bkhdt": {
   "docid": "206344",
@@ -3735,7 +4199,7 @@
   ],
   "id": "16-2022-tt-bkhdt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "lựa chọn nhà thầu",
    "đấu thầu"
@@ -3757,7 +4221,7 @@
   ],
   "id": "11-2022-nq-hdnd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế",
    "khám bệnh, chữa bệnh"
@@ -3771,6 +4235,55 @@
   ],
   "level": "loai"
  },
+ "15-2022-tt-bkhdt": {
+  "docid": "206073",
+  "code": "15/2022/TT-BKHĐT",
+  "date": "2022-06-30",
+  "title": "Quy định chi tiết về lập hồ sơ mời thầu xây lắp đối với gói thầu thuộc phạm vi điều chỉnh của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương, Hiệp định Thương mại tự do giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Liên minh Châu Âu, Hiệp định Thương mại tự do giữa Việt Nam và Liên hiệp Vương quốc Anh và Bắc Ai-len",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/06/15-bkhdt.signed.pdf"
+  ],
+  "id": "15-2022-tt-bkhdt",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "gói thầu"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=206073",
+  "kind": "Thông tư",
+  "org": "Bộ Kế hoạch và Đầu tư",
+  "signer": "Nguyễn Chí Dũng",
+  "type": "Thông tư",
+  "topics": [
+   "dauthau"
+  ],
+  "level": "far"
+ },
+ "12-2022-tt-bkhdt": {
+  "docid": "206072",
+  "code": "12/2022/TT-BKHĐT",
+  "date": "2022-06-30",
+  "title": "Quy định chi tiết về lập hồ sơ mời thầu mua sắm hàng hóa đối với gói thầu thuộc phạm vi điều chỉnh của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương, Hiệp định Thương mại tự do giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Liên minh Châu Âu, Hiệp định Thương mại tự do giữa Việt Nam và Liên hiệp Vương quốc Anh và Bắc Ai-len",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/06/12-bkhdt.signed.pdf"
+  ],
+  "id": "12-2022-tt-bkhdt",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "gói thầu",
+   "mua sắm"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=206072",
+  "kind": "Thông tư",
+  "org": "Bộ Kế hoạch và Đầu tư",
+  "signer": "Nguyễn Chí Dũng",
+  "type": "Thông tư",
+  "topics": [
+   "dauthau"
+  ],
+  "level": "far"
+ },
  "10-2022-tt-bkhdt": {
   "docid": "206128",
   "code": "10/2022/TT-BKHĐT",
@@ -3782,7 +4295,7 @@
   ],
   "id": "10-2022-tt-bkhdt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "đấu thầu"
   ],
@@ -3803,7 +4316,7 @@
   ],
   "id": "8-2022-tt-bkhdt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "lựa chọn nhà thầu",
    "đấu thầu"
@@ -3828,7 +4341,7 @@
   ],
   "id": "4-2022-nq-hdnd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế"
   ],
@@ -3850,8 +4363,9 @@
   ],
   "id": "9-2022-nd-cp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
+   "mua sắm",
    "đấu thầu"
   ],
   "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=205079",
@@ -3874,7 +4388,7 @@
   ],
   "id": "3-2022-qh15",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "Luật Đấu thầu",
    "đấu thầu"
@@ -3899,7 +4413,7 @@
   ],
   "id": "36-2021-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế",
    "khám bệnh, chữa bệnh"
@@ -3925,7 +4439,7 @@
   ],
   "id": "35-2021-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế"
   ],
@@ -3949,7 +4463,7 @@
   ],
   "id": "30-2021-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "khám bệnh, chữa bệnh"
   ],
@@ -3973,7 +4487,7 @@
   ],
   "id": "122-2021-nq-hdnd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế"
   ],
@@ -3995,7 +4509,7 @@
   ],
   "id": "22-2021-nq-hdnd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế",
    "khám bệnh, chữa bệnh"
@@ -4019,7 +4533,7 @@
   ],
   "id": "21-2021-nq-hdnd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế"
   ],
@@ -4041,7 +4555,7 @@
   ],
   "id": "98-2021-nd-cp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "thiết bị y tế",
    "trang thiết bị y tế"
@@ -4066,7 +4580,7 @@
   ],
   "id": "23-2021-tt-bgtvt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "đấu thầu"
   ],
@@ -4087,7 +4601,7 @@
   ],
   "id": "6-2021-tt-bkhdt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "lựa chọn nhà thầu",
    "đấu thầu"
@@ -4112,7 +4626,7 @@
   ],
   "id": "121-2021-tt-bqp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "quy trình kỹ thuật"
   ],
@@ -4133,7 +4647,7 @@
   ],
   "id": "9-2021-nq-hdnd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế",
    "khám bệnh, chữa bệnh"
@@ -4156,7 +4670,7 @@
   ],
   "id": "56-2021-nd-cp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "thiết bị y tế"
   ],
@@ -4180,7 +4694,7 @@
   ],
   "id": "18-2021-tt-btc",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "hợp chuẩn"
   ],
@@ -4188,6 +4702,27 @@
   "type": "Thông tư",
   "topics": [
    "tbyt"
+  ],
+  "level": "loai"
+ },
+ "5-2021-qd-ubnd": {
+  "docid": "203135",
+  "code": "05/2021/QĐ-UBND",
+  "date": "2021-03-10",
+  "title": "Bãi bỏ một số nội dung của Quyết định số 07/2020/QĐ-UBND ngày 06 tháng 3 năm 2020 của Ủy ban nhân dân tỉnh về việc ban hành danh mục và trách nhiệm phối hợp trong việc mua sắm tài sản tập trung trên địa bàn tỉnh Bến Tre",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2021/04/05btre.signed.pdf"
+  ],
+  "id": "5-2021-qd-ubnd",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "mua sắm"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=203135",
+  "type": "Quyết định",
+  "topics": [
+   "dauthau"
   ],
   "level": "loai"
  },
@@ -4201,7 +4736,7 @@
   ],
   "id": "40-2020-tt-bgtvt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "đấu thầu"
   ],
@@ -4222,7 +4757,7 @@
   ],
   "id": "143-2020-tt-bqp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế"
   ],
@@ -4232,6 +4767,52 @@
    "bhyt"
   ],
   "level": "loai"
+ },
+ "40-2020-tt-btttt": {
+  "docid": "201928",
+  "code": "40/2020/TT-BTTTT",
+  "date": "2020-11-30",
+  "title": "Quy định tiêu chí xác định sản phẩm, dịch vụ công nghệ thông tin sản xuất trong nước được ưu tiên đầu tư, thuê, mua sắm",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/12/40-btttt.signed.pdf"
+  ],
+  "id": "40-2020-tt-btttt",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "mua sắm"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=201928",
+  "type": "Thông tư",
+  "topics": [
+   "dauthau"
+  ],
+  "level": "loai"
+ },
+ "9-2020-tt-bkhdt": {
+  "docid": "201894",
+  "code": "09/2020/TT-BKHĐT",
+  "date": "2020-11-27",
+  "title": "Quy định chi tiết lập hồ sơ mời thầu mua sắm hàng hóa đối với gói thầu thuộc phạm vi điều chỉnh của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/12/09-bkhdt.pdf"
+  ],
+  "id": "9-2020-tt-bkhdt",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "gói thầu",
+   "mua sắm"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=201894",
+  "kind": "Thông tư",
+  "org": "Bộ Kế hoạch và Đầu tư",
+  "signer": "Nguyễn Chí Dũng",
+  "type": "Thông tư",
+  "topics": [
+   "dauthau"
+  ],
+  "level": "far"
  },
  "12-2020-nq-hdnd": {
   "docid": "201577",
@@ -4243,7 +4824,7 @@
   ],
   "id": "12-2020-nq-hdnd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế"
   ],
@@ -4264,7 +4845,7 @@
   ],
   "id": "131-2020-nd-cp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "khám bệnh, chữa bệnh"
   ],
@@ -4278,6 +4859,30 @@
   ],
   "level": "far"
  },
+ "95-2020-nd-cp": {
+  "docid": "200829",
+  "code": "95/2020/NĐ-CP",
+  "date": "2020-08-24",
+  "title": "Hướng dẫn thực hiện về đấu thầu mua sắm theo Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/08/95.signed.pdf"
+  ],
+  "id": "95-2020-nd-cp",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "mua sắm"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=200829",
+  "kind": "Nghị định",
+  "org": "Chính phủ",
+  "signer": "Nguyễn Xuân Phúc",
+  "type": "Nghị định",
+  "topics": [
+   "dauthau"
+  ],
+  "level": "far"
+ },
  "32-2020-nq-hdnd": {
   "docid": "200942",
   "code": "32/2020/NQ-HĐND",
@@ -4288,7 +4893,7 @@
   ],
   "id": "32-2020-nq-hdnd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế",
    "khám bệnh, chữa bệnh"
@@ -4312,7 +4917,7 @@
   ],
   "id": "6-2020-nq-hdnd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế",
    "khám bệnh, chữa bệnh"
@@ -4336,7 +4941,7 @@
   ],
   "id": "2-2020-nq-hdnd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế"
   ],
@@ -4357,7 +4962,7 @@
   ],
   "id": "5-2020-tt-bkhdt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "lựa chọn nhà thầu"
   ],
@@ -4381,7 +4986,7 @@
   ],
   "id": "24-2020-tt-btc",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế"
   ],
@@ -4389,6 +4994,27 @@
   "type": "Thông tư",
   "topics": [
    "bhyt"
+  ],
+  "level": "loai"
+ },
+ "7-2020-qd-ubnd": {
+  "docid": "199561",
+  "code": "07/2020/QĐ-UBND",
+  "date": "2020-03-06",
+  "title": "Về việc ban hành danh mục và trách nhiệm phối hợp trong việc mua sắm tài sản tập trung trên địa bàn tỉnh Bến Tre",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/03/07btre.signed.pdf"
+  ],
+  "id": "7-2020-qd-ubnd",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "mua sắm"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=199561",
+  "type": "Quyết định",
+  "topics": [
+   "dauthau"
   ],
   "level": "loai"
  },
@@ -4402,7 +5028,7 @@
   ],
   "id": "25-2020-nd-cp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "Luật Đấu thầu"
   ],
@@ -4423,7 +5049,7 @@
   ],
   "id": "2-2020-qd-ubnd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "khám bệnh, chữa bệnh"
   ],
@@ -4446,7 +5072,7 @@
   ],
   "id": "3-2020-nd-cp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "thiết bị y tế",
    "trang thiết bị y tế"
@@ -4471,7 +5097,7 @@
   ],
   "id": "38-2019-qd-ttg",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế"
   ],
@@ -4492,7 +5118,7 @@
   ],
   "id": "34-2019-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "khám bệnh, chữa bệnh"
   ],
@@ -4513,7 +5139,7 @@
   ],
   "id": "30-2019-tt-bldtbxh",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế"
   ],
@@ -4534,7 +5160,7 @@
   ],
   "id": "74-2019-qd-ubnd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "bảo hiểm y tế",
    "khám bệnh, chữa bệnh"
@@ -4558,7 +5184,7 @@
   ],
   "id": "11-2019-tt-bkhdt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "lựa chọn nhà thầu"
   ],
@@ -4582,7 +5208,7 @@
   ],
   "id": "15-2019-nq-hdnd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "khám bệnh, chữa bệnh"
   ],
@@ -4605,7 +5231,7 @@
   ],
   "id": "18-2019-nq-hdnd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "khám bệnh, chữa bệnh"
   ],
@@ -4628,7 +5254,7 @@
   ],
   "id": "90-2019-nq-hdnd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "khám bệnh, chữa bệnh"
   ],
@@ -4651,7 +5277,7 @@
   ],
   "id": "50-2019-nd-cp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "khám bệnh, chữa bệnh"
   ],
@@ -4675,13 +5301,34 @@
   ],
   "id": "5-2019-qd-ubnd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "kê khai giá"
   ],
   "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=196821",
   "type": "Quyết định",
   "topics": [],
+  "level": "loai"
+ },
+ "4-2019-qd-ubnd": {
+  "docid": "196825",
+  "code": "04/2019/QĐ-UBND",
+  "date": "2019-04-08",
+  "title": "Ban hành Quy định mua sắm tài sản công theo phương thức tập trung trên địa bàn tỉnh Đắk Lắk",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/04/04.signed_02.pdf"
+  ],
+  "id": "4-2019-qd-ubnd",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "mua sắm"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=196825",
+  "type": "Quyết định",
+  "topics": [
+   "dauthau"
+  ],
   "level": "loai"
  },
  "17-2019-qd-ttg": {
@@ -4694,10 +5341,12 @@
   ],
   "id": "17-2019-qd-ttg",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "Luật Đấu thầu",
-   "lựa chọn nhà thầu"
+   "gói thầu",
+   "lựa chọn nhà thầu",
+   "mua sắm"
   ],
   "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=196740",
   "kind": "Quyết định",
@@ -4708,6 +5357,27 @@
    "dauthau"
   ],
   "level": "core"
+ },
+ "13-2019-qd-ubnd": {
+  "docid": "196544",
+  "code": "13/2019/QĐ-UBND",
+  "date": "2019-03-19",
+  "title": "Về viêc ban hành danh mục và trách nhiệm phối hợp trong việc mua sắm tài sản tập trung trên địa bàn tỉnh Bến Tre",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/03/13btre.signed.pdf"
+  ],
+  "id": "13-2019-qd-ubnd",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "mua sắm"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=196544",
+  "type": "Quyết định",
+  "topics": [
+   "dauthau"
+  ],
+  "level": "loai"
  },
  "169-2018-nd-cp": {
   "docid": "195866",
@@ -4720,7 +5390,7 @@
   ],
   "id": "169-2018-nd-cp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "thiết bị y tế",
    "trang thiết bị y tế"
@@ -4735,6 +5405,27 @@
   ],
   "level": "core"
  },
+ "42-2018-tt-bnnptnt": {
+  "docid": "196277",
+  "code": "42/2018/TT-BNNPTNT",
+  "date": "2018-12-28",
+  "title": "Bãi bỏ Thông tư số 31/2016/TT-BNNPTNT ngày 05/10/2016 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn quy định về trình tự sử dụng vốn sự nghiệp có tính chất đầu tư; mua sắm tài sản, hàng hóa, dịch vụ nhằm duy trì hoạt động thường xuyên; xử lý tài sản Nhà nước tại cơ quan hành chính, đơn vị sự nghiệp công lập do Bộ Nông nghiệp và Phát triển nông thôn quản lý",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/02/42-bnnptnt.pdf"
+  ],
+  "id": "42-2018-tt-bnnptnt",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "mua sắm"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=196277",
+  "type": "Thông tư",
+  "topics": [
+   "dauthau"
+  ],
+  "level": "loai"
+ },
  "5-2018-tt-bkhdt": {
   "docid": "195642",
   "code": "05/2018/TT-BKHĐT",
@@ -4745,8 +5436,9 @@
   ],
   "id": "5-2018-tt-bkhdt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
+   "gói thầu",
    "lựa chọn nhà thầu"
   ],
   "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=195642",
@@ -4769,7 +5461,7 @@
   ],
   "id": "39-2018-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "khám bệnh, chữa bệnh"
   ],
@@ -4795,7 +5487,7 @@
   ],
   "id": "37-2018-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "khám bệnh, chữa bệnh"
   ],
@@ -4821,7 +5513,7 @@
   ],
   "id": "48-2018-qd-ttg",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "thiết bị y tế",
    "trang thiết bị y tế"
@@ -4843,7 +5535,7 @@
   ],
   "id": "27-2018-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "khám bệnh, chữa bệnh"
   ],
@@ -4865,13 +5557,34 @@
   ],
   "id": "22-2018-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "kê khai giá"
   ],
   "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=195148",
   "type": "Thông tư",
   "topics": [],
+  "level": "loai"
+ },
+ "63-2018-nq-hdnd": {
+  "docid": "194530",
+  "code": "63/2018/NQ-HĐND",
+  "date": "2018-07-11",
+  "title": "Ban hành quy định về phân cấp thẩm quyền quyết định mua sắm, thuê và xử lý tài sản công tại các cơ quan, tổ chức, đơn vị thuộc phạm vi quản lý của tỉnh Trà Vinh",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/08/63hdnd-tv.signed.pdf"
+  ],
+  "id": "63-2018-nq-hdnd",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "mua sắm"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=194530",
+  "type": "",
+  "topics": [
+   "dauthau"
+  ],
   "level": "loai"
  },
  "78-2018-nd-cp": {
@@ -4884,7 +5597,7 @@
   ],
   "id": "78-2018-nd-cp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "tiêu chuẩn và quy chuẩn"
   ],
@@ -4898,6 +5611,27 @@
   ],
   "level": "core"
  },
+ "14-2018-qd-ubnd": {
+  "docid": "195262",
+  "code": "14/2018/QĐ-UBND",
+  "date": "2018-04-26",
+  "title": "Về việc Quy định danh mục tài sản mua sắm theo phương thức tập trung áp dụng cho các cơ quan hành chính, tổ chức chính trị - xã hội, tổ chức chính trị xã hội - nghề nghiệp, tổ chức xã hội - nghề nghiệp, đơn vị sự nghiệp công lập, thuộc tỉnh Lâm Đồng",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/11/14ld.signed.pdf"
+  ],
+  "id": "14-2018-qd-ubnd",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "mua sắm"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=195262",
+  "type": "Quyết định",
+  "topics": [
+   "dauthau"
+  ],
+  "level": "loai"
+ },
  "8-2018-qd-ubnd": {
   "docid": "194285",
   "code": "08/2018/QĐ-UBND",
@@ -4908,7 +5642,7 @@
   ],
   "id": "8-2018-qd-ubnd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "kê khai giá"
   ],
@@ -4927,7 +5661,7 @@
   ],
   "id": "28-2017-tt-bct",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "đánh giá sự phù hợp"
   ],
@@ -4948,7 +5682,7 @@
   ],
   "id": "6-2017-tt-bkhdt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "lựa chọn nhà thầu"
   ],
@@ -4972,7 +5706,7 @@
   ],
   "id": "4-2017-tt-bkhdt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "lựa chọn nhà thầu"
   ],
@@ -4996,7 +5730,7 @@
   ],
   "id": "3-2017-nq-hdnd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "khám bệnh, chữa bệnh"
   ],
@@ -5020,7 +5754,7 @@
   ],
   "id": "18-2017-nq-hdnd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "khám bệnh, chữa bệnh"
   ],
@@ -5043,7 +5777,7 @@
   ],
   "id": "8-2017-tt-bct",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "kê khai giá"
   ],
@@ -5062,7 +5796,7 @@
   ],
   "id": "2-2017-tt-bkhcn",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "hợp chuẩn",
    "đánh giá sự phù hợp"
@@ -5077,6 +5811,48 @@
   ],
   "level": "core"
  },
+ "1-2017-qd-ubnd": {
+  "docid": "188742",
+  "code": "01/2017/QĐ-UBND",
+  "date": "2017-01-13",
+  "title": "Ban hành Quy định chi tiết về thẩm quyền quyết định mua sắm, thuê, sửa chữa, bảo dưỡng, điều chuyển, thu hồi, thanh lý, bán, liên doanh, liên kết, cho thuê, tiêu hủy tài sản nhà nước tại các cơ quan, tổ chức, đơn vị trên địa bàn tỉnh Cà Mau",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/03/01cm.signed.pdf"
+  ],
+  "id": "1-2017-qd-ubnd",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "mua sắm"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=188742",
+  "type": "Quyết định",
+  "topics": [
+   "dauthau"
+  ],
+  "level": "loai"
+ },
+ "47-2016-tt-btttt": {
+  "docid": "189255",
+  "code": "47/2016/TT-BTTTT",
+  "date": "2016-12-26",
+  "title": "Quy định chi tiết về ưu tiên đầu tư, mua sắm sản phẩm, dịch vụ công nghệ thông tin sản xuất trong nước sử dụng nguồn vốn ngân sách nhà nước",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/04/47-btttt.signed.pdf"
+  ],
+  "id": "47-2016-tt-btttt",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "mua sắm"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=189255",
+  "type": "Thông tư",
+  "topics": [
+   "dauthau"
+  ],
+  "level": "loai"
+ },
  "41-2016-tt-btnmt": {
   "docid": "187944",
   "code": "41/2016/TT-BTNMT",
@@ -5087,7 +5863,7 @@
   ],
   "id": "41-2016-tt-btnmt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "quy trình kỹ thuật"
   ],
@@ -5108,7 +5884,7 @@
   ],
   "id": "40-2016-tt-btnmt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "quy trình kỹ thuật"
   ],
@@ -5129,7 +5905,7 @@
   ],
   "id": "249-2016-tt-btc",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "hợp chuẩn"
   ],
@@ -5150,7 +5926,7 @@
   ],
   "id": "183-2016-tt-btc",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "hợp chuẩn"
   ],
@@ -5174,7 +5950,7 @@
   ],
   "id": "35-2016-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "dịch vụ kỹ thuật y tế"
   ],
@@ -5198,7 +5974,7 @@
   ],
   "id": "107-2016-nd-cp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "đánh giá sự phù hợp"
   ],
@@ -5212,6 +5988,30 @@
   ],
   "level": "core"
  },
+ "7-2016-tt-bkhdt": {
+  "docid": "185886",
+  "code": "07/2016/TT-BKHĐT",
+  "date": "2016-06-29",
+  "title": "Quy định chi tiết lập hồ sơ mời thầu, hồ sơ yêu cầu mua sắm hàng hóa đối với đấu thầu qua mạng",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/08/07-bkhdt.signed.pdf"
+  ],
+  "id": "7-2016-tt-bkhdt",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "mua sắm"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=185886",
+  "kind": "Thông tư",
+  "org": "Bộ Kế hoạch và Đầu tư",
+  "signer": "Nguyễn Chí Dũng",
+  "type": "Thông tư",
+  "topics": [
+   "dauthau"
+  ],
+  "level": "core"
+ },
  "36-2016-nd-cp": {
   "docid": "185295",
   "code": "36/2016/NĐ-CP",
@@ -5222,7 +6022,7 @@
   ],
   "id": "36-2016-nd-cp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "thiết bị y tế",
    "trang thiết bị y tế"
@@ -5247,7 +6047,7 @@
   ],
   "id": "12-2016-tt-btttt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "đánh giá sự phù hợp"
   ],
@@ -5257,6 +6057,51 @@
    "tbyt"
   ],
   "level": "loai"
+ },
+ "58-2016-tt-btc": {
+  "docid": "184796",
+  "code": "58/2016/TT-BTC",
+  "date": "2016-03-29",
+  "title": "Quy định chi tiết việc sử dụng vốn nhà nước để mua sắm nhằm duy trì hoạt động thường xuyên của cơ quan nhà nước, đơn vị thuộc lực lượng vũ trang nhân dân, đơn vị sự nghiệp công lập, tổ chức chính trị, tổ chức chính trị - xã hội, tổ chức chính trị xã hội - nghề nghiệp, tổ chức xã hội, tổ chức xã hội - nghề nghiệp",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/05/58.signed.pdf"
+  ],
+  "id": "58-2016-tt-btc",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "mua sắm"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=184796",
+  "type": "Thông tư",
+  "topics": [
+   "dauthau"
+  ],
+  "level": "loai"
+ },
+ "8-2016-qd-ttg": {
+  "docid": "183552",
+  "code": "08/2016/QĐ-TTg",
+  "date": "2016-02-26",
+  "title": "Quy định việc mua sắm tài sản nhà nước theo phương thức tập trung",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/02/08.signed_01.pdf"
+  ],
+  "id": "8-2016-qd-ttg",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "mua sắm"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=183552",
+  "kind": "Quyết định",
+  "org": "Thủ tướng Chính phủ",
+  "signer": "Nguyễn Tấn Dũng",
+  "type": "Quyết định",
+  "topics": [
+   "dauthau"
+  ],
+  "level": "core"
  },
  "19-2015-tt-bkhdt": {
   "docid": "182550",
@@ -5268,7 +6113,7 @@
   ],
   "id": "19-2015-tt-bkhdt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "lựa chọn nhà thầu"
   ],
@@ -5292,7 +6137,7 @@
   ],
   "id": "190-2015-tt-btc",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "lựa chọn nhà thầu"
   ],
@@ -5316,7 +6161,7 @@
   ],
   "id": "10-2015-tt-bkhdt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "lựa chọn nhà thầu"
   ],
@@ -5340,7 +6185,7 @@
   ],
   "id": "39-2015-tt-bnnptnt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "lựa chọn nhà thầu"
   ],
@@ -5361,7 +6206,7 @@
   ],
   "id": "7-2015-ttlt-bkhdt-btc",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "lựa chọn nhà thầu"
   ],
@@ -5385,7 +6230,7 @@
   ],
   "id": "40-2015-tt-btnmt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "quy trình kỹ thuật"
   ],
@@ -5395,6 +6240,31 @@
    "kythuat"
   ],
   "level": "loai"
+ },
+ "5-2015-tt-bkhdt": {
+  "docid": "180395",
+  "code": "05/2015/TT-BKHĐT",
+  "date": "2015-06-16",
+  "title": "Quy định chi tiết lập hồ sơ mời thầu mua sắm hàng hóa",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2015/06/05-tt-bkhdt-1.signed.pdf",
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2015/06/05-tt-bkhdt-2.signed.pdf"
+  ],
+  "id": "5-2015-tt-bkhdt",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "mua sắm"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=180395",
+  "kind": "Thông tư",
+  "org": "Bộ Kế hoạch và Đầu tư",
+  "signer": "Bùi Quang Vinh",
+  "type": "Thông tư",
+  "topics": [
+   "dauthau"
+  ],
+  "level": "core"
  },
  "88-2015-tt-btc": {
   "docid": "180587",
@@ -5406,7 +6276,7 @@
   ],
   "id": "88-2015-tt-btc",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "hợp chuẩn"
   ],
@@ -5427,7 +6297,7 @@
   ],
   "id": "30-2015-nd-cp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "Luật Đấu thầu"
   ],
@@ -5448,7 +6318,7 @@
   ],
   "id": "10-2015-tt-btc",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "thiết bị y tế",
    "trang thiết bị y tế"
@@ -5470,7 +6340,7 @@
   ],
   "id": "36-2014-tt-bkhcn",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "đánh giá sự phù hợp"
   ],
@@ -5478,6 +6348,27 @@
   "type": "Thông tư",
   "topics": [
    "tbyt"
+  ],
+  "level": "loai"
+ },
+ "20-2014-tt-btttt": {
+  "docid": "178043",
+  "code": "20/2014/TT-BTTTT",
+  "date": "2014-12-05",
+  "title": "Quy định về các sản phẩm phần mềm nguồn mở được ưu tiên mua sắm, sử dụng trong cơ quan, tổ chức nhà nước",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2014/12/20-btttt.signed.pdf"
+  ],
+  "id": "20-2014-tt-btttt",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "mua sắm"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=178043",
+  "type": "Thông tư",
+  "topics": [
+   "dauthau"
   ],
   "level": "loai"
  },
@@ -5491,7 +6382,7 @@
   ],
   "id": "77-2014-qd-ubnd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "lựa chọn nhà thầu"
   ],
@@ -5512,7 +6403,7 @@
   ],
   "id": "54-2014-qd-ttg",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "thiết bị y tế",
    "trang thiết bị y tế"
@@ -5534,9 +6425,10 @@
   ],
   "id": "55-2014-qd-ubnd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
-   "lựa chọn nhà thầu"
+   "lựa chọn nhà thầu",
+   "mua sắm"
   ],
   "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=176229",
   "type": "Quyết định",
@@ -5555,7 +6447,7 @@
   ],
   "id": "30-2014-qd-ubnd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "lựa chọn nhà thầu"
   ],
@@ -5576,7 +6468,7 @@
   ],
   "id": "9-2014-qd-ubnd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "kê khai giá"
   ],
@@ -5595,7 +6487,7 @@
   ],
   "id": "63-2014-nd-cp",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "Luật Đấu thầu",
    "lựa chọn nhà thầu"
@@ -5610,6 +6502,48 @@
   ],
   "level": "core"
  },
+ "24-2014-qd-ubnd": {
+  "docid": "174767",
+  "code": "24/2014/QĐ-UBND",
+  "date": "2014-04-21",
+  "title": "Về việc bãi bỏ Quyết định số 34/2010/QĐ-UBND ngày 25/8/2010 của Ủy ban nhân dân tỉnh Kon Tum về việc ban hành Quy định về quy trình mua sắm, sửa chữa và thanh lý xe ô tô công trong các cơ quan hành chính, đơn vị sự nghiệp, Ban Quản lý dự án đầu tư xây dựng công trình của nhà nước, các Công ty do nhà nước làm chủ sở hữu và các đơn vị khác thụ hưởng ngân sách tỉnh thuộc phạm vi quản lý của tỉnh",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2014/07/24-kt.signed.pdf"
+  ],
+  "id": "24-2014-qd-ubnd",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "mua sắm"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=174767",
+  "type": "Quyết định",
+  "topics": [
+   "dauthau"
+  ],
+  "level": "loai"
+ },
+ "1-2014-tt-btttt": {
+  "docid": "172621",
+  "code": "01/2014/TT-BTTTT",
+  "date": "2014-02-20",
+  "title": "Quy định chi tiết về ưu tiên đầu tư, mua sắm sản phẩm, dịch vụ công nghệ thông tin sản xuất trong nước sử dụng nguồn vốn ngân sách nhà nước",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2014/03/tt-01.signed.pdf"
+  ],
+  "id": "1-2014-tt-btttt",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "mua sắm"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=172621",
+  "type": "Thông tư",
+  "topics": [
+   "dauthau"
+  ],
+  "level": "loai"
+ },
  "58-2013-qd-ubnd": {
   "docid": "171807",
   "code": "58/2013/QĐ-UBND",
@@ -5620,7 +6554,7 @@
   ],
   "id": "58-2013-qd-ubnd",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "danh mục kỹ thuật"
   ],
@@ -5642,7 +6576,7 @@
   ],
   "id": "43-2013-qh13",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "Luật Đấu thầu"
   ],
@@ -5656,6 +6590,27 @@
   ],
   "level": "core"
  },
+ "45-2013-tt-bnnptnt": {
+  "docid": "170712",
+  "code": "45/2013/TT-BNNPTNT",
+  "date": "2013-10-28",
+  "title": "Quy định về trình tự, thủ tục đầu tư từ nguồn vốn sự nghiệp có tính chất đầu tư; mua sắm tài sản, hàng hóa, dịch vụ nhằm duy trì hoạt động thường xuyên; xử lý tài sản nhà nước tại các cơ quan hành chính, đơn vị sự nghiệp thuộc Bộ Nông nghiệp và Phát triển nông thôn",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2013/11/tt-45.pdf"
+  ],
+  "id": "45-2013-tt-bnnptnt",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "mua sắm"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=170712",
+  "type": "Thông tư",
+  "topics": [
+   "dauthau"
+  ],
+  "level": "loai"
+ },
  "27-2013-tt-byt": {
   "docid": "170008",
   "code": "27/2013/TT-BYT",
@@ -5666,7 +6621,7 @@
   ],
   "id": "27-2013-tt-byt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "vật tư y tế"
   ],
@@ -5691,7 +6646,7 @@
   ],
   "id": "21-2013-tt-bkhcn",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "tiêu chuẩn và quy chuẩn"
   ],
@@ -5699,6 +6654,48 @@
   "type": "Thông tư",
   "topics": [
    "tbyt"
+  ],
+  "level": "loai"
+ },
+ "32-2013-qd-ubnd": {
+  "docid": "170745",
+  "code": "32/2013/QĐ-UBND",
+  "date": "2013-08-01",
+  "title": "Về việc quy định thẩm quyền quyết định đầu tư xây dựng, mua sắm, điều chuyển, bán, thanh lý, thuê, cho thuê, sửa chữa, bảo dưỡng, thu hồi, sản xuất kinh doanh dịch vụ, liên doanh, liên kết tài sản nhà nước đối với cơ quan, tổ chức, đơn vị thuộc phạm vi quản lý của tỉnh Long An",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2013/11/32-13.pdf"
+  ],
+  "id": "32-2013-qd-ubnd",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "mua sắm"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=170745",
+  "type": "Quyết định",
+  "topics": [
+   "dauthau"
+  ],
+  "level": "loai"
+ },
+ "3-2013-nq-hdnd": {
+  "docid": "168960",
+  "code": "03/2013/NQ-HĐND",
+  "date": "2013-07-11",
+  "title": "Về việc sửa đổi, bổ sung Nghị quyết số 09/2009/NQ-HĐND ngày 09/12/2009 của Hội đồng nhân dân tỉnh về phân cấp thẩm quyền quyết định mua sắm và quản lý, sử dụng tài sản nhà nước trên địa bàn tỉnh Trà Vinh",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2013/08/nq03.pdf"
+  ],
+  "id": "3-2013-nq-hdnd",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "mua sắm"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=168960",
+  "type": "",
+  "topics": [
+   "dauthau"
   ],
   "level": "loai"
  },
@@ -5712,7 +6709,7 @@
   ],
   "id": "14-2013-tt-btnmt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "quy trình kỹ thuật"
   ],
@@ -5733,7 +6730,7 @@
   ],
   "id": "13-2013-tt-btnmt",
   "first": "2026-12-15",
-  "seen": "2026-12-15",
+  "seen": "2026-12-16",
   "kw": [
    "quy trình kỹ thuật"
   ],
@@ -5741,6 +6738,27 @@
   "type": "Thông tư",
   "topics": [
    "kythuat"
+  ],
+  "level": "loai"
+ },
+ "6-2013-qd-ubnd": {
+  "docid": "167978",
+  "code": "06/2013/QĐ-UBND",
+  "date": "2013-01-31",
+  "title": "Về việc phân cấp thẩm quyền trong đấu thầu mua sắm tài sản nhà nước trên địa bàn tỉnh Đắk Lắk",
+  "files": [
+   "https://datafiles.chinhphu.vn/cpp/files/vbpq/2013/06/06-13_03.pdf"
+  ],
+  "id": "6-2013-qd-ubnd",
+  "first": "2026-12-16",
+  "seen": "2026-12-16",
+  "kw": [
+   "mua sắm"
+  ],
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=167978",
+  "type": "Quyết định",
+  "topics": [
+   "dauthau"
   ],
   "level": "loai"
  }

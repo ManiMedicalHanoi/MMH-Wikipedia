@@ -5,7 +5,7 @@
   "374-2026-nd-cp": "Chưa tải nội dung",
   "349-2026-nd-cp": "Đang áp dụng",
   "134-2026-tt-btc": "Đang áp dụng",
-  "25-2026-tt-byt": "Chưa tải nội dung",
+  "25-2026-tt-byt": "Đang áp dụng",
   "24-2026-tt-byt": "Đang áp dụng",
   "16-2026-tt-bkhcn": "Chưa tải nội dung",
   "14-2026-tt-bkhcn": "Đang áp dụng",
@@ -19,10 +19,10 @@
   "55-2025-tt-byt": "Chưa tải nội dung",
   "46-2025-tt-byt": "Đang áp dụng",
   "3635-2025-qd-byt": "Chưa tải nội dung",
-  "3634-2025-qd-byt": "Chưa tải nội dung",
+  "3634-2025-qd-byt": "Đang áp dụng · chưa đọc được ngày hiệu lực",
   "34-2025-tt-bkhcn": "Đang áp dụng",
   "3518-2025-qd-byt": "Áp dụng từ 2028",
-  "3517-2025-qd-byt": "Chưa tải nội dung",
+  "3517-2025-qd-byt": "Đang áp dụng · chưa đọc được ngày hiệu lực",
   "14-2025-vbhn-byt": "Văn bản hợp nhất",
   "80-2025-tt-btc": "Hết hiệu lực",
   "37-2025-tt-byt": "Chưa tải nội dung",
@@ -47,7 +47,7 @@
   "23-2024-tt-bkhdt": "Đang áp dụng",
   "17-2024-vbhn-byt": "Văn bản hợp nhất",
   "57-2024-qh15": "Đang áp dụng",
-  "51-2024-qh15": "Đang áp dụng",
+  "51-2024-qh15": "Đang áp dụng · một phần đã hết hiệu lực",
   "39-2024-tt-byt": "Đang áp dụng",
   "22-2024-tt-bkhdt": "Đang áp dụng",
   "38-2024-tt-byt": "Chưa tải nội dung",
@@ -55,66 +55,79 @@
   "77-2024-tt-btc": "Đang áp dụng · chưa đọc được ngày hiệu lực",
   "29-2024-tt-byt": "Đang áp dụng",
   "28-2024-tt-byt": "Chưa tải nội dung",
-  "23-2024-tt-byt": "Đang áp dụng",
+  "23-2024-tt-byt": "Đang áp dụng · đã được sửa đổi",
   "22-2024-tt-byt": "Đang áp dụng",
   "21-2024-tt-byt": "Đang áp dụng · một phần đã hết hiệu lực",
   "19-2024-tt-byt": "Đang áp dụng · chưa đọc được ngày hiệu lực",
   "55-2024-tt-btc": "Chưa tải nội dung",
   "7-2024-tt-byt": "Chưa tải nội dung",
   "5-2024-tt-byt": "Chưa tải nội dung",
-  "7-2024-tt-bkhdt": "Chưa tải nội dung",
-  "6-2024-tt-bkhdt": "Chưa tải nội dung",
+  "7-2024-tt-bkhdt": "Đang áp dụng",
+  "6-2024-tt-bkhdt": "Đang áp dụng",
   "5-2024-tt-bkhdt": "Đang áp dụng · đã được sửa đổi",
   "24-2024-nd-cp": "Hết hiệu lực",
-  "1-2024-tt-bkhdt": "Chưa tải nội dung",
-  "96-2023-nd-cp": "Chưa tải nội dung",
+  "1-2024-tt-bkhdt": "Hết hiệu lực",
+  "96-2023-nd-cp": "Đang áp dụng",
   "22-2023-tt-byt": "Hết áp dụng",
-  "21-2023-tt-byt": "Chưa tải nội dung",
+  "21-2023-tt-byt": "Đang áp dụng",
   "75-2023-nd-cp": "Hết hiệu lực",
   "22-2023-qh15": "Đang áp dụng · đã được sửa đổi",
-  "10-2023-tt-byt": "Chưa tải nội dung",
+  "10-2023-tt-byt": "Đang áp dụng · chưa đọc được ngày hiệu lực",
   "6-2023-tt-byt": "Chưa tải nội dung",
-  "7-2023-nd-cp": "Chưa tải nội dung",
-  "15-2023-qh15": "Chưa tải nội dung",
+  "7-2023-nd-cp": "Đang áp dụng",
+  "15-2023-qh15": "Đang áp dụng",
   "19-2022-tt-byt": "Chưa tải nội dung",
   "15-2022-tt-byt": "Chưa tải nội dung",
-  "8-2022-tt-bkhdt": "Chưa tải nội dung",
+  "8-2022-tt-bkhdt": "Đang áp dụng",
   "9-2022-nd-cp": "Chưa tải nội dung",
   "3-2022-qh15": "Đang áp dụng · một phần đã hết hiệu lực",
   "36-2021-tt-byt": "Đang áp dụng · một phần đã hết hiệu lực",
-  "35-2021-tt-byt": "Chưa tải nội dung",
+  "35-2021-tt-byt": "Đang áp dụng · chưa đọc được ngày hiệu lực",
   "30-2021-tt-byt": "Chưa tải nội dung",
   "98-2021-nd-cp": "Đang áp dụng · đã được sửa đổi",
-  "6-2021-tt-bkhdt": "Chưa tải nội dung",
-  "56-2021-nd-cp": "Chưa tải nội dung",
+  "6-2021-tt-bkhdt": "Hết hiệu lực",
+  "56-2021-nd-cp": "Đang áp dụng",
   "131-2020-nd-cp": "Chưa tải nội dung",
-  "5-2020-tt-bkhdt": "Chưa tải nội dung",
-  "3-2020-nd-cp": "Chưa tải nội dung",
-  "11-2019-tt-bkhdt": "Chưa tải nội dung",
+  "5-2020-tt-bkhdt": "Đang áp dụng",
+  "3-2020-nd-cp": "Hết hiệu lực",
+  "11-2019-tt-bkhdt": "Đang áp dụng · một phần đã hết hiệu lực",
   "50-2019-nd-cp": "Chưa tải nội dung",
-  "17-2019-qd-ttg": "Chưa tải nội dung",
-  "169-2018-nd-cp": "Chưa tải nội dung",
-  "5-2018-tt-bkhdt": "Chưa tải nội dung",
-  "39-2018-tt-byt": "Chưa tải nội dung",
-  "37-2018-tt-byt": "Chưa tải nội dung",
+  "17-2019-qd-ttg": "Đang áp dụng",
+  "169-2018-nd-cp": "Hết hiệu lực",
+  "5-2018-tt-bkhdt": "Đang áp dụng",
+  "39-2018-tt-byt": "Đang áp dụng",
+  "37-2018-tt-byt": "Hết hiệu lực",
   "78-2018-nd-cp": "Hết hiệu lực",
-  "6-2017-tt-bkhdt": "Chưa tải nội dung",
-  "4-2017-tt-bkhdt": "Chưa tải nội dung",
-  "2-2017-tt-bkhcn": "Chưa tải nội dung",
+  "6-2017-tt-bkhdt": "Hết hiệu lực",
+  "4-2017-tt-bkhdt": "Đang áp dụng · đã được sửa đổi",
+  "2-2017-tt-bkhcn": "Đang áp dụng",
   "183-2016-tt-btc": "Chưa tải nội dung",
-  "35-2016-tt-byt": "Đang áp dụng · một phần đã hết hiệu lực",
+  "35-2016-tt-byt": "Hết hiệu lực",
   "107-2016-nd-cp": "Hết hiệu lực",
-  "36-2016-nd-cp": "Chưa tải nội dung",
-  "19-2015-tt-bkhdt": "Chưa tải nội dung",
+  "36-2016-nd-cp": "Hết hiệu lực",
+  "19-2015-tt-bkhdt": "Hết hiệu lực",
   "190-2015-tt-btc": "Hết hiệu lực",
-  "10-2015-tt-bkhdt": "Chưa tải nội dung",
-  "7-2015-ttlt-bkhdt-btc": "Chưa tải nội dung",
+  "10-2015-tt-bkhdt": "Hết hiệu lực",
+  "7-2015-ttlt-bkhdt-btc": "Hết hiệu lực",
   "50-2014-tt-byt": "Chưa tải nội dung",
-  "63-2014-nd-cp": "Chưa tải nội dung",
+  "63-2014-nd-cp": "Đang áp dụng",
   "43-2013-qh13": "Hết hiệu lực",
-  "27-2013-tt-byt": "Chưa tải nội dung",
+  "27-2013-tt-byt": "Hết hiệu lực",
   "3207-2013-qd-byt": "Tham khảo",
-  "3906-2012-qd-byt": "Tham khảo"
+  "3906-2012-qd-byt": "Tham khảo",
+  "98-2025-nd-cp": "Đang áp dụng",
+  "138-2024-nd-cp": "Hết hiệu lực",
+  "69-2024-tt-btc": "Đang áp dụng · chưa đọc được ngày hiệu lực",
+  "21-2022-tt-bkhdt": "Chưa tải nội dung",
+  "20-2022-tt-bkhdt": "Chưa tải nội dung",
+  "9-2022-tt-byt": "Chưa tải nội dung",
+  "15-2022-tt-bkhdt": "Đang áp dụng · một phần đã hết hiệu lực",
+  "12-2022-tt-bkhdt": "Chưa tải nội dung",
+  "9-2020-tt-bkhdt": "Chưa tải nội dung",
+  "95-2020-nd-cp": "Chưa tải nội dung",
+  "7-2016-tt-bkhdt": "Hết hiệu lực",
+  "8-2016-qd-ttg": "Đang áp dụng · chưa đọc được ngày hiệu lực",
+  "5-2015-tt-bkhdt": "Đang áp dụng"
  },
  "log": [
   {
@@ -1544,6 +1557,294 @@
    "id": "107-2016-nd-cp",
    "k": "st",
    "x": "107/2016/NĐ-CP: Chưa tải nội dung ⇒ Hết hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "25-2026-tt-byt",
+   "k": "st",
+   "x": "25/2026/TT-BYT: Chưa tải nội dung ⇒ Đang áp dụng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "3634-2025-qd-byt",
+   "k": "st",
+   "x": "3634/QĐ-BYT: Chưa tải nội dung ⇒ Đang áp dụng · chưa đọc được ngày hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "3517-2025-qd-byt",
+   "k": "st",
+   "x": "3517/QĐ-BYT: Chưa tải nội dung ⇒ Đang áp dụng · chưa đọc được ngày hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "98-2025-nd-cp",
+   "k": "moi",
+   "x": "Văn bản mới: 98/2025/NĐ-CP — Quy định việc lập dự toán, quản lý, sử dụng và quyết toán chi thường xuyên ngân sách nhà nước để mua sắm, sửa chữa, cải "
+  },
+  {
+   "d": "2026-12-16",
+   "id": "51-2024-qh15",
+   "k": "st",
+   "x": "51/2024/QH15: Đang áp dụng ⇒ Đang áp dụng · một phần đã hết hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "138-2024-nd-cp",
+   "k": "moi",
+   "x": "Văn bản mới: 138/2024/NĐ-CP — Quy định việc lập dự toán, quản lý, sử dụng chi thường xuyên ngân sách nhà nước để mua sắm tài sản, trang thiết bị; cải "
+  },
+  {
+   "d": "2026-12-16",
+   "id": "23-2024-tt-byt",
+   "k": "st",
+   "x": "23/2024/TT-BYT: Đang áp dụng ⇒ Đang áp dụng · đã được sửa đổi"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "69-2024-tt-btc",
+   "k": "moi",
+   "x": "Văn bản mới: 69/2024/TT-BTC — Quy định danh mục hàng hóa, dịch vụ áp dụng mua sắm tập trung cấp quốc gia"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "7-2024-tt-bkhdt",
+   "k": "st",
+   "x": "07/2024/TT-BKHĐT: Chưa tải nội dung ⇒ Đang áp dụng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "6-2024-tt-bkhdt",
+   "k": "st",
+   "x": "06/2024/TT-BKHĐT: Chưa tải nội dung ⇒ Đang áp dụng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "1-2024-tt-bkhdt",
+   "k": "st",
+   "x": "01/2024/TT-BKHĐT: Chưa tải nội dung ⇒ Hết hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "96-2023-nd-cp",
+   "k": "st",
+   "x": "96/2023/NĐ-CP: Chưa tải nội dung ⇒ Đang áp dụng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "21-2023-tt-byt",
+   "k": "st",
+   "x": "21/2023/TT-BYT: Chưa tải nội dung ⇒ Đang áp dụng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "10-2023-tt-byt",
+   "k": "st",
+   "x": "10/2023/TT-BYT: Chưa tải nội dung ⇒ Đang áp dụng · chưa đọc được ngày hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "7-2023-nd-cp",
+   "k": "st",
+   "x": "07/2023/NĐ-CP: Chưa tải nội dung ⇒ Đang áp dụng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "15-2023-qh15",
+   "k": "st",
+   "x": "15/2023/QH15: Chưa tải nội dung ⇒ Đang áp dụng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "21-2022-tt-bkhdt",
+   "k": "moi",
+   "x": "Văn bản mới: 21/2022/TT-BKHĐT — Quy định chi tiết về lập hồ sơ mời thầu dịch vụ phi tư vấn đối với gói thầu thuộc phạm vi điều chỉnh của Hiệp định Đối t"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "20-2022-tt-bkhdt",
+   "k": "moi",
+   "x": "Văn bản mới: 20/2022/TT-BKHĐT — Quy định chi tiết về lập hồ sơ mời thầu dịch vụ tư vấn đối với gói thầu thuộc phạm vi điều chỉnh của Hiệp định Đối tác T"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "9-2022-tt-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 09/2022/TT-BYT — Quy định chi tiết mẫu hồ sơ mời thầu mua sắm dược liệu và vị thuốc cổ truyền tại cơ sở y tế công lập"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "15-2022-tt-bkhdt",
+   "k": "moi",
+   "x": "Văn bản mới: 15/2022/TT-BKHĐT — Quy định chi tiết về lập hồ sơ mời thầu xây lắp đối với gói thầu thuộc phạm vi điều chỉnh của Hiệp định Đối tác Toàn diệ"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "12-2022-tt-bkhdt",
+   "k": "moi",
+   "x": "Văn bản mới: 12/2022/TT-BKHĐT — Quy định chi tiết về lập hồ sơ mời thầu mua sắm hàng hóa đối với gói thầu thuộc phạm vi điều chỉnh của Hiệp định Đối tác"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "8-2022-tt-bkhdt",
+   "k": "st",
+   "x": "08/2022/TT-BKHĐT: Chưa tải nội dung ⇒ Đang áp dụng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "35-2021-tt-byt",
+   "k": "st",
+   "x": "35/2021/TT-BYT: Chưa tải nội dung ⇒ Đang áp dụng · chưa đọc được ngày hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "6-2021-tt-bkhdt",
+   "k": "st",
+   "x": "06/2021/TT-BKHĐT: Chưa tải nội dung ⇒ Hết hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "56-2021-nd-cp",
+   "k": "st",
+   "x": "56/2021/NĐ-CP: Chưa tải nội dung ⇒ Đang áp dụng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "9-2020-tt-bkhdt",
+   "k": "moi",
+   "x": "Văn bản mới: 09/2020/TT-BKHĐT — Quy định chi tiết lập hồ sơ mời thầu mua sắm hàng hóa đối với gói thầu thuộc phạm vi điều chỉnh của Hiệp định Đối tác To"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "95-2020-nd-cp",
+   "k": "moi",
+   "x": "Văn bản mới: 95/2020/NĐ-CP — Hướng dẫn thực hiện về đấu thầu mua sắm theo Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "5-2020-tt-bkhdt",
+   "k": "st",
+   "x": "05/2020/TT-BKHĐT: Chưa tải nội dung ⇒ Đang áp dụng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "3-2020-nd-cp",
+   "k": "st",
+   "x": "03/2020/NĐ-CP: Chưa tải nội dung ⇒ Hết hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "11-2019-tt-bkhdt",
+   "k": "st",
+   "x": "11/2019/TT-BKHĐT: Chưa tải nội dung ⇒ Đang áp dụng · một phần đã hết hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "17-2019-qd-ttg",
+   "k": "st",
+   "x": "17/2019/QĐ-TTg: Chưa tải nội dung ⇒ Đang áp dụng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "169-2018-nd-cp",
+   "k": "st",
+   "x": "169/2018/NĐ-CP: Chưa tải nội dung ⇒ Hết hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "5-2018-tt-bkhdt",
+   "k": "st",
+   "x": "05/2018/TT-BKHĐT: Chưa tải nội dung ⇒ Đang áp dụng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "39-2018-tt-byt",
+   "k": "st",
+   "x": "39/2018/TT-BYT: Chưa tải nội dung ⇒ Đang áp dụng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "37-2018-tt-byt",
+   "k": "st",
+   "x": "37/2018/TT-BYT: Chưa tải nội dung ⇒ Hết hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "6-2017-tt-bkhdt",
+   "k": "st",
+   "x": "06/2017/TT-BKHĐT: Chưa tải nội dung ⇒ Hết hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "4-2017-tt-bkhdt",
+   "k": "st",
+   "x": "04/2017/TT-BKHĐT: Chưa tải nội dung ⇒ Đang áp dụng · đã được sửa đổi"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "2-2017-tt-bkhcn",
+   "k": "st",
+   "x": "02/2017/TT-BKHCN: Chưa tải nội dung ⇒ Đang áp dụng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "35-2016-tt-byt",
+   "k": "st",
+   "x": "35/2016/TT-BYT: Đang áp dụng · một phần đã hết hiệu lực ⇒ Hết hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "7-2016-tt-bkhdt",
+   "k": "moi",
+   "x": "Văn bản mới: 07/2016/TT-BKHĐT — Quy định chi tiết lập hồ sơ mời thầu, hồ sơ yêu cầu mua sắm hàng hóa đối với đấu thầu qua mạng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "36-2016-nd-cp",
+   "k": "st",
+   "x": "36/2016/NĐ-CP: Chưa tải nội dung ⇒ Hết hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "8-2016-qd-ttg",
+   "k": "moi",
+   "x": "Văn bản mới: 08/2016/QĐ-TTg — Quy định việc mua sắm tài sản nhà nước theo phương thức tập trung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "19-2015-tt-bkhdt",
+   "k": "st",
+   "x": "19/2015/TT-BKHĐT: Chưa tải nội dung ⇒ Hết hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "10-2015-tt-bkhdt",
+   "k": "st",
+   "x": "10/2015/TT-BKHĐT: Chưa tải nội dung ⇒ Hết hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "7-2015-ttlt-bkhdt-btc",
+   "k": "st",
+   "x": "07/2015/TTLT-BKHĐT-BTC: Chưa tải nội dung ⇒ Hết hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "5-2015-tt-bkhdt",
+   "k": "moi",
+   "x": "Văn bản mới: 05/2015/TT-BKHĐT — Quy định chi tiết lập hồ sơ mời thầu mua sắm hàng hóa"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "63-2014-nd-cp",
+   "k": "st",
+   "x": "63/2014/NĐ-CP: Chưa tải nội dung ⇒ Đang áp dụng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "27-2013-tt-byt",
+   "k": "st",
+   "x": "27/2013/TT-BYT: Chưa tải nội dung ⇒ Hết hiệu lực"
   }
  ]
 }

@@ -1,0 +1,2861 @@
+BỘ KÉ HOẠCH VÀ ĐÁUTƯ CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM
+- BỘ TÀI CHÍNH Độc lập - Tự do - Hạnh phúc
+
+Só0Ÿ/2015/TTLT-BKHĐT-BTC Hà Nội, ngày tháng 3 năm 2015
+
+CONG [HỎNG TIN ĐIỆN TỬ CHÍNH PHÙ]
+Ngày... .4; 3/4) _Ắ | THÔNG TƯ LIÊN TỊCH
+Quy định chỉ tiết việc cung cấp, đăng tải thông tin về đấu thầu
+và lựa chọn nhà thầu qua mạng
+__ Căn cứ Luật Đấu thâu số 43/2013/QH13 ngày 26 tháng l1 năm 2013 của
+
+Quốc hội;
+
+Căn cứ Luật Đâu tư công số 49/2014/QH13 ngày 18 tháng 6 năm 2014
+của Quốc hội;
+
+Căn cứ Luật Giao dịch điện tử số 51/2005/QH11 ngày 29 tháng l1] năm
+2005;
+
+Căn cứ Nghị định số 63/2014/NĐ-CP ngày 26 tháng 6 năm 2014 của
+Chính phú quy định chỉ tiết thi hành một sô điêu của Luật Đầu thấu về lựa chọn
+nhà thầu,
+
+Căn cứ Nghị định số 26/2007/NĐ-CP ngày 15 tháng 02 năm 2007 của
+Chính phủ quy định chỉ tiêt thi hành Luật Giao dịch điện tử về chữ ký số và dịch
+vụ chứng thực chữ ký số;
+
+Căn cứ Nghi đinh số 1 70/2013/NĐ-CP ngày 13 tháng l1Ì năm 2013 của
+Chính phủ sửa đối bô sung một số điễu của Nghị định sô 26/2007/NĐ-CP ngày
+15 thắng 02 năm 2007 của Chỉnh phủ quy định chỉ tiết thi hành Luật Giao dịch
+điện tử về chữ lý sô và dịch vụ chứng thực chữ ký số;
+
+Căn cứ Nghị định số 30/2015/NĐ-CP ngày 17 tháng 3 năm 2015 của
+Chính phủ q12 định chỉ tiệt thi hành một số điệu của Luật Đầu thâu về lựa chọn
+nhà đấu tư;
+
+Căn cứ Nghị định số 116/2008/NĐ-CP ngày 14 tháng 11 năm 2008 của
+Chính phú quy định chức năng, nhiệm vụ, quyên hạn và cơ cấu tổ chức của Bộ
+Ké hoạch và Đầu tư,
+
+Căn cứ Nghị định số 215/2013/NĐ-CP ngày 23 tháng 12 năm 2013 của
+Chính phủ quy định chức năng, nhiệm vụ, quyên hạn và cơ cấu tổ chúc của Bộ
+Tài chính.
+
+Bộ trưởng Bộ Kế hoạch và Đảu tư và Bộ trưởng Bộ Tài chính ban hành
+Thông tư liên tịch quy định chỉ tiết việc cung cắp, đăng tải thông tin về đấu thâu
+và lựa chọn nhà thâu qua mạng ý
+
+l
+Chương Í :
+QUY ĐỊNH CHƯNG
+Điều 1. Phạm vi điều chỉnh
+
+— 1. Thông tư này quy định việc cung cấp, đăng tải các thông tín về đầu
+thâu trên Hệ thống mạng đầu thâu quôc gia, Báo Đâu thâu, bao gồm các thông
+tin về đầu thâu quy định tại Khoản 1 Điều 8 của Luật Đâu thâu, trừ các thông tin
+đối với những dự án, gói thâu thuộc danh mục bí mật nhà nước quy định tại
+Khoản 4 Điều 7 của Nghị định sô 63/2014/NĐ-CP. ngày 26 tháng 6 năm 2014
+của Chính phủ quy định chỉ tiệt thí hành một số điều của Luật Đầu thâu về lựa
+chọn nhà thâu (sau đây gọi là Nghị định số 63/2014/NĐ-CP).
+
+Ộ 2, Thông tư này quy định việc lựa chọn nhà thầu qua mạng đối với các gói
+thâu dịch vụ phi tự vẫn, mua sắm hàng hóa, xây lắp áp dụng hình thức lựa chọn _
+nhà thâu là đầu thâu. rộng rãi, đầu thâu hạn chê, chào hàng cạnh tranh trong nước
+theo phương thức đầu thâu một giai đoạn một túi hề sơ quy định tại Điều 2Š của
+Luật Đâu thâu.
+
+Điều 2. Đấi tượng áp dụng
+
+Ộ 1. Tế chức, cá nhân liên quan đến việc cung cấp, đăng tải thông tin về đâu
+thầu và lựa chọn nhà thâu qua mạng thuộc phạm vì điêu chỉnh quy định tại Điêu
+
+1 của Thông tư nảy.
+
+2. Tổ chức, cá nhân có hoạt động đấu thầu không thuộc phạm li điều
+chỉnh quy định tại Điều 1 của Thông tư này được chọn áp dụng việc cung câp,
+đăng tải thông tin về đầu thâu trên Hệ thông mạng đấu thầu quốc gia, Báo Đâu
+thầu hoặc chọn áp dụng lựa chọn nhà thâu qua mạng.
+
+Điều 3. Giải thích từ ngữ
+
+Trong Thông tư này, các từ ngữ đưới đây được hiểu như sau:
+
+1. Hệ thống mạng đấu thầu quốc gia là hệ thống công nghệ thông tin do
+
+Cục Quản lý đâu thâu, Bộ Kế hoạch và Đâu tư xây dựng, quản lý và vận hành có
+địa chỉ http :/muasamcong.mpl.gov.Vn nhằm mục đích thông nhât quản lý thông
+tin về đâu thâu và thực hiện đâu thâu qua mạng theo quy định tại Khoản 26 Điêu
+4 Luật Đầu thâu.
+
+` 2. Tổ chức vận hành Hệ thông mạng đấu thấu quốc gia theo quy định tại
+Điều 85 Luật Đấu thâu là Cục Quản lý đâu thâu, Bộ Kế hoạch và Đâu tư.
+Trường hợp đơn Vị trực thuộc Cục Quản lý đấu thầu, Bộ Kê hoạch và Đầu tư
+được thành lập để thực hiện chức năng quản lý và vận hành Hệ thống mạng đầu
+thâu quốc gia thì đơn vị này là Tô chức vận hành Hệ thông mạng đầu thâu quốc
+g1a.
+
+3. Tổ chức Cung cấp dịch vụ chứng thực chữ kỷ số dùng trong Hệ thống
+mạng đâu thâu quốc gia là Tổ chức vận hành Hệ thông mạng đầu thâu quốc gia
+hoặc tô chức cung cập dịch vụ chứng thực chữ ký sô công cộng tương thích với
+Hệ thống mạng đầu thâu quộc CN
+
+2
+4. Văn bản điện fứ là văn bản dưới dạng điện tử được soạn thảo, gửi, nhận
+và lưu trữ trên Hệ thông mạng đầu thâu quốc gia, bao gồm: kế hoạch lựa chọn
+nhà thâu, kê hoạch lựa chọn nhà đâu tư; thông tin dự án đầu tư theo hình thức
+đôi tác công tư (PPP), danh mục dự án đâu tư có sử dụng đất; thông báo mời
+quan tâm, thông báo mời sơ tuyên, thông báo mời thầu, thông báo mời chào
+hàng: “hô Sơ mời SƠ. tuyên, hỗ sơ mời thầu, hồ sơ mời quan tâm, hồ sơ yêu cầu,
+yêu câu báo giá; hỗ sơ dự sơ tuyên, hỗ sơ dự thầu, hồ sơ quan tâm, hồ sơ đề
+xuât, báo giá; biên bản mở thâu, biên bản mở hồ sơ đề xuất, báo giá; báo cáo
+đánh giá hô sơ dự thâu, báo cáo đánh giá hồ sơ đề xuất, báo cáo đánh giá các
+báo giá, báo cáo thâm định (đôi với lựa chọn nhà thầu qua mạng); danh sách
+ngăn; kêt quả lựa chọn nhà thâu, kết quả lựa chọn nhà đầu tư và các văn bản
+dưới dạng điện tử khác được trao đổi giữa bên mời thầu và nhà thầu trong quá
+trình cung câp, đăng tải thông tin về đầu thâu và lựa chọn nhà thầu qua mạng.
+
+5. Chứng thư số sử dụng trong Hệ thống mạng đấu thâu quốc gia là
+chứng thư sô do tô chức cung câp dịch vụ chứng thực chữ ký số theo quy định
+tại Khoản 3 Điêu này cấp. Chứng thư số có hiệu lực là chứng thư số chưa hết
+hạn, không bị tạm dừng, hủy hoặc thu hồi.
+
+6. Lịch. sử giao địch của người sử dụng trên Hệ thống mạng đấu thầu quốc
+gia là bản ghi thông tin gửi, nhận dữ liệu giao dịch của người đó trên Hệ thống
+mạng đấu thầu quốc gia.
+
+7. Hướng dẫn sử dụng là các văn bản điện tử hướng dẫn chỉ tiết tại
+“Hướng dân sử dụng” trên trang chủ đề người sử dụng thực hiện các giao dịch
+trên Hệ thống mạng đấu thầu quốc gia.
+
+Điều 4. Tính hợp lệ của văn bản điện tử trên Hệ thống mạng đấu thầu
+quốc gia
+
+1. Văn bản điện tử theo quy định tại Khoản 4 Điều 3 của Thông tư này
+được chủ đầu tư, bên mời thầu, nhà thầu và nhà đầu tư phát hành dưới dạng điện
+tử thì được xem là văn bản gốc, có giá trị pháp lý để làm cơ sở đối chiếu, so
+sánh, xác thực phục vụ công tác đánh giá, giám sát, thâm định, thanh tra, kiêm
+tra, kiểm toán, thanh toán và giải ngân đảm bảo thống nhất quản lý thông tin về
+đấu thầu theo Khoản 26 Điều 4 Luật Đấu thầu.
+
+2. Các tổ chức, cá nhân khi thực hiện đánh giá, giám sát, thầm định, thanh
+tra, kiểm tra, kiểm toán, thanh toán trong quá trình lựa chọn nhà thâu không
+được yêu cầu cung cấp văn bản giấy khi các tổ chức, cá nhân này có thê tra cứu,
+xem văn bản điện tử tương ứng trên Hệ thống mạng đấu thầu quốc gia trừ
+trường hợp cần kiểm tra, xác nhận văn bản gốc đối với các văn bản mà chủ đầu
+tư, bên mời thầu, nhà thầu và nhà đầu tư không thể phát hành dưới dạng điện tử
+(như thư bảo lãnh, hợp đồng tương tự, báo cáo tài chính đã được kiêm toán, giây
+phép bán hàng).
+
+3. Văn bản điện tử được gửi đến Hệ thống mạng đấu thầu quốc gia chỉ
+được coi là có giá trị khi đã gửi thành công mà Hệ thông mạng đâu thâu quôc
+gia nhận được và có phản hồi (ngay sau khi nhận được). Thời gian gửi, nhận các
+
+3
+văn bản điện tử được xác định căn cứ theo thời gian ghỉ lại trên Hệ thống mạng
+đấu thầu quốc gia và không thể bị chỉnh sửa bởi Tô chức vận hành Hệ thông
+mạng đấu thầu quốc gia hay bất kỳ tô chức, cá nhân nào.
+
+4. Hệ thống mạng đấu thầu quốc gia phải thông báo cho người gửi văn
+bản điện tử tình trạng gửi (thành công hay không thành công) khi họ gửi văn bản
+điện tử lên Hệ thông mạng đâu thâu quôc gia. :
+
+5. Bên mời thầu, nhà thầu, nhà đầu tư, Tổ chức vận hành Hệ thống mạng
+đầu thầu quốc gia truy xuất lịch sử các giao dịch của mình trên Hệ thông mạng
+đấu thầu quốc gia (bao gồm thông tin về thời điêm, người gửi, người nhận, tỉnh
+trạng gửi văn bản điện tử và các thông tin khác). Thông tin vê lịch sử giao dịch
+được sử dụng để giải quyêt tranh chấp (nêu có) về việc gửi, nhận văn bản điện
+tử trên Hệ thông mạng đâu thâu quôc gia.
+
+Điều 5. Điều kiện về hạ tầng công nghệ thông tin
+
+Để tham gia Hệ thống mạng đấu thầu quốc gia, bên mời thầu, nhà thầu,
+nhà đầu tư phải đáp ứng yêu câu về hạ tâng công nghệ thông tin như sau:
+
+1. Đường truyền Internet:
+
+a) Có kết nối đến Hệ thống mạng đấu thầu quốc gia;
+
+b) Mở các cổng (port): 8070, 8080, 8081, 8082, 4502, 4503, 9000.
+
+2. Yêu cầu máy tính:
+
+a) Hệ điều hành: Windows;
+
+b) Trình duyệt Internet Explorer.
+
+Điều 6. Đăng ký tham gia Hệ thống mạng đấu thầu quốc gia
+
+1, Đối với bên mời thầu
+
+a) Quy trình đăng ký:
+
+Bên mời thầu thực hiện đăng ký tham gia Hệ thống mạng đấu thầu quốc
+gia theo các bước sau:
+
+___“ Bước Ì: Nhắn nút “Đăng ký” trên trang chủ Hệ thống mạng đấu thầu
+quôc gia đê thực hiện đăng ký tư cách bên mời thâu trên Hệ thông mạng đâu
+thâu quốc gia và gửi hô sơ đăng ký trực tiệp hoặc theo đường bưu điện đên Tô
+chức vận hành Hệ thông mạng đâu thâu quôc gia;
+
+- Bước 2: Kiểm tra trạng thái phê duyệt đăng ký;
+
+- Bước 3: Nhận chứng thư SỐ;
+
+- Bước 4: Đăng ký thông tin người sử dụng chứng thư số.
+
+b) Hồ sơ đăng ký bao gồm:
+
+- Đơn đăng ký bên mời thầu (do Hệ thống mạng đấu thầu quốc gia tạo ra
+trong quá trình khai báo thông tin ở bước 1 Điêm a Khoản này); «„
+
+Á
+- Bản chụp Quyết định thành lập hoặc Giấy chứng nhận đăng ký kinh
+doanh hoặc Giây chứng nhận đăng ký doanh nghiệp của bên mời thầu đăng ký;
+
+- Bản chụp Giấy chứng minh nhân dân hoặc hộ chiếu của người đại diện
+theo pháp luật của bên mời thầu đăng ký;
+
+c) Xử lý hồ sơ đăng ký
+
+Trong thời hạn 02 ngày làm việc kể từ khi nhận được hỗ sơ đăng ký, Tổ
+chức vận hành Hệ thông mạng đâu thâu quôc Bia kiêm tra, đôi chiêu tính chính
+xác của bản đăng ký điện tử trên Hệ thông và hô sơ đăng ký băng văn bản do
+bên mời thâu gửi đên. Trường hợp hỗ sơ hợp lệ, bên mời thâu được đăng ký
+tham gia Hệ thông mạng đâu thâu quốc gia. Trường hợp hô sơ chưa hợp lệ, Tổ
+chức vận hành Hệ thông mạng đầu thâu quôc gia có trách nhiệm thông báo lý do
+trên Hệ thông mạng đâu thầu quốc gia và hướng dân bên mời thâu bố sung, sửa
+đôi hô sơ, bán đăng ký cho phù hợp.
+
+D_ Chỉ tiết các bước thực hiện theo Hướng dẫn sử dụng trên trang chủ Hệ
+thông mạng đâu thâu quốc gia và hỗ trợ của Tổ chức vận hành Hệ thông mạng
+đâu thâu quốc gia.
+
+d) Thay đổi, bổ sung thông tin đã đăng ký trên Hệ thống mạng đấu thầu
+quốc gia theo các bước sau:
+
+- Bước 1: Đăng nhập vào Hệ thống mạng đấu thầu quốc gia;
+
+- Bước 2: Thực hiện chỉnh sửa, bổ sung thông tin đã đăng ký;
+
+- Bước 3: Gửi văn bản để nghị thay đổi, bỗ sung thông tin và các văn bản
+có liên quan đến việc thay đổi, bổ sung thông tin đên Tô chức vận hành Hệ
+thống mạng đấu thầu quôc gia.
+
+Trong thời hạn 02 ngày làm việc kế từ khi nhận được văn bản đề nghị
+thay đối, bỗ sung thông tin đã đăng ký và các văn bản có liên quan, Tô chức vận
+hành Hệ thống mạng đấu thầu quốc gia kiêm tra tính chính xác của việc thay
+đổi, bố sung trên mạng và thông tin thay đôi, bô sung băng văn bản do bên mời
+thầu gửi đến và chấp thuận việc thay đôi, bô sung trường hợp thông tin chính
+xác. Trường hợp thông tin thay đôi, bô sung trên mạng và trong văn bản không
+phù hợp, Tổ chức vận hành IIệ thông mạng đâu thâu quôc gia có trách nhiệm
+thông báo trên Hệ thông mạng đâu thâu quốc gia và hướng dẫn bên mời thầu sửa
+đôi cho phù hợp.
+
+2. Đối với nhà thầu, nhà đầu tư
+
+a) Quy trình đăng ký:
+
+Nhà thầu, nhà đầu tư thực hiện đăng ký tham gia Hệ thống mạng đấu thầu
+quốc gia theo các bước sau:
+
+- Bước 1: Nhắn nút “Đăng ký” trên trang chủ Hệ thống mạng đấu thâu
+quốc gia để thực hiện đăng ký tư cách nhà thâu trên Hệ thông mạng đâu thâu
+quốc gia và gửi hồ sơ đăng ký trực tiệp hoặc theo đường bưu điện đên Tô chức
+vận hành Hệ thông mạng đâu thâu quốc gia; +
+
+5
+- Bước 2: Thanh toán chi phí tham gia Hệ thống mạng đấu thầu quốc gia
+theo quy định tại Điểm a Khoản 1 Điêu 31 của Thông tư này;
+
+- Bước 3: Kiểm tra trạng thái phê duyệt đăng ký;
+
+- Bước 4: Nhận chứng thư số;
+
+- Bước 5: Đăng ký thông tin người sử dụng chứng thư SỐ.
+
+b) Hồ sơ đăng ký bao gồm:
+
+- Đơn đăng ký nhà thầu (do Hệ thống mạng đấu thầu quốc gia tạo ra trong
+quá trình khai báo thông tin ở bước 1 Điểm a Khoản này);
+
+- Bản chụp Quyết định thành lập hoặc Giấy chứng nhận đăng ký kinh
+doanh hoặc Giấy chứng nhận đăng ký doanh nghiệp của nhà thâu, nhà đầu tư
+đăng ký;
+
+- Bản chụp Giấy chứng minh nhân dân hoặc hộ chiếu của người đại diện
+theo pháp luật của nhà thâu, nhà đâu tư đăng ký.
+
+c) Xử lý hồ sơ đăng ký
+
+Trong thời hạn 02 ngày làm việc kể từ khi nhận được hồ sơ đăng ký, Tổ
+chức vận hành Hệ thông mạng đầu thâu quốc gia kiêm tra, đôi chiêu tính chính
+xác của đơn đăng ký nhà thâu, nhà đầu tư trên Hệ thông và hô sơ đăng ký băng
+văn bản do nhà thầu, nhà đầu tư gửi đên. Trường hợp hồ sơ hợp lệ, nhà thâu, nhà
+đầu tư được đăng ký tham gia Hệ thông mạng đầu thâu quôc gia. Trường hợp hô
+sơ chưa hợp lệ, Tổ chức vận hành Hệ thông mạng đâu thâu quôc gia có trách
+nhiệm thông báo lý do trên Hệ thông mạng đấu thầu quốc gia và hướng dân nhà
+thầu, nhà đầu tư bố sung, sửa đôi hô sơ, bản đăng ký cho phù hợp.
+
+đ) Thay đổi, bổ sung thông tin đã đăng ký:
+
+- Bước 1: Đăng nhập vào Hệ thống mạng đâu thầu quốc gia;
+
+- Bước 2: Thực hiện chỉnh sửa, bổ sung thông tin đã đăng ký;
+
+- Bước 3: Gửi văn bản đề nghị thay đổi, bố sung thông tin và các văn bản
+có liên quan đên việc thay đổi, bổ sung thông tin đên Tô chức vận hành Hệ
+thông mạng đầu thâu quốc gia. |
+
+Trong thời hạn 02 ngày làm việc kể từ khi nhận được văn bản đề nghị
+thay đối, bỗ sung thông tin đã đăng ký và các văn bản có liên quan, Tô chức vận
+hành Hệ thông mạng đâu thâu quốc gia kiêm tra tính chính xác của việc thay
+đôi, bộ sung trên mạng và thông tin thay đôi, bộ sung băng văn bản do nhà thầu,
+nhà đâu tư gửi đên và chấp thuận việc thay đổi, bố sung trường hợp thông tin
+chính xác. Trường hợp thông tin thay đôi, bỗ sung trên mạng và trong văn bản
+không phù hợp, Tô chức vận hành Hệ thông mạng đấu thâu quốc gia có trách
+nhiệm thông báo trên Hệ thông mạng đầu thâu quôc gia và hướng dẫn nhà thầu,
+nhà đâu tư sửa đôi cho phù hợp. s
+
+l 6
+Chỉ tiết các bước thực hiện theo Hướng dẫn sử đựng được đăng tải trên
+trang chủ Hệ thông mạng đâu thâu quốc gia và hỗ trợ của Tổ chức vận hành Hệ
+thông mạng đâu thâu quốc gia.
+
+3. In bản xác nhận đã đăng ký tham gia Hệ thống mạng đấu thầu quốc gia
+
+Bên mời thầu, nhà thầu và nhà đầu tư sau khi hoàn thành đăng ký có thể
+tự In bản xác nhận đã đăng ký tham gia Hệ thông mạng đấu thầu quốc gia trực
+tiếp trên Hệ thông mạng đấu thầu quốc gia.
+
+Ö__ Chị tiết các bước in bản xác nhận đã đăng ký tham gia Hệ thống mạng
+đâu thâu quộc gia thực hiện theo Hướng dấn sử dụng được đăng tải trên trang
+chủ Hệ thông mạng đâu thâu quốc gia.
+
+Điều 7. Chứng thư số khi tham gia Hệ thống mạng đấu thầu quốc gia
+
+1. Bên mời thầu, nhà thầu, nhà đầu tư sẽ được Tổ chức vận hành Hệ thống
+mạng đâu thâu quốc gia câp 01 chứng thư số khi thực hiện đăng ký (một lân)
+tham gia Hệ thông mạng đâu thâu quốc gia theo quy định tại Điều 6 của Thông
+tư này.
+
+2. Căn cứ vào điều kiện thực tế, Bộ Kế hoạch và Đầu tư hướng dẫn chỉ
+tiệt việc sử dụng chứng thư sô do các tổ chức cung cập dịch vụ chứng thực chữ
+ký sô công cộng câp trong Hệ thông mạng đâu thầu quốc gia.
+
+Điều 8. Quản lý chứng thư số đối với Hệ thống mạng đấu thầu quốc
+gia
+
+1. Nội dung chứng thư số bao gồm:
+
+a) Tên tô chức cung cấp dịch vụ chứng thực chữ ký số; :
+
+b) Tên của tô chức, cá nhân sử dụng chứng thư số;
+
+c) Thông tin thời hạn có hiệu lực của chứng thư SỐ;
+
+d) Các thông tin khác cho mục đích quản lý, sử dụng, an toàn, bảo mật do
+tổ chức cung cập dịch vụ chứng thực chữ ký số quy định.
+
+2. Thời hạn có hiệu lực của chứng thư số là 01 năm kế từ ngày chứng thư
+số được cấp. Tổ chức, cá nhân sử dụng chứng thư sô tự gia hạn thời gian hiệu
+lực của chứng thư sô theo quy định tại Khoản 3 Điêu này.
+
+3. Gia hạn thời gian hiệu lực của chứng thư số
+
+a) Việc gia hạn thời gian hiệu lực chỉ áp dụng đối với chứng thư số chưa
+bị hủy bỏ, chứng thư sô chưa hệt hạn và chứng thư sô được cấp theo quy định tại
+Khoản 1, Khoản 2 Điêu 6 của Thông tư này;
+
+b) Việc gia hạn thời gian hiệu lực của chứng thư số chỉ được thực hiện -
+trong khoảng thời gian 30 ngày trước ngày chứng thư sô hệt hiệu lực;
+
+e) Thời hạn hiệu lực sau mỗi lần già hạn của chứng thư số là 01 năm, kế
+từ ngày gia hạn.
+
+4. Hủy chứng thư số+
+
+7
+a) Hủy chứng thư số được thực hiện trong những trường hợp sau:
+
+- Phát hiện hoặc nghi ngờ chứng thư số bị mất, bị hỏng, bị đánh cắp hoặc
+bị sao chép trái phép;
+
+- Người được giao quản lý chứng thư số để tham gia Hệ thông mạng đâu
+thầu quốc gia không còn làm việc tại tô chức, cá nhân được cập chứng thư sỐ
+hoặc đã chuyên công tác khác;
+
+- Tổ chức, cá nhân không còn nhu cầu sử dụng chứng thư số.
+
+b) Chỉ có thể thực hiện hủy chứng thư số khi chứng thư số còn hiệu lực.
+
+c) Tổ chức, cá nhân tự hủy chứng thư số của mình trong các trường hợp
+quy định tại Điểm a Khoản này.
+
+5. Thay đổi thiết bị lưu chứng thư số
+
+a) Tổ chức, cá nhân có trách nhiệm lưu giữ chứng thư SỐ của mình. Mọi
+hành động mật cắp, hỏng hóc hoặc sao chép chứng thư sô do lỗi của tô chức, cá
+nhân sẽ không thuộc phạm vi trách nhiệm của Tô chức vận hành Hệ thông mạng
+đâu thâu quốc gia;
+
+b) Tổ chức, cá nhân có thể sao chép chứng thư số và lưu trữ trên đĩa cứng,
+USB, thẻ thông minh hoặc các phương tiện lưu trữ thông tin khác.
+
+6. Thay đổi mật khẩu chứng thư số
+
+Tổ chức, cá nhân thực hiện việc thay đổi mật khẩu chứng thư số theo các
+bước trong Hướng dân sử dụng được đăng tải trên trang chủ của Hệ thông mạng
+đâu thâu quốc gia.
+
+7. Đăng ký thêm chứng thư số
+
+a) Căn cứ vào nhu cầu sử dụng, tổ chức, cá nhân tiến hành đăng ký thêm
+chứng thư sô đề tham gia Hệ thông mạng đâu thâu quôc gia;
+
+b) Chỉ những tổ chức, cá nhân đã tham gia Hệ thống mạng đấu thầu quốc
+gia mới được đăng ky thêm chứng thư sô.
+
+__ Chỉ tiết các bước thực hiện các Khoản 3, 4, 5, 6, 7 Điều này theo Hướng
+dán sử dụng trên trang chủ Hệ thông mạng đầu thầu quốc gia và hỗ trợ của Tô
+chức vận hành Hệ thông mạng đâu thâu quôc gia.
+
+. - Chương H ¬ -
+CUNG CÁP, ĐANG TÀI THONG TIN VỀ ĐAU THÁU
+NỌI DUNG THÔNG TTIN VỀ ĐẤU THÂU
+
+Điều 9. Loại thông tin, thời hạn và trách nhiệm cung cấp, đăng tải
+
+thông tin về đấu thầu trên Hệ thống mạng đấu thầu quốc gia, Báo Đấu thầuy
+§
+1. Loại thông tin; thời hạn cung cấp, đăng tải thông tin; tổ chức, cá nhân
+chịu trách nhiệm cung cấp, đăng tải thông tin về đấu thầu
+» — Tô chức, cá nhân
+An e Thời hạn cung cấ k
+STT Loại thông tỉ : Ệ cap, iu trá iê Ắ
+ạ1 thong tin đăng tải thông tin chịu trách nhiệm cuN§ cấp,
+đăng tải thông tin
+I | Cung cấp, đăng tải thông tin trên Hệ thống mạng đấu thầu quốc gia
+Bảo đảm thời điểm tự đăng tải
+Kê hoạch lựa chọn | thông tin trong vòng 07 TEŸY | HẠ x- xÀẠ XU V2 QUA, TYA
+nhà thảu, kế hoạch | làm việc, kể từ ngày văn bản | ấn mời thầu sự đăng tải trên Hệ
+lựa chọn nhà đầu tự phê duyệt kê hoạch lựa chọn nhà "On thang dâu thâu quốc gia
+thâu, nhà đầu tư được ban hành
+Thông báo mời quan
+tâm (đôi với lựa chọn
+| nhà thâu), thông báo
+mời sơ tuyển (đôi với
+lựa chọn nhà thâu,
+lựa chọn nhà đầu tư)
+Thông báo mời chào
+Mu ễ _ _—¬ Theo tiến độ tổ chức lựa chọn
+ˆ R x; „ra | nhà thầu, nhà đầu tư `
+3. | thông báo mời thâu - Bên mời thầu tự đăng tải trên
+(đôi với lựa chọn nhà Hệ thống mạng đấu thầu quốc
+thâu, lựa chọn nhà gia;
+đầu tư) „ H À £ ^
+- Báo Đâu thâu trích xuât thông
+Thông báo hủy, gia tin trên Hệ thông mạng đâu thâu
+hạn, điều chỉnh, đính quốc gia đề đăng tải 01 kỳ trên
+4 chính các thông tin Báo Đâu thâu trong vòng 02
+đã đăng tải ngày làm việc kê từ khi bên mời
+thâu tự đăng tải thông tin lên Hệ
+Danh sách ngắn (đối Bảo đảm thời điểm tự đăng tải | thông mạng đâu thâu quôc gia.
+với đưa chọn nha | thông tin trong vòng 07 ngày
+5 thầu. lựa chọn nhà làm việc, kỆ từ ngày văn bản
+đầu tr l phê duyệt danh sách ngắn được
+Ũ ban hành
+Bảo đảm thời điểm tự đăng tải
+Kết quả tưa chon nhà thông tin trong vòng 07 ngày
+thằ k nhà đầu tư làm việc, kê từ ngày văn bản:
+2u, Hà cạn phê duyệt kết quả lựa chọn nhà
+thầu, nhà đầu tư được ban hành
+Kết quả mở thâu đối ` ˆ , Bên mời thầu hoàn thành mở
+7 |với đấu thầu qua | Long thời hạn không quá 02 Í tà) trên Hệ thống mạng đấu
+mạng giờ sau thời điểm đóng thâu thầu quốc gia
+- Thời hạn các đơn vị gửi thông | - Các Bộ, cơ quan ngang Bộ, cơ
+Thông tin xử lý vi tin xử lý vi phạm pháp luật về | quan thuộc Chính phủ, cơ quan
+phạm pháp luật về | đầu thâu vê Bộ Kê hoạch và Đâu | khác ở Trung ương, Ủy ban
+đấu thầu l tư trong vòng 02 ngày làm việc, | nhân dân cấp tỉnh và người có
+kê từ ngày Quyết định xử lý vi | thâm quyên cung cấp cho Bộ Kê
+phạm pháp luật về đâu thâu | hoạch và Đâu tư để đăng tải %
+9
+| s— được ban hành; trên Hệ thông mạng đấu thâu
+- Bảo đảm thời điểm đăng tải | 1099 #14›
+- | thông tin trong vòng 03 ngày | - Báo Đấu thầu trích xuất thông
+: làm việc, kể từ ngày Bộ Kế | tin trên Hệ thống mạng đấu thầu
+: hoạch và Đầu tư nhận được | quốc gia để đăng tải 01 kỳ trên
+Quyết định xử lý vi phạm. Báo Đấu thầu trong vòng 02 |
+ngày làm việc, kê từ khi Bộ Kê '
+hoạch và Đầu tư đăng tải thông
+| tin lên Hệ thống mạng đấu thầu
+: quốc gia.
+- Thời hạn Bộ Kế hoạch và Đầu .
+tr nhận được thông tin trong
+vòng 07 ngày làm việc, kể từ | Các Bộ, cơ quan ngang Bộ, cơ
+ngày văn bản quy phạm pháp | quan thuộc Chính phủ, cơ quan
+. ọ | Văn bản quy phạm |_ Bảo đảm thời điểm đăng tải | nhân dân cấp tỉnh cung cấp cho
+| pháp luật về đầu thâu thông tỉn trong vòng 07 ngày Bộ Kế hoạch và Đầu từ dễ đăng
+làm việc, kể từ ngày Bộ Kế tải trên Hệ thông mạng đầu thâu ị
+hoạch và Đầu tư nhận được văn | 3Ö 81a
+bản quy phạm pháp luật về đầu
+ị thâu.
+Bảo đảm thời điểm tự đăng tải | sở Kế hoạch và Đầu tư tự đăng ¬
+" Danh mục (thông tin) thông in trong vòng 07 ngày tải trên Hệ thống mạng đấu thầu
+¬ !Ð Í qưán có sử dụng đất làm X kế từ ngày văn b án quốc gia
+k : phê duyệt danh mục dự án có sử
+' dụng đất được ban hành
+¡ F
+| Danh mục (thông tin) Bảo đảm thời điểm tự đăng tải | Sở Kế hoạch và Đầu tư, đơn vị '
+về dự án đầu tư theo thông tin trong vòng 07 ngày | chuyên môn làm đâu môi quản Ì
+1Ì [hình thức đối tác | làm việc, kể từ ngày văn bản | lý hoạt động đầu tư PPP tự đăng "
+: công từ (PPP) phê duyệt đề xuất dự án được tài thông tin dự án PPP lên Hệ ì
+banhành - thông mạng đầu thâu quốc gia Ị
+1
+: Nhà thầu, nhà đầu tư đăng ký :
+¡2 | Cơ sở đữ liệu về nhà tham gia Hệ thống mạng đấu
+ï thâu, nhà đầu tư , thầu quốc gia theo hướng dẫn tại
+Điều 6 của Thông tư này
+kì 2 + »°Ä x .*
+Thông tin và nhà li vn Mã đêm vi ây Bên mời thầu cung cấp cho Bộ
+„3 | thầu nhà đầu tư làm iệc kế tự ngày Bộ Hs Kế hoạch và Đầu tr đề đăng tải
+| nước ngoài trúng hoạch và Đầu tư nhân được văn trên Hệ thông mạng đầu thâu
+thầu tại Việt Nam bản Pu già -quốc gia
+Thông tin về cá nhân Bảo đảm thời điểm đăng tải | Bộ Kế hoạch và Đầu tư đăng tải
+. được cấp chứng chỉ thông tin trong vòng 10 ngày | thông tin trên Hệ thông mạng
+14 ^ À ^ làm việc, kể từ ngày Bộ Kế | đấu thầu quốc gia sau khi cấp
+: hành nghề hoạt động ¬ -& „ , , ư À ^ :
+đấu thầu hoạch và Đâu tư cấp chứng chỉ | chứng chỉ hành nghề hoạt động
+hành nghề hoạt động đấu thâu | đấu thầu
+' _. ... |Bảo đảm thời điểm đăng tải | Bộ Kế hoạch và Đầu tư đăng tải
+15 Thông tin giảng viên | thông tin trong vòng 10 ngày thông tin trên Hệ thông mạng .
+về đầu thâu làm việc, kể từ ngày Bộ Kế | đầu thâu quôc gia sau khi công
+: hoạch và Đầu tư công nhận là | nhận là giảng viên về đầu thầu
+: \
+1lđ
+mm mm". n —
+Bảo đảm thời điểm đăng tải | Bộ Kế hoạch và Đầu tư đăng tải
+l6 Thông tin cơ sở đào thông Jin trong vòng 03 "ngày thông tin trên Hệ thống mạng
+tạo về đầu thầu làm việc, kế từ ngày Bộ Kế | đấu thầu quốc gia sau khi công
+} hoạch và Đâu tư công nhận là cơ nhận là cơ sở đào tạo về đấu
+sở đào tạo về đấu thầu thầu
+N Cung cấp, đăng tái thông tin trên Báo Đấu thầu
+Thời hạn Báo Đấu thầu nhận
+Thông báo mời quan | được thông tin tối thiểu là 05
+1 | tâm, thông báo mời | ngày làm việc trước ngày dự
+Sơ tuyên kiến phát hành hồ sơ mời quan
+tâm, hồ sơ mời sơ tuyển
+Thời hạn Báo Đấu thầu nhận
+Thông báo mời chào | được thông tin tối thiểu là 05
+: 2 hàng, thông báo mời | ngày làm việc trước ngày dự | - Bên mời thầu cung cấp thông
+thầu kiến phát hành hồ sơ mời thâu, | tin cho Báo Đấu thầu để đăng
+hồ sơ yêu cầu tải; .
+Thời hạn Báo Đấu thầu nhận | - Páo Đâu thâu đăng tải 01 kỳ
+^ : ` trên Báo Đâu thâu trong vòng 02
+: được thông tin trong vòng 07 YC TẠ VÀ LẢ VÀ ca N
+. h ¬" TAY HÃ và ` ngày làm việc kê từ ngày Báo
+3 Danh sách ngăn ngày làm việc, kê từ ngày văn Đầu thầu nhận được thông tin;
+bản phê duyệt danh sách ngăn „ ¬ ›
+được ban hành - Báo Đâu thâu đăng tải trên Hệ :
+thống mạng đấu thầu quốc gia
+Thời hạn Báo Đấu thầu nhận | trong vòng 02 ngày làm việc kế
+được thông tin trong vòng 07 | từ ngày Báo Đấu thầu nhận
+Ạ Kết quả lựa chọn nhà | ngày làm việc, kể từ ngày văn | được thông tin.
+thâu, nhà đầu tư bản phê duyệt kết quả lựa chọn
+nhà thầu, nhà đầu tư được ban
+hành
+Thông báo hủy, gia | Thời hạn Báo Đấu thầu nhận
+hạn, điều chỉnh, đính | được thông tin tối thiểu là 02
+chính các thông tin | ngày làm việc trước ngày dự
+đã đăng tài kiến đăng tải
+- Các Bộ, cơ quan ngang Bộ, cơ
+_ | quan khác ở Trung ương, Uy
+ban nhân dân cấp tỉnh, người có
+thâm quyền và chủ đầu tư cung
+Thời hạn Báo Đấu thầu nhận | cấp thông tin cho Báo Đầu thầu
+Thông tin xử lý vi | được thông tin trong vòng 07 | để đăng tải,
+phạm pháp luật về | ngày làm việc, kể từ ngày | - Báo Đấu thầu có trách nhiệm
+đấu thầu Quyết định xử lý vi phạm pháp đăng tải lên Hệ thống mạng đấu
+luật về đầu thầu được ban hành Ì thầu quốc gia và Báo Đấu thầu :
+trong vòng 02 ngày làm việc, kê
+từ ngày Báo Đấu thầu nhận
+được thông tin xử lý vi phạm
+pháp luật vê đâu thâu.
+2. Đỗi với gói thầu, dự án tổ chức đấu thâu quốc tê, thông báo mời quan
+tâm, thông báo mời sơ tuyên, thông báo mời thâu, thông báo mời chào hàng, ý
+11
+danh sách ngắn, kết quả lựa chọn nhà thầu, nhà đầu tư và thông báo hủy, gia hạn,
+điều chỉnh, đính chính các thông tin đã đăng tải (nêu. có) phải thực hiện đăng tải
+trên Hệ thống mạng đấu thầu quốc gia, Báo Đâu thâu băng tiêng Việt và tiêng
+Anh.
+
+Ngoài trách nhiệm cung cấp thông tin quy định tại Khoản này, bên mời
+thầu có trách nhiệm đăng tải thông báo mời sơ tuyển quôc tê (đôi với lựa chọn
+nhà đầu tư) lên trang thông tin điện tử hoặc tờ báo băng tiếng Anh được phát
+hành rộng rãi tại Việt Nam.
+
+.___3. Trường hợp bên mời thầu tự đăng tải thông tin lên Hệ thống mạng đấu
+thâu quôc gia thì không cân cung câp thông tin cho Báo Đâu thâu. Trường hợp
+cung câp thông tin cho Báo Đâu thâu thì bên mời thâu không cân tự đăng tải
+thông tin trên Hệ thông mạng đâu thâu quốc gia.
+
+4, Đối với bên mời thầu đã đăng ký tham gia Hệ thống mạng đầu thầu
+quôc gia thì phải tự đăng tải thông tin trên Hệ thông mạng đâu thâu quốc gia
+theo quy định tại Khoản 1 Điêu 11 của Thông tư này. Báo Đâu thâu không có
+trách nhiệm đăng tải các thông tin mà bên mời thâu đã đăng ký tham gia Hệ
+thông mạng đâu thâu quôc gia cung câp băng văn bản giây.
+
+Điều 10. Thông tin không hợp lệ
+
+1. Thông tin không hợp lệ trong việc cung cấp, đăng tải thông tin về đầu thầu
+trên Hệ thông mạng đầu thâu quốc gia là thông tin do bên mời thầu tự đăng tải trên
+Hệ thông mạng đâu thâu quốc gia không tuân thủ các quy định của pháp luật về
+đầu thâu.
+
+_____~ Thông tin được coi là không hợp lệ trong việc cung cấp, đăng tải thông tin
+vệ đâu thâu trên Báo Đâu thâu khi vi phạm một hoặc các yêu câu sau:
+
+a) Phiếu đăng ký thông tin không tuân thủ theo các mẫu phiếu đăng ký thông
+tin quy định tại Phụ lục H ban hành kèm theo Thông tư này.
+
+b) Nội dung trong phiếu đăng ký thông tin không tuân thủ theo quy định của
+pháp luật về đâu thâu.
+
+_ò__©) Thông tin do tổ chức, cá nhân không có thâm quyền cung cấp thông tin về
+đầu thâu theo quy định tại Khoản 1 Điêu 7 của Nghị định số 63/2014/NĐ-CP và
+tại Khoản l Điêu 4 của Nghị định sô 30/2015/NĐ-CP quy định chỉ tiết thi hành
+một sô điêu của Luật Đâu thâu về lựa chọn nhà đâu tư.
+
+QUY TRÌNH CUNG CÁP, ĐĂNG TẠI THÔNG TIN VE ĐAU THÁU
+
+- Điều 11. Quy trình tự đăng tải thông tin trên Hệ thống mạng đấu
+thầu quốc gia
+
+1. Đối với kế hoạch lựa chọn nhà thầu, kế hoạch lựa chọn nhà đầu tườy
+
+12
+_ò_8) Bước Ï: Bên mời thầu nhấn nút Đăng nhập trên trang chủ và nhập mật
+khâu chứng thư số của bên mời thầu để đăng nhập vào Hệ thông mạng đấu thầu
+quôc g1a;
+
+b) Bước 2: Chọn mục Kế hoạch lựa chọn nhà thầu hoặc mục Kế hoạch
+lựa chọn nhà đớu tư trong “Lựa chọn nhà đấu tư? để nhập và lưu thông tin dự
+án, gói thâu;
+
+Ộ ©) Bước 3: Đăng tải kế hoạch lựa chọn nhà thầu, kế hoạch lựa chọn nhà
+đâu tư.
+
+2. Đối với thông báo mời quan tâm, thông báo mời sơ tuyển:
+
+a) Bước 1: Thực hiện theo Bước I Khoản 1 Điều này;
+
+b) Bước 2: Chọn mục “7 vấn” để nhập và lưu thông tin thông báo mời
+quan tâm, mục “Hàng hóa”, “Xây lặp”, “Phi tư vấn”, “Hỗn hợp” tương ứng
+theo lĩnh vực của gói thâu hoặc “Lựa chọn nhà đầu tư" để nhập và lưu thông tin
+về thông báo mời sơ tuyên;
+
+c) Bước 3: Đăng tải thông báo mời quan tâm, thông báo mời sơ tuyển.
+
+Để tăng tính cạnh tranh của gói thầu, bên mời thầu có thể đính kèm file hồ
+sơ mời quan tâm, file hô sơ mời sơ tuyên và đăng tải đồng thời với thông báo
+mời quan tâm, thông báo mời sơ tuyến để sau 03 ngày làm việc kế từ ngày bên
+mời thâu đăng tải thành công thông báo mời quan tâm, thông báo mời sơ tuyển
+hợp lệ trên Hệ thông mạng đâu thâu quôc gia, nhà thầu có thể tải miễn phí file
+hô sơ mời quan tâm, file hỗ sơ mời sơ tuyển từ Hệ thống mạng đấu thầu quốc
+gia.
+
+3. Đối với thông báo mời chào hàng, thông báo mời thầu:
+
+a) Bước 1: Thực hiện theo Bước 1 Khoản 1 Điều này;
+
+b) Bước 2: Chọn mục “Hàng hóa” hoặc “Xây lắp” hoặc “7z vấn” hoặc
+“Phi tư ván ” hoặc “Hôn hợp” tương ứng với lĩnh vực của gói thâu hoặc “Lựa
+chọn nhà đáu tư” đê nhập và lưu thông tin về thông báo mời chào hàng, thông
+báo mời thâu;
+
+c) Bước 3: Đăng tải thông báo mời chào hàng, thông báo mời thầu.
+
+Đối với gói thầu áp dụng lựa chọn nhà thầu qua mạng, bên mời thầu phải
+tiên hành đính kèm file hỗ sơ yêu câu, file bản yêu cầu báo giá, file hô sơ mời
+thâu và đăng tải đông thời với thông báo mời chào hàng, thông báo mời thâu để
+nhà thâu có thê tải miên phí file hỗ sơ yêu câu, file bản yêu câu báo giá, file hô
+sơ mời thâu từ Hệ thông mạng đâu thâu quốc gia kê từ ngày bên mời thâu đăng
+tải thành công thông báo mời chào hàng, thông báo mời thâu hợp lệ trên Hệ
+thông mạng đâu thâu quôc gia.
+
+Đối với gói thầu không áp dụng lựa chọn nhà thầu qua mạng, để tăng tính
+cạnh tranh của gói thâu, bên mời thâu có thê đính kèm fle hỗ sơ yêu câu, file
+bản yêu câu báo giá, file hô sơ mời thâu và đăng tải đông thời với thông báo mời
+chào hàng, thông báo mời thâu để sau 03 ngày làm việc kê từ ngày bên mời thâu „
+
+13
+| đăng tải thành công thông báo mời chào hàng, thông báo mời thầu hợp lệ trên
+_ Hệ thống mạng đâu thầu quốc gia, nhà thâu có thê tải miễn phí fle hồ sơ yêu
+cầu, file bản yêu cầu báo giá, ñle hô sơ mời thâu từ Hệ thông mạng đầu thâu
+Ï quốc gia. Trong trường hợp này, nhà thâu tham dự thâu phải trả cho bên mời
+ị thầu một khoản tiền bằng giá bán hồ sơ yêu cầu, hô sơ mời thâu trước khi hô sơ
+dự thầu được tiệp nhận.
+| 4. Đối với thông báo hủy, gia hạn, điều chỉnh, đính chính các thông tin đã
+đăng tải
+a) Thông báo hủy: : .
+- Bước 1: Thực hiện theo Bước 1 Khoản 1 Điều này;
+- Bước 2: Chọn gói thầu cần hủy, điều chỉnh trạng thái thông báo thành
+“4y” và lưu thông tin; ị
+- Bước 3: Đăng tải thông báo hủy.
+¡ b) Thông báo thay đổi thông tin: | _
+- Bước 1: Thực hiện theo Bước 1 Khoản 1 Điều này;
+| - Bước 2: Chọn gói thầu cần thông báo thay đổi để nhập nội dung thay đổi
+ì và lưu thông tin; r
+- Bước 3: Đăng tải thông báo thay đổi. h
+e) Thông báo gia hạn, thông báo đính chính thông tỉn: |
+- Bước 1: Thực hiện theo Bước 1 Khoản 1 Điều này;
+- Bước 2: Chọn gói thầu cần gia hạn, đính chính thông tin để thực hiện gia
+hạn/đính chính thông tin và lưu thông tm; -
+- Bước 3: Đăng tải thông báo gia hạn, đính chính thông tin.
+_ 5. Đối với danh sách ngắn:
+| a) Bước 1: Thực hiện theo Bước 1 Khoản 1 Điều này; "
+_ b) Bước 2: Chọn mục “Hàng hóa ” hoặc “Xáy lắp” hoặc “Tư vấn” hoặc
+- : “Phi tư vấn ” hoặc “Hôn hợp ” tương ứng với lĩnh vực của gói thâu hoặc mục Ị
+_ “Lựa chọn nhà đầu te" đễ nhập tên các nhà thầu, nhà đầu tư đã được phê duyệt
+trong danh sách ngăn; x
+¡ c) Bước 3: Đăng tải danh sách ngắn.
+6. Đỗi với kết quả lựa chọn nhà thầu, nhà đầu tư:
+` a) Bước 1: Thực hiện theo Bước 1 Khoản 1 Điều này;
+b) Bước 2: Chọn mục “Hàng hóa ` hoặc “Xây lắp ” hoặc “7 vấn” hoặc -
+“Phi tư vấn” hoặc “Hồn hợp” tương ứng với lĩnh vực của gói thầu hoặc mục
+“Lựa chọn nhà đáu t° đề nhập kêt quả lựa chọn nhà thâu, nhà đâu tư;
+e) Bước 3: Đăng tải kết quả lựa chọn nhà thầu, nhà đầu tư.
+7. Đối với kết quả mớ thầu khi thực hiện lựa chọn nhà thầu qua mạng
+_—— 14 |
+Thực hiện mở thầu trên mạng theo quy định tại các Điều 21 và Điều 27
+của Thông tư này.
+
+8. Đối với thông tin xử lý vi phạm pháp luật về đấu thầu, văn bản quy
+phạm pháp luật về đâu thâu, thông tin về nhà thâu, nhà đâu tư nước ngoài trúng
+thâu tại Việt Nam, Bộ Kê hoạch và Đâu tư có trách nhiệm đăng tải trên Hệ
+thông mạng đầu thâu quốc: gia các thông tin do các tổ chức, cá nhân có trách
+nhiệm cung cập theo các mẫu phiếu cung cấp thông tin tại Phụ lục I ban hành
+kèm theo Thông tư này.
+
+9. Đối với thông tin về cá nhân được cấp chứng chỉ hành nghề hoạt động
+đâu thâu, giảng viên vê đâu thâu, cơ sở đảo tạo về đấu thầu, Bộ Kê hoạch và
+Đâu tư có trách nhiệm đăng tải các thông tin trên theo quy định tại Điểm 14,
+Điêm 15, Điêm 16 Khoản ] Điêu 9 của Thông tư này.
+
+10. Đối với các gói thầu thuộc dự án sử dụng vốn hỗ trợ phát triển chính
+thức (ODA):
+
+a) Bước 1: Thực hiện theo Bước 1 Khoản 1 Điều này;
+
+b) Bước 2: Chọn mục “Thóng báo vốn tài trợ” đễ nhập thông tin cần
+đăng tải; hủ
+
+c) Bước 3: Đăng tải các thông tin vừa nhập.
+
+Chỉ tiết các bước thực hiện các Khoản 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 theo
+Hướng dân sứ dụng trên trang chủ Hệ thông mạng đầu thâu quôc gia và hỗ trợ
+của Tô chức vận hành Hệ thông mạng đâu thâu quêc gia.
+
+Điều 12. Quy trình cung cấp, đăng tải thông tin trên Báo Đấu thầu
+
+Trường hợp bên mời thầu chưa đủ điều kiện để tự đăng tải thông tin về
+đâu thâu trên Hệ thông mạng đâu thâu quốc gia theo quy định tại Điêu 11 của
+Thông tư này hoặc trường hợp Hệ thông mạng đâu thâu quôc gia tạm ngừng
+cung câp dịch vụ, quy trình cung cập, đăng tải thông tin trên Báo Đâu thâu được
+thực hiện như sau:
+
+- Bước 1: Bên mời thầu kê khai thông tin đầy đủ vào mẫu phiếu đăng ký
+thông tin tương ứng tại Phụ lục II ban hành kèm theo Thông tư này. Đôi với các
+gói thâu thuộc dự án sử dụng vốn hồ trợ phát triên chính thức, sử dụng phiêu
+đăng ký thông tin theo mẫu do nhà tài trợ quy định; trường hợp nhà tài trợ không
+
+- quy định, bên mời thâu sử dụng mẫu phiêu đăng ký thông tin tại Phụ lục II ban
+hành kèm theo Thông tư này.
+
+- Bước 2: Bên mời thầu gửi phiếu đăng ký thông tin hợp lệ đến Báo Đấu
+thâu theo một trong các cách sau: nộp trực tiệp tại Báo Đâu thâu; gửi theo đường
+bưu điện hoặc gửi trực tuyên qua Internet.
+
+- Bước 3: Bên mời thầu thanh toán chỉ phí đăng tải thông tin theo quy
+định tại Điêu 30 và Điêu 32 của Thông tư này. $
+
+15
+Chương IH
+LỰA CHỌN NHÀ THÁU QUA MẠNG
+Mục 1
+QUY ĐỊNH CHUNG
+
+Điều 13. Báo đảm dự thâu trong lựa chọn nhà thầu qua mạng
+
+1. Nhà thầu tham gia đấu thầu qua mạng phải thực hiện biện pháp bảo
+đảm dự thâu theo quy định của Điều 11 Luật Đâu thâu, Điều §§ Nghị định sô
+63/2014/NĐ-CP và nội dung hỗ sơ mời thâu, hô sơ yêu câu được phê duyệt, bao
+gồm các hình thức: đặt cọc bằng Séc (đôi với trường hợp đặt cọc), thư bảo lãnh
+của tổ chức tín dụng hoặc chỉ nhánh ngân hàng nước ngoài được thành lập theo
+pháp luật Việt Nam hoặc bảo lãnh dự thâu qua mạng thông qua ngân hàng có kêt
+nội với Hệ thông mạng đầu thâu quốc gia. Giá trị bảo đảm dự thâu từ 1% đến
+1,5% giá gói thâu.
+
+2. Trường hợp bảo đảm dự thầu băng thư bảo lãnh của ngân hàng, đối VỚI
+những ngân hàng đã kết nội với Hệ thông mạng đầu thâu quốc gia, nhà thâu thực
+hiện bảo lãnh dự thâu qua mạng. Đôi với ngân hàng chưa có kết nôi đên Hệ
+thông mạng đâu thâu quôc gia, nhà thâu quét (scan) thư bảo lãnh của ngân hàng
+và đính kèm khi nộp hô sơ dự thâu qua mạng.
+
+__3. Căn cứ tình hình thực tế, Tổ chức vận hành Hệ thống mạng, đấu thầu
+quốc gia thông báo danh sách những ngân hàng có kêt nôi đên Hệ thông mạng
+đầu thâu quôc gia.
+
+Điều 14. Quy định về định dạng, dung lượng của tệp tin (fñle) đính
+kèm trên Hệ thống mạng đấu thầu quốc gia
+
+1. File đính kèm trên Hệ thống mạng đấu thầu quốc gia hợp lệ khi đảm
+bảo các điêu kiện sau:
+
+a) Định dạng file đính kèm: MS Word, MS Excel, PDF, CAD, các định
+dạng ảnh, file nén; phông chữ thuộc bảng mã Unicode. Trường hợp cân sử dụng
+các định dạng file chuyên dùng khác thì người gửi có trách nhiệm hô trợ đê
+người nhận có thể mở và đọc được file đó;
+
+b) Định dạng, dung lượng file đính kèm do bên mời thầu, nhà thầu đăng
+tải lên Hệ thông mạng đâu thâu quôc gia phù hợp với quy định của Tô chức vận
+hành Hệ thống mạng đầu thâu quốc gia tại Khoản 2 Điêu này.
+
+2. Tổ chức vận hành Hệ thống mạng đấu thầu quốc gia thông báo công
+khai trên Hệ thông mạng đâu thâu quôc gia quy định về định dạng và dung
+lượng của le đính kèm căn cứ điêu kiện kỹ thuật thực tê của Hệ thông mạng
+đầu thâu quôc gia.
+
+3. Khi thực hiện đính kèm tệp tin trên Hệ thống mạng đấu thầu quốc gia,
+Bên mời thâu, nhà thâu, nhà đầu tư phải đảm bảo tệp tin đó không bị nhiêm
+virus, không bị hỏng và không thiệt lập mã số bí mật (mật khâu)
+
+16
+._ Điêu 15. Lỗi liên quan đến file đính kèm trên Hệ thống mạng đấu
+thâu quôc gia
+
+File đính kèm trong hỗ sơ dự thầu, hồ sơ đề xuất, báo giá do nhà thầu nộp
+không mở được hoặc không đọc được thì bên mời thầu thông báo cho nhà thầu
+và Tổ chức vận hành Hệ thông mạng đấu thầu quốc gia đồng thời xử lý theo một
+trong các cách sau đây:
+
+1. Trường hợp file đính kèm thiếu phông chữ hoặc thiếu phần mềm phù
+hợp đê mở và đọc, bên mời thầu phải thông báo cho nhà thầu biết (bằng điện
+thoại, fax, thư điện tử hoặc văn bản giấy) và đề nghị trong thời gian tối đa là 01
+ngày làm việc kê từ ngày nhà thầu nhận được thông báo, nhà thầu phải cung cấp
+phông chữ hoặc phân mêm phù hợp để mở và đọc được file đó. Hết thời hạn
+trên, nếu nhà thầu không cung cấp thì bên mời thâu lập biên bản xác nhận tình
+trạng lỗi đối với văn bản điện tử của nhà thầu đó. Khi đó, nếu file bị lỗi là thành
+phần cơ bản của hồ sơ dự thầu, hồ sơ đề xuất, báo giá thì nhà thầu sẽ bị loại;
+trường hợp file bị lỗi không phải là thành phần cơ bản của hồ sơ dự thầu, hồ sơ
+đề xuất, báo giá, bên mời thâu yêu cầu nhà thầu bể sung file tương ứng có thể
+mở và đọc được trong vòng 01 ngày làm việc kể từ ngày nhà thầu nhận được
+yêu cầu bố sung.
+
+2. Nếu nhà thầu đã gửi phông chữ hoặc phần mềm phù hợp để mở và đọc
+được file mà bên mời thầu vẫn không mở được hoặc không đọc được file đó thì
+Tổ chức vận hành Hệ thống mạng đấu thầu quốc gia phải có trách nhiệm kiểm
+tra và thông báo cho các bên liên quan trong vòng 03 ngày làm việc kể từ ngày
+nhận được thông báo của bên mời thầu.
+
+3. Trường hợp file đính kèm không mở được và không đọc được không
+thuộc các lý do nêu ở Khoản 1 Khoản 2 Điều này, nhưng cũng là thành phân cơ
+bản của hồ sơ dự thầu, hồ sơ đề xuất, báo giá thì nhà thâu sẽ bị loại; trường hợp
+không phải là thành phần cơ bản của hồ sơ dự thầu, hồ sơ đề xuất, báo giá, bên
+mời thâu yêu cầu nhà thầu bổ sung file tương ứng có thể mở và đọc được trong
+vòng 01 ngày làm việc kế từ ngày nhà thầu nhận được yêu cầu bổ sung.
+
+Điều 16. Xử lý kỹ thuật trong trường hợp Hệ thống mạng đấu thầu
+quốc gia gặp sự cố ngoài khả năng kiểm soát
+
+Trường hợp Hệ thống mạng đấu thầu quốc gia gặp sự cố ngoài khả năng
+kiểm soát phải tạm ngừng cung cấp dịch vụ, Tổ chức vận hành Hệ thông mạng
+đầu thầu quốc gia thực hiện gia hạn thời điểm đóng thầu, thời điểm mở thâu như
+Sau:
+
+1. Các gói thầu được gia hạn thời điểm đóng thầu, mở thầu là các gói thâu
+áp dụng lựa chọn nhà thầu qua mạng có thời điệm đóng thâu, mở thâu năm trong
+khoảng thời gian Hệ thống mạng đấu thầu quốc gia gặp sự cỗ ngoài khả năng
+kiểm soát.
+
+2. Gia hạn thời điểm đóng thầu, mở thầu:4,
+
+17
+lệ r Ầ F4 . ` £
+
+a) Trường hợp Hệ thông mạng đâu thâu quôc gia tạm ngừng cung cấp
+địch vụ tại thời điểm đóng thầu, mở thân thì thời điểm đóng thâu, mở thâu mới
+sẽ được lùi đến sau 03 giờ kể từ thời điêm Hệ thông mạng đầu thâu quôc gia tiếp
+tục cung cấp dịch vụ theo thông báo của Tô chức vận hành Hệ thông mạng đâu
+thầu quốc gia.
+
+b) Nếu thời điểm đóng thầu, mở thầu mới vượt quá thời gian làm việc
+trong ngày thì thời gian đóng thâu, mở thâu sẽ được gia hạn đên 09 giờ sáng của
+ngày làm việc tiệp theo.
+
+c) Nếu thời điểm đóng thầu, mở thầu cách sau thời điểm thông báo Hệ
+thống mạng đấu thầu quốc gia tiếp tục cung cập dịch vụ không quá 03 giờ thì
+thời điểm đóng thầu, mở thầu mới sẽ được kéo dài thêm 03 giờ.
+
+3. Trường hợp phải gia hạn thời điểm đóng thầu vì lý do Hệ thống mạng
+đấu thầu quốc gia tạm ngừng cung cập dịch vụ, các nhà thâu không cân gia hạn
+thời hạn hiệu lực của hô sơ dự thâu, hồ sơ đê xuât, báo giá và bảo đảm dự thâu
+nêu các thời hạn hiệu lực này đã đáp ứng yêu câu trong hô sơ mời thâu, hô sơ
+yêu câu, bản yêu câu báo giá đã phát hành.
+
+- Mục 2 - „
+
+QUY TRÌNH ĐẤU THÁU RỘNG RÁI, HẠN CHÈ QUA MẠNG
+
+THEO PHƯƠNG THỨC MỘT GIAI ĐOẠN MỘT TUI HO SƠ
+
+Điều 17. Chuẩn bị lựa chọn nhà thầu
+
+Thực hiện theo Điều 12, Điều 13 Nghị định số 63/2014/NĐ-CP.
+
+Điều 18. Thông báo mời thầu và phát hành hồ sơ mời thầu
+
+1. Bên mời thầu thực hiện theo Khoản 3 Điều 11 của Thông tư này.
+
+a) Đối với gói thầu mua sắm hàng hóa, bên mời thầu cần nhập danh mục
+hàng hóa cân mua;
+
+b) Thời gian chuẩn bị hồ sơ dự thầu tối thiểu là 10 ngày kế từ ngày đầu
+tiên phát hành hô sơ mời thâu trên Hệ thông mạng đâu thâu quôc gia.
+
+2. Hồ sơ mời thầu là các file đính kèm được đăng tải đồng thời với thông
+báo mời thâu. Trường hợp có sự sai khác giữa nội dung file đính kèm và nội
+dung trong thông báo mời thâu thì căn cứ vào nội dung file đính kèm. _.
+
+Đối với đấu thầu hạn chế, bên mời thầu nhập danh sách ngắn theo quy
+định tại Khoản 3 Điều này.
+
+3. Nhập danh sách ngắn đối với đấu thầu hạn chế
+
+_— a) Căn cứ danh sách ngắn được phê duyệt, bên mời thầu tra cứu tên nhà
+thâu trong cơ sở dữ liệu nhà thâu trên Hệ thông mạng đâu thâu quôc gia đê đưa
+vào danh sách nhà thâu tham gia đầu thâu hạn chê. Trường hợp nhà thâu chưa có
+tên trong cơ sở đữ liệu thì bên mời thâu cân yêu câu nhà thâu thực hiện đăng ký
+
+1§
+vào Hệ thống mạng đấu thầu quốc gia theo quy định tại Điều 6 của Thông tư
+này;
+
+b) Sau khi nhập và lưu đầy đủ tên các nhà thầu trong danh sách ngắn, bên
+mời thâu thực hiện đăng tải danh sách ngắn trên Hệ thông mạng đâu thâu quôc
+gia.
+
+__ 4. Hồ sơ mời thầu được phát hành miễn phí trên Hệ thống mạng đấu thầu
+quôc gia kê từ thời điêm bên mời thâu hoàn thành đăng tải thông báo mời thâu
+trên Hệ thông mạng đâu thâu quốc gia.
+
+a) Đối với đâu thầu rộng rãi bất kỳ cá nhân, tổ chức nào quan tâm cũng có
+thê tải hô sơ mời thâu từ Hệ thông mạng đấu thầu quôc gia;
+
+¬` Đối với đấu thầu hạn chế, chỉ những nhà thầu có tên trong danh sách
+ngăn mới có thê tải hô sơ mời thâu từ Hệ thông mạng đấu thầu quốc gia.
+
+5. Chỉ tiết các bước thực hiện theo #izớng dân sử dụng được đăng tải trên
+trang chủ Hệ thông mạng đâu thâu quốc gia.
+
+Điều 19. Sửa đối, làm rõ hồ sơ mời thầu
+
+1. Trường hợp cần sửa đổi hồ sơ'mời thầu, bên mời thầu thực hiện theo
+Điêm b Khoản 4 Điêu 11 của Thông tư này để thay đổi thông báo mời thầu. File
+văn bản hô sơ mời thâu mới phải được đính kèm vào thông báo mời thầu sửa
+đổi. Trong trường hợp này, những nhà thâu đã nộp hồ sơ dự thầu theo thông báo
+mời thâu cũ cân nộp lại hô sơ dự thâu theo thông báo mời thầu mới theo quy
+định tại Khoản 3 Điêu 20 của Thông tư này.
+
+2. Việc làm rõ hồ sơ mời thầu thực hiện theo quy định tại Điểm c Khoản 2
+Điêu 14 Nghị định sô 63/2014/NĐ-CP. Văn bản làm rõ hỗ sơ mời thầu là file
+đính kèm được đăng tải với thông báo mời thâu đã đăng tải trước đó trên Hệ
+thông mạng đâu thâu quôc gia.
+
+3. Các nhà thầu có ý định tham dự thầu cần thường xuyên cập nhật thông
+tin vê sửa đôi, làm rõ hỗ sơ mời thâu để đảm bảo cho việc chuẩn bị hồ sơ dự
+thâu phù hợp và đáp ứng với yêu câu của hô sơ mời thâu.
+
+4. Chỉ tiết các bước thực hiện theo Hướng dẫn sử dụng được đăng tải trên
+trang chủ Hệ thông mạng đâu thâu quôc gia.
+
+Điều 20. Nộp hồ sơ dự thầu
+
+1. Nhà thầu chỉ nộp hồ sơ dự thầu một lần đối với một thông báo mời thầu
+khi tham gia đâu thâu qua mạng. Trường hợp liên danh, thành viên đứng đâu
+liên danh (đại diện liên danh) nộp hô sơ dự thâu. Đôi với đâu thâu hạn chê, chỉ
+những nhà thâu có tên trong danh sách ngắn mới nộp được hô sơ dự thâu.
+
+2. Quy trình nộp hồ sơ dự thầu
+
+a) Nhà thầu chọn thông báo mời thầu của gói thầu muốn tham dự và nhập
+mật khâu chứng thư sô của nhà thâu đê đăng nhập Hệ thông mạng đấu thầu quốc
+gia; $
+
+19
+b) Nhà thầu nhập thông tin, đính kèm file hồ sơ dự thầu trên Hệ thống
+mạng đâu thâu quôc gia, bao gồm:
+
+- Đơn dự thầu theo mẫu trên Hệ thống mạng đấu thầu quốc gia;
+
+- Thỏa thuận liên danh (đính kèm file nếu có);
+
+- Bảo lãnh dự thầu thực hiện theo Điều 13 của Thông tư này;
+
+- Các file khác của hồ sơ dự thầu.
+
+Không áp dụng thư giảm giá trong lựa chọn nhà thầu qua mạng. Các ñle
+đính kèm phải phù hợp với quy định tại Điêu 14 của Thông tư này;
+
+c) Đối với nội dung liên quan đến tư cách hợp lệ, năng lực và kinh nghiệm
+của nhà thâu, catalô hàng hóa, dịch vụ, nhà thâu kê khai theo các mâu tương ứng
+quy định tại các thông tư của Bộ Kê hoạch và Đầu tư quy định chi tiết lập hô sơ
+mời thầu xây lắp, mua săm hàng hóa và đầu thâu qua mạng mà không cân đính
+kèm bản scan các văn bản, tài liệu liên quan;
+
+d) Hệ thống mạng đấu thầu quốc gia phải phản hồi cho nhà thầu là đã nộp
+hồ sơ thành công hay không thành công, đông thời ghi lại các thông tin sau đây
+về việc nộp hồ sơ dự thâu của nhà thâu: thông tin về bên gửi, bên nhận, thời
+điểm gửi, trạng thái gửi, số file đính kèm trên Hệ thông mạng đầu thâu quôc gia
+làm căn cứ giải quyết tranh châp (nêu có).
+
+3. Nộp lại hồ sơ đự thầu
+
+Trường hợp nhà thầu đã nộp hồ sơ dự thầu trước khi bên mời thầu thực
+hiện sửa đổi hô sơ mời thâu theo quy định tại Khoản 1 Điêu 19 của Thông tư
+này thì nhà thâu đó cần tiên hành nộp lại hô sơ dự thâu theo quy trình nêu tại
+Khoản 2 Điều này.
+
+4. Rút hỗ sơ dự thầu
+
+Trường hợp rút hồ sơ dự thầu, nhà thầu gửi văn bản đến bên mời thầu
+trước thời điêm đóng thâu theo một trong những cách sau: e-mall, fax, gửi văn
+bản trực tiệp, hoặc theo đường bưu điện theo quy định trong hồ sơ mời thâu.
+
+5. Chỉ tiết các bước thực hiện theo /jướng đẫn sử dụng được đăng tải trên
+trang chủ Hệ thông mạng đâu thâu quốc gia.
+
+Điều 21. Mở thầu
+
+1. Hồ sơ dự thầu nộp trước thời điểm đóng thầu sẽ được bên mời thầu tiến
+hành mở và công khai trên Hệ thông mạng đâu thâu quôc gia, cụ thê như sau:
+
+a) Bên mời thầu đăng nhập vào Hệ thống mạng đấu thầu quốc gia;
+
+b) Chọn gói thầu cần mở theo số thông báo mời thâu;
+
+c©) Sử dụng khóa bí mật của gói thầu để giải mã đơn dự thầu và các file hồ
+sơ dự thâu trừ các file hỗ sơ dự thâu của các nhà thâu có văn bản rút hô sơ dự
+thâu gửi đên bên mời thâu trước thời điêm đóng thâu.
+
+2. Biên bản mở thầu
+
+20
+Sau khi hoàn thành mở thầu, Hệ thống mạng đấu thầu quốc gia đăng tải
+biên bản mở thâu, bao gôm các nội dung chủ yếu sau:
+
+a) Thông tin về gói thầu:
+
+- Số thông báo mời thầu;
+
+__— - Tên gói thầu;
+
+- Tên bên mời thầu;
+
+- Hình thức lựa chọn nhà thầu;
+
+- Loại hợp đồng:
+
+- Thời điểm hoản thành mở thâu;
+
+- Tổng số nhà thầu tham dự.
+
+b) Thông tin về các nhà thầu tham dự:
+
+- Mã số doanh nghiệp hoặc số Đăng ký kinh doanh của nhà thầu;
+
+- Tên nhà thầu;
+
+- Giá dự thầu;
+
+- Ngày hết hiệu lực của hồ sơ dự thầu;
+
+- Giá trị bảo đảm dự thầu;
+
+- Ngày hết hiệu lực của bảo đảm dự thầu;
+
+- Thời gian thực hiện hợp đồng.
+
+3. Chi tiết các bước thực hiện theo Hướng dẫn sử dụng được đăng tải trên
+trang chủ Hệ thông mạng đâu thâu quốc gia.
+
+Điều 22. Đánh giá hồ sơ dự thầu, thương thảo, thầm định, phê duyệt
+kết quá lựa chọn nhà thầu, hoàn thiện và ký kết hợp đồng
+
+1. Thông báo mời thầu; hồ sơ mời thầu kèm theo các văn bản sửa đổi, làm
+rõ hô sơ mời thâu; danh sách ngăn (đôi với đâu thâu hạn chê); hô sơ dự thâu
+kèm đơn dự thâu, biên bản mở thâu qua mạng là cơ sở pháp lý đề đánh giá hô sơ
+dự thâu.
+
+a) Trường hợp có sự sai khác giữa thông tin trong biên bản mở thầu và
+thông tin trong file đính kèm của hô sơ dự thâu thì căn cứ vào thông tin trong
+biên bản mở thâu trừ trường hợp quy định tại Điêm b Khoản này;
+
+b) Trường hợp có sự sai khác giữa thông tin về bảo đảm dự thầu trên biên
+bản mở thâu và thông tin trong file đính kèm là file quét (scan) thư bảo lãnh thì
+
+căn cứ vào thông tin trong file quét (scan) thư bảo lãnh.
+
+2. Việc đánh giá hồ sơ dự thầu, thương thảo hợp đồng, thắm định và phê
+duyệt kêt quả lựa chọn nhà thâu được thực hiện theo các quy định của Luật Đâu
+thâu và Nghị định số 63/2014/NĐ-CP. Trường hợp cân thiệt, bên mời thâu có
+thê yêu câu nhà thâu làm rõ, bô sung tài liệu đề chứng minh tư cách hợp lệ, năng
+lực và kinh nghiệm của nhà thâu.4
+
+21
+3. Sau khi kết quả lựa chọn nhà thầu được duyệt theo Khoản 6 Điều 20 |
+ị Nghị định số 63/2014/NĐ-CP, bên mời thầu phải đăng tải thông tin vệ kết quả
+lựa chọn nhà thầu trên Hệ thống mạng đấu thầu quốc gia, bao gồm các nội dung | Ị
+Ũ chủ yêu sau:
+a) Thông tin về gói thầu:
+: - Số thông báo mời thầu;
+- Tên gói thầu;
+i - Tên bên mời thầu; _ _ '
+- Hình thức lựa chọn nhà thầu; | '
+: - Thời điểm hoàn thành đăng tải kết quả lựa chọn nhà thầu;
+_ b) Thông tin về nhà thầu trúng thầu: |
+_ - Mã số doanh nghiệp hoặc số Đăng ký kinh doanh của nhà thâu; |
+- Tên nhà thầu;
+- Giá dự thầu; ¬
+- Điểm kỹ thuật (nếu có);
+- Giá đánh giá (nếu có);
+- Giá trúng thầu;
+~ Lý do chọn nhà thâu; :
+TỐ. c) Đối với mỗi chủng loại hàng hóa, thiết bị trong gói thầu mua sắm hàng
+: hóa, bên mời thâu phải đăng tải các thông tin sau:
+_ - Tên hàng hóa; Í
+- Công suất;
+- Tính năng, thông số kỹ thuật; n
+. - Xuất XxỨ; '
+| - Giá (hoặc đơn giá trúng thầu).
+_ 4. Việc hoàn thiện và ký kết hợp đồng được thực hiện trên cơ sở tuân thủ ¬
+_ các quy định của Luật Đầu thầu và Nghị định số 63/2014/NĐ-CP.
+5. Chỉ tiết các bước thực hiện theo Hướng dẫn sử dụng được đăng tải trên |
+trang chủ Hệ thông mạng đầu thâu quôc gia. |
+| ` ` ` Mục 3
+QUY TRÌNH CHÀO HÀNG CẠNH TRANH QUA MẠNG
+Điều 23. Chuẩn bị lựa chọn nhà thầu
+Thực hiện theo Khoản 1 Điều 58, Điểm a Khoản 1 Điều 59 Nghị định số
+63/2014/NĐ-CP.
+"¬ “Điều 24. Thông báo mời chào hàng và phát hành hồ sơ yêu cầu, bảna¿
+yêu cầu báo giá
+: 22
+1. Bên mời thầu thực hiện theo Khoản 3 Điều 11 của Thông tư này.
+
+a) Đối với gói thầu mua sắm hàng hóa, bên mời thầu cần nhập danh mục
+hàng hóa cân mua;
+
+b) Thời gian chuẩn bị hồ sơ đề xuất tối thiểu là 05 ngày làm việc kể từ
+ngày đâu tiên phát hành hô Sơ yêu câu trên Hệ thông mạng đầu thầu quốc gia.
+Thời gian chuẩn bị báo giá tôi thiểu là 03 ngày làm việc kê từ ngày đầu tiên
+đăng tải thông báo mời chào hàng trên Hệ thông mạng đâu thâu quốc gia.
+
+2. Hồ sơ yêu cầu, bản yêu cầu báo giá là các file đính kèm được đăng tải
+đồng thời với thông báo mời chào hàng. Trường hợp có sự sai khác giữa nội
+dung file đính kèm và nội dung trong thông báo mời chào hàng thì căn cứ vào
+file đính kèm.
+
+3. Hồ sơ yêu cầu, bản yêu cầu báo giá được phát hành miễn phí trên Hệ
+thông mạng đâu thâu quốc gia. Bât kỳ tô chức, cá nhân nào quan tâm cũng có
+
+— thê tải hỗ sơ yêu câu, bản yêu câu báo giá từ Hệ thông mạng đầu thâu quốc gia
+ngay sau khi bên mời thâu hoàn thành đăng tải thông báo mời chào hàng.
+
+4. Chỉ tiết các bước thực hiện theo #ướng dẫn sử dựng được đăng tải trên
+trang chủ Hệ thông mạng đâu thâu quốc gia.
+
+Điều 25. Sửa đổi, làm rõ hồ sơ yêu cầu
+
+Việc sửa đôi, làm rõ hồ sơ vêu cầu thực hiện theo Điều 19 của Thông tư
+này.
+
+Điều 26. Nộp hồ sơ đề xuất, báo giá
+
+1. Nhà thầu chỉ nộp hồ sơ đề xuất, báo giá một lần đối với một thông báo
+mời chào hàng khi tham gia lựa chọn nhà thâu qua mạng. Trường hợp liên danh,
+thành viên đứng đâu liên danh (đại diện liên danh) nộp hô sơ đề xuất, báo giá.
+
+2. Quy trình nộp hồ sơ đề xuất, báo giá
+
+a) Nhà thầu chọn thông báo mời chào hàng của gói thầu muốn tham dự và
+nhập mật khâu chứng thư số của nhà thâu đê đăng nhập Hệ thông mạng đầu thâu
+quôc g1a;
+
+b) Nhà thầu nhập thông tin, đính kèm file hồ sơ đề xuất, báo giá trên Hệ
+thông mạng đâu thâu quốc gia, bao gôm:
+
+- Đơn dự thầu theo mẫu trên Hệ thống mạng đấu thầu quốc gia;
+
+- Thỏa thuận liên danh (đính kèm file nếu có);
+
+- Bảo lãnh dự thầu (đối với chào hàng cạnh tranh thông thường) thực hiện
+theo Điêu 13 của Thông tư này;
+
+- Các file khác của hồ sơ đề xuất, báo giá.
+
+Không áp dụng thư giảm giá trong lựa chọn nhà thầu qua mạng, Các file
+đính kèm phải phù hợp với quy định tại Điêu 14 của Thông tư này.s$
+
+23
+c) Đối với nội dung liên quan đến tư cách hợp lệ, năng lực và kinh nghiệm
+của nhà thầu, catalô hàng hóa, dịch vụ, nhà thâu kê khai theo các mâu tương ứng
+quy định tại các thông tư của Bộ Kê hoạch và Đầu tư quy định chỉ tiết lập hô sơ
+mời thầu xây lắp, mua săm hàng hóa và đâu thầu qua mạng mà không cân đính
+kèm bản scan các văn bản, tài liệu liên quan;
+
+d) Hệ thống mạng đấu thầu quốc gia phải phản hồi cho nhà thầu là đã nộp
+hề sơ đề xuất, báo giá thành công hay không thành công, đồng thời ghi lại các
+thông tin sau đây về việc nộp hỗ sơ để xuất, báo giá của nhà thâu: thông tin vê
+bên gửi, bên nhận, thời điêm gửi, trạng thái gửi, sô fHe đính kèm trên Hệ thông
+mạng đấu thầu quốc gia làm căn cứ giải quyết tranh châp (nêu có).
+
+3. Nộp lại hồ sơ đề xuất, báo giá
+
+Trường hợp nhà thầu đã nộp hồ sơ đề xuất, báo giá trước khi bên mời thầu
+thực hiện sửa đôi hô sơ yêu câu, bản yêu câu báo giá theo quy định tại Khoản Ì
+Điều 33 của Thông tư này thì nhà thâu đó cần tiến hành nộp lại hô sơ đê xuất,
+báo giá theo quy trình nêu tại Khoản 2 Điêu này.
+
+4. Rút hồ sơ đề xuất, báo giá
+
+Trường hợp rút hồ sơ đề xuất, báo giá, nhà thầu gửi văn bản đến bên mời
+thầu trước thời điểm đóng thầu theo một trong những cách sau: e-mail, fax, gửi
+văn bản trực tiếp, hoặc theo đường bưu điện theo quy định trong hỗ sơ yêu câu,
+bản yêu câu báo giá.
+
+5. Chi tiết các bước thực hiện theo Hướng dẫn sử dụng được đăng tải trên
+trang chủ Hệ thống mạng đâu thâu quốc gia.
+
+Điều 27. Mở hồ sơ đề xuất, báo giá
+
+¬ Hồ sơ đề xuất, báo giá nộp trước thời điểm đóng thầu sẽ được bên mời -
+
+thầu tiến hành mở và công khai trên Hệ thông mạng đâu thâu quôc gia, cụ thê
+như sau:
+
+a) Bên mời thầu đăng nhập vào Hệ thống mạng đấu thầu quốc gia;
+
+b) Chọn gói thầu cần mở theo số thông báo mời chào hàng;
+
+_ e) Sử dụng khóa bí mật của gói thầu để giải mã đơn dự thầu và các file hồ
+sơ đề xuât, báo giá, trừ các file của các nhà thâu có văn bản rút hỗ sơ đê xuât,
+báo giá gửi đến bên mời thâu trước thời điểm đóng thâu.
+
+2. Biên bản mở hồ sơ đề xuất, báo giá
+„_ Sau khi hoàn thành mở hề sơ đề xuất, báo giá, Hệ thống mạng đầu thầu
+quôc gia đăng tải biên bản mở hồ sơ đề xuất, báo giá, bao gôm các nội dung chủ
+yêu SaU:
+a) Thông tin về gói thầu:
+- Số thông báo mời chảo hàng;
+- Tên gói thầu;
+- Tên bên mời thầu; tý "
+24
+- Hình thức lựa chọn nhà thầu (chảo hàng cạnh tranh thông thường hay
+chào hàng cạnh tranh rút gọn);
+
+- Loại hợp đồng:
+
+- Thời điểm hoàn thành mở hỗ sơ đề xuất, báo giá;
+
+- Tổng số nhà thầu tham dự.
+
+b) Thông tin về các nhà thầu tham dự:
+
+- Mã số doanh nghiệp hoặc mã số đăng ký kinh doanh của nhà thầu;
+
+- Tên nhà thầu;
+
+- Giá chào;
+
+- Ngày hết hiệu lực của hỗ sơ đề xuất, báo giá;
+
+- Giá trị bảo đảm dự thâu (đối với chào hàng cạnh tranh thông thường);
+
+- Ngày hết hiệu lực của bảo đảm dự thầu (đối với chào hàng cạnh tranh
+thông thường);
+
+- Thời gian thực hiện hợp đồng.
+
+3. Chi tiết các bước thực hiện theo Hướng dẫn sử dụng được đăng tải trên
+trang chủ Hệ thông mạng đâu thâu quốc gia.
+
+Điều 28. Đánh giá hồ sơ đề xuất, báo giá, thương thảo, thẩm định, phê
+duyệt kết quả lựa chọn nhà thầu, hoàn thiện và ký kết hợp đồng
+
+1. Thông báo mời chào hàng; hồ sơ yêu cầu kèm theo các văn bản sửa đối,
+làm rõ hô sơ yêu câu, bản yêu cầu báo giá; hô sơ đê xuất, báo giá kèm đơn dự
+thâu, biên bản mở hồ sơ đê xuất, báo giá qua mạng là cơ sở pháp lý đề đánh giá
+hồ sơ đê xuât, báo giá.
+
+a) Trường hợp có sự sai khác giữa thông tin trong biên bản mở hồ SƠ đề
+xuất, biên bản mở báo giá và thông tin trong file đính kèm của hỗ sơ đề xuất,
+báo giá thì căn cứ vào thông tin trong biên bản mở hồ sơ đề xuất, biên bản mở
+báo giá trừ trường hợp quy định tại Điểm b Khoản này;
+
+b) Trường hợp có sự sai khác giữa thông tin về bảo đảm dự thầu trên biên
+bản mở hồ sơ đê xuất và thông tin trong file đính kèm là file quét (scan) thư bảo
+lãnh thì căn cứ vào thông tin trong file quét (scan) thư bảo lãnh.
+
+2. Việc đánh giá hồ sơ đề xuất, báo giá, thương thảo hợp đồng, thẩm định
+và phê duyệt kêt quả đâu thâu được thực hiện theo Điêu 58 và Điêu 59 Nghị
+định sô 63/2014/NĐ-CP. Trường hợp cân thiết, bên mời thầu có thê yêu cầu nhà
+thâu làm rõ, bô sung tài liệu để chứng minh tư cách hợp lệ, năng lực và kinh
+nghiệm của nhà thâu.
+
+3. Sau khi kết quả lựa chọn nhà thầu được duyệt, bên mời thầu phải đăng
+tải thông tin về kêt quả lựa chọn nhà thâu trên Hệ thông mạng đấu thầu quốc gia,
+bao gôm các nội dung chủ yêu sau:
+
+a) Thông tin về gói thầu:
+
+- Số thông báo mời chào hàng; é¿
+
+25
+ị
+ị - Tên gói thầu;
+- Tên bên mời thầu;
+| - Hình thức lựa chọn nhà thầu (chào hàng cạnh tranh thông thường hay :
+| chào hàng cạnh tranh rút gọn);
+| - Thời điểm hoàn thành đăng tải kết quả lựa chọn nhà thâu.
+; b) Thông tin về nhà thầu trúng thầu: |
+| - Mã số doanh nghiệp hoặc mã số đăng ký kinh doanh của nhà thầu;
+| - Tên nhà thầu;
+- Giá chào;
+ị - Giá trúng thầu; _
+¡ - Điểm kỹ thuật (nếu có);
+| - Giá đánh giá (nếu có);
+| - Lý do chọn nhà thầu (nhà thầu được chọn và danh sách các nhà thầu
+không được chọn;
+: c) Đối với mỗi chủng loại hàng hóa, thiết bị trong gói thầu mua sắm hàng
+hóa, bên mời thâu phải đăng tải các thông tin sau:
+| - Tên hàng hóa;
+- Công suất; :
+- Tính năng, thông sô kỹ thuật;
+- Xuất xứ;
+| - Giá (hoặc đơn giá trúng thầu). '
+4. Việc hoàn thiện và ký kết hợp đồng được thực hiện theo Khoân 5 Điều
+ị 58 Nghị định sô 63/2014/NĐ-CP. "¬
+| 5. Thời gian trong chào hàng cạnh tranh qua mạng thực hiện theo quy
+Ị định tại Khoản 6 Điều 58 và Khoản 6 Điều 59 Nghị định sô 63/NĐ-CP.
+6, Chì tiết các bước thực hiện theo Hướng dẫn sử dụng được đăng tải trên \
+trang chủ Hệ thông mạng đầu thâu quôc gia.
+|
+26
+: |
+CHƯƠNG IV
+NGUỎN THU, QUẢN LÝ VÀ SỬ DỤNG CHI PHÍ ĐĂNG TẢI
+THÔNG TIN VỀ ĐẦU THẢU VÀ CHI PHÍ TRONG LỰA CHỌN
+NHÀ THẦU QUA MẠNG
+Mục 1
+NGUYÊN TẮC THU, QUẢN LÝ VÀ SỬ DỤNG CHI PHÍ ĐĂNG TẢI
+THÔNG TIN VÈ ĐẦU THẦU VÀ CHI PHÍ TRONG LỰA CHỌN
+NHÀ THẦU QUA MẠNG
+Điều 29. Nguyên tắc thu chỉ
+1. Tổ chức vận hành Hệ thống mạng đấu thầu quốc gia, Báo Đấu thầu có
+trách nhiệm thu, quản lý và sử dụng chi phí đăng tải thông tin về đấu thầu và chỉ
+phí trong lựa chọn nhà thầu qua mạng theo quy định tại Thông tư này để đảm
+bảo vận hành Hệ thống mạng đấu thầu quốc gia, Báo Đấu thầu theo đúng quy
+định.
+2. Nguồn thu chi phí đăng tải thông tin về đấu thầu và chỉ phí trong lựa
+chọn nhà thầu qua mạng quy định tại Mục 2 Chương IV của Thông tư này đảm
+bảo đủ bù đắp chỉ phí thực hiện các nhiệm vụ: (¡) cung cấp, đăng tải thông tin về
+đầu thầu trên Hệ thống mạng đấu thầu quốc gia, Báo Đấu thầu và (1) lựa chọn
+nhà thầu qua mạng.
+3. Không sử dụng nguồn ngân sách nhà nước cấp để thực hiện các nhiệm
+| vụ quy định tại Khoản 2 Điều này.
+Mục 2
+NGUON THỦ
+: Điều 30. Chỉ phí đăng tải thông tin về đấu thầu
+1. Thông tin về đấu thầu được đăng tải trên Báo Đấu thầu, Hệ thống mạng ,
+đấu thầu quốc gia phải chịu chỉ phí gồm:
+a) Thông báo mời quan tâm, thông báo mời sơ tuyến;
+b) Thông báo mời chào hàng, thông báo mời thầu;
+©) Danh sách ngắn.
+2. Không thu chỉ phí đăng tải trên Hệ thống mạng đấu thầu quốc gia, Báo
+Đầu thầu các nội dung thông tin sau: + :
+27
+a) Kế hoạch lựa chọn nhà thầu, nhà đầu tư;
+b) Kết quả lựa chọn nhà thầu, nhà đầu tư;
+c) Kết quả mở thầu đối với đấu thầu qua mạng;
+d) Thông tin xử lý vi phạm pháp luật về đầu thầu;
+đ) Văn bản quy phạm pháp luật về đấu thầu;
+e) Danh mục dự án đầu tư theo hình thức đối tác công tư (PPP), danh mục
+đự án có sử dụng đất;
+
+ø) Thông tin về nhà thầu, nhà đầu tư nước ngoài trúng thầu tại Việt Nam;
+
+h) Thông tin về cá nhân được cấp chứng chỉ hành nghề hoạt động đấu
+thầu;
+
+¡) Thông tin giảng viên về đầu thầu;
+
+k) Thông tin cơ sở đào tạo về đấu thầu;
+
+1) Thông báo hủy, gia hạn, điều chỉnh, đính chính các thông tin đã đăng tải
+quy định tại Điểm a, b, c Khoản 1 Điều này.
+
+3. Mức thu chỉ phí đăng tải thông tia về đấu thâu trên Hệ thống mạng đấu
+thầu quốc gia, Báo Đấu thầu được thực hiện theo quy định tại Khoản 1 Phụ lục HI
+ban hành kèm theo Thông tư này.
+
+4. Đối tượng chịu chỉ phí
+
+Bên mời thầu chịu chỉ phí đăng tải thông tin về đấu thầu trên Hệ thống
+mạng đấu thầu quốc gia, Báo Đấu thầu.
+
+Điều 31. Chỉ phí thực hiện lựa chọn nhà thầu qua mạng
+
+1. Các nội dung phải chịu chi phí thực hiện lựa chọn nhà thầu qua mạng bao
+gôm:
+
+a) Chi phí tham gia Hệ thống mạng đấu thầu quốc gia
+
+- Chỉ phí tham gia Hệ thống mạng đấu thầu quốc gia bao gồm chỉ phí
+đăng ký tham gia Hệ thống mạng đấu thầu quốc gia (nộp một lần khi đăng ký)
+và chỉ phí duy trì tên và đữ liệu của nhà thầu, nhà đầu tư trên Hệ thống mạng
+đấu thầu quốc gia (nộp vào Quý I hàng năm, trừ năm thực hiện đăng ký);
+
+- Đối với nhà thầu, nhà đầu tư đã hoàn thành việc đăng ký tham gia Hệ
+thông mạng đầu thầu quốc gia trước thời điểm Thông tư này có hiệu lực thi hành
+thì thanh toán chỉ phí duy trì tên và dữ liệu của nhà thầu trên Hệ thống mạng đầu
+
+thầu quốc gia từ năm 2016.
+__ Nhà thâu, nhà đâu tư không nộp chỉ phí duy trì tên và dữ liệu trên Hệ
+thống mạng đâu thâu quốc gia theo đúng thời hạn trên sau khi đã được nhắc nhở x
+28
+nhưng vẫn không nộp thì việc đăng ký trên Hệ thống mạng đấu thầu quốc gia bị
+xem là hệt hiệu lực, khi đó, nhà thâu, nhà đâu tư sẽ không in được bản xác nhận
+đã đăng ký tham gia Hệ thông mạng đâu thâu quôc gia quy định tại Khoản 3
+Điêu 6 Thông tư này.
+
+b) Chỉ phí nộp hồ sơ dự thầu, hồ sơ đề xuất
+
+Nhà thầu nộp hồ sơ dự thầu, hồ sơ đề xuất đối với các gói thầu áp dụng lựa
+chọn nhà thâu qua mạng phải thanh toán chỉ phí nộp hồ sơ dự thầu, hồ sơ đề xuất
+cho Tô chức vận hành Hệ thông mạng đấu thầu quốc gia.
+
+2. Mức chi phí tham gia Hệ thống mạng đấu thầu quốc gia, chỉ phí nộp hỗ sơ
+dự thâu, hỗ sơ đê xuât thực hiện theo quy định tại Khoản 2 Phụ lục HI ban hành
+kèm theo Thông tư này.
+
+3. Đối tượng chịu chỉ phí
+
+Nhà thầu, nhà đầu tư chịu chỉ phí tham gia Hệ thống mạng đấu thầu quốc
+gia và chỉ phí nộp hồ sơ dự thầu, hồ sơ đề xuất quy định tại Khoản 1 Điều này.
+
+Điều 32. Tổ chức thu, nộp chỉ phí
+
+1. Tài khoản của Tổ chức vận hành Hệ thống mạng đấu thầu quốc gia theo
+quy định tại Thông tư này là tài khoản tiền gửi do Cục Quản lý đấu thầu, Bộ Kế
+hoạch và Đầu tư mở tại Kho bạc Nhà nước hoặc tài khoản do đơn vị trực thuộc
+Cục Quản lý đấu thầu, Bộ Kế hoạch và Đầu tư có chức năng quán lý, vận hành
+Hệ thống mạng đấu thầu quốc gia mở tại ngân hàng thương mại.
+
+2. Đối với chi phí đăng tải thông tin về đấu thầu -
+
+a) Cục Quản lý đâu thầu, Bộ Kế hoạch và Đầu tư giao Báo Đấu thầu thực
+hiện nhiệm vụ thu chi phí đăng tải thông tin về đấu thầu. Toàn bộ khoản thu
+được, Báo Đầu thầu chuyển vào tài khoản do Cục Quản lý đâu thâu, Bộ Kê
+hoạch và Đầu tư mở tại Kho bạc Nhà nước.
+
+b) Bên mời thầu thực hiện thanh toán chỉ phí đăng tải thông tin về đấu
+thầu khi gửi phiếu cung cập thông tin đên Báo Đâu thâu hoặc trong vòng 02
+ngày làm việc kể từ ngày tự đăng tải thông tin trên Hệ thống mạng đấu thâu
+quốc gia.
+
+c) Chi phí đăng tải thông tin về đấu thầu được thu bằng đồng Việt Nam;
+được nộp bằng tiền mặt tại Báo Đấu thầu hoặc thanh toán trực tuyến, chuyển
+khoản vào tài khoản do Cục Quản lý đấu thầu, Bộ Kế hoạch và Đầu tư mở tại
+Kho bạc Nhà nước.
+
+đ) Trường hợp cần thiết, Báo Đấu thầu áp dụng hình thức ủy nhiệm thu
+không chờ chấp thuận để thu chỉ phí đăng tải thông tin về đấu thầu.
+
+: 3. Đối với chỉ phí lựa chọn nhà thầu qua mạng #
+29
+a) Nhà thầu, nhà đầu tư thanh toán chỉ phí tham gia Hệ thống mạng đấu
+thầu quốc gia, chi phí nộp hồ sơ dự thầu, hồ sơ để xuất theo quy định tại Điểm a, ị
+Điểm b Khoản 1 Điều 31 của Thông tư này.
+b) Chỉ phí thực hiện lựa chọn nhà thầu qua mạng được thu bằng đồng Việt |
+: Nam; được nộp băng tiên mặt hoặc thanh toán trực tuyến, chuyển khoản vào tài ˆ
+khoản của Tổ chức vận hành Hệ thống mạng đầu thầu quốc gia. |
+4. Trong quá trình thực hiện, nếu có vướng mắc hoặc có sự thay đôi mô |
+hình tổ chức thu, nộp chỉ phí, Cục Quản lý đấu thầu, Bộ Kế hoạch và Đầu tư báo
+cáo Bộ Kế hoạch và Đầu tư và Bộ Tài chính xử lý cho phù hợp.
+- : Mục 3 - l
+' QUẢN LY VÀ SỬ ĐỰNG CHÍ PHÍ ĐANG TAI THÔNG TIN VỀ ĐAU
+THÁU VÀ CHI PHÍ TRONG LỰA CHỌN NHÀ THAU QUA MẠNG cà
+|
+_ Điều 33. Nội dung chỉ |
+——. 1, Chi thực hiện nghĩa vụ với Ngân sách nhà nước.
+2. Chi cho hoạt động của Báo Đấu thầu bằng 100% tổng số thu chỉ phí
+đăng tải thông tin về đấu thầu.
+.34. Chi phục vụ vận hành Hệ thống mạng đấu thầu quốc gia, bao gồm:
+Thuê đường truyền, tiền điện; mua sắm bê sung, thay thể, nâng cập các thiết bị,
+bản quyền phần mềm; nâng cấp, chỉnh sửa phần mềm ứng dụng; bổ sung chỉ
+: nghiệp vụ chuyên môn, vật tư văn phòng.
+| 4. Chi cho việc tổ chức lưu trữ, quản lý các cơ sở đữ liệu trên Hệ thống
+_ mạng đấu thầu quốc gia.
+5. Chi cho hoạt động giải đáp thắc mắc, hỗ trợ người sử dụng Hệ thống
+mạng đấu thầu quốc gia; đảo tạo nâng cao năng lực chuyên môn cho cá nhân
+liên quan trực tiếp đến công tác hỗ trợ người sử dụng, vận hành Hệ thống mạng
+đấu thầu quốc gia.
+6. Các khoản chi khác liên quan trực tiếp đến công việc tiếp nhận, xử lý
+hồ sơ đăng ký tham gia Hệ thống mạng đấu thầu quốc gia, lựa chọn nhà thầu qua
+mạng, ứng dụng thanh toán trực tuyến và tích hợp với các hệ thống công nghệ
+thông tin khác.
+7. Chi duy tu, bảo dưỡng theo định kỳ hoặc theo yêu cầu kỹ thuật, nghiệp
+: vụ của Hệ thống mạng đấu thầu quốc. giaX
+30
+8. Chi phí thuê hệ thống dự phòng để đảm bảo Hệ thống mạng đấu thầu
+quôc gia hoạt động liên tục.
+
+9. Các khoản chi khác phục vụ trực tiếp cho việc đăng tải thông tin về đấu
+thâu và lựa chọn nhà thầu qua mạng.
+
+10. Dự phòng.
+
+Mức trích lập dự phòng bằng 5% trên kế hoạch chỉ các khoản chỉ từ
+Khoản 1 đên Khoản 9 Điêu này. Dự phòng chỉ được sử dụng khi đã điều chỉnh
+các khoản mục chỉ nhưng vẫn không đáp ứng được nhiệm vụ chỉ; không sử dụng
+để điều chỉnh tăng cho chỉ khác.
+
+Điều 34. Tổ chức lập, phê duyệt kế hoạch thu, chỉ
+
+1. Lập kế hoạch và phê duyệt kế hoạch
+
+Hàng năm, căn cứ kế hoạch đăng tải thông tin về đấu thầu trên Hệ thống
+mạng đâu thầu quốc gia, Báo Đấu thầu và kế hoạch tổ chức lựa chọn nhà thầu
+qua mạng, Tổ chức vận hành Hệ thống mạng đấu thầu quốc gia và Báo Đấu thầu
+lập kế hoạch thu chỉ phí lựa chọn nhà thầu qua mạng và chi phí đăng tải thông
+tin về đấu thầu; kế hoạch chỉ liên quan đến hoạt động đăng tải thông tin về đấu
+thầu và tổ chức lựa chọn nhà thầu qua mạng theo các nội dung tại Phụ lục IV
+kèm theo Thông tư này, tổng hợp vào đự toán của Cục Quản lý đấu thầu trình
+Bộ Kế hoạch và Đầu tư phê duyệt.
+
+Việc lập kế hoạch chỉ liên quan đến hoạt động đăng tải thông tin về đấu
+thầu và tổ chức lựa chọn nhà thầu qua mạng đảm bảo phù hợp với các tiêu
+chuẩn, định mức và chế độ tài chính hiện hành.
+
+2. Điều chỉnh kế hoạch
+
+Trong quá trình thực hiện, trường hợp phát sinh nhiệm vụ, Cục Quản lý
+đấu thầu được chủ động điều chỉnh các khoản chi từ Mục 1 đến Mục 7 Phần B
+Phụ lục IV kèm theo Thông tư này và chịu trách nhiệm về việc điều chỉnh trong
+phạm vi kế hoạch năm được duyệt. Việc điều chỉnh chỉ được thực hiện trong
+Quý IV năm kế hoạch.
+
+3. Quyết toán thu, chỉ
+
+Hàng năm, Tổ chức vận hành Hệ thống mạng đấu thầu quốc gia và Báo
+Đấu thầu có trách nhiệm lập quyết toán thu, chi theo các nội dung tại Phụ lục V
+kèm theo Thông tư này và tổng hợp vào quyết toán kinh phí hoạt động trong
+năm của Cục Quản lý đấu thầu, trình Bộ Kế hoạch và Đầu tư phê duyệt.
+
+Đối với khoản chênh lệch nguồn thu lớn hơn chi, hoặc các khoản chi
+trong kế hoạch được duyệt nhưng chưa chỉ hết, được chuyên sang thực hiện chỉ
+ở năm sau theo chế độ quy định. 4
+
+31
+Chương V -
+TRÁCH NHIỆM CUA CÁC BEN TRONG -
+CUNG CÁP, ĐÁNG TÀI THÒNG TIN VỀ ĐAU THAU
+VÀ LỰA CHỌN NHÀ THẤU QUA MẠNG
+
+Điều 35. Trách nhiệm của tô chức, cá nhân cung cấp, đăng tải thông
+tin về đấu thầu
+
+_—_ 1, Tổ chức, cá nhân thực hiện việc cung cấp, đăng tải thông tin về đấu
+thâu trên Hệ thông mạng đâu thâu quốc gia chịu trách nhiệm giải trình và tuân
+thủ các quy định tại Điêm ¡ Khoản 2 Điêu 75, Điều 79, Điêu 80 của Luật Đâu
+thâu, Điều 7 Nghị định số 63/2014/NĐ-CP, Điêu 4 Nghị định sô 30/2015/NĐ-
+CP, Khoản 1 Điều 2 của Thông tư này và thanh toán chi phí đăng tải thông tin về
+đầu thâu theo quy định tại Điều 30 và Điêu 32 của Thông tư này.
+
+_-- Tổ chức, cá nhân khi thực hiện việc cung cấp, đăng tái thông tin về đầu
+thâu trên Báo Đâu thâu có trách nhiệm tuân thủ theo quy định tại Điêu 7 Nghị
+định sô 63/2014/NĐ-CP, Điều 4 Nghị định sô 30/2015/NĐ-CP, Khoản I Điêu 2
+của Thông tư này và thanh toán chi phí đăng tải thông tin vê đầu thâu theo quy định
+tại Điêu 30 và Điêu 32 của Thông tư này.
+
+3. Trường hợp hồ sơ mời thầu, hỗ sơ yêu cầu phát hành sau khoảng thời
+gian nhiêu hơn 28 ngày so với ngày thông báo mời thâu, thông báo mời chào
+hàng được đăng tải trên Hệ thông mạng đầu thâu quôc gia, Báo Đâu thâu, bên
+mời thâu có trách nhiệm đăng tải lại thông báo mời thâu, thông báo mời chảo
+hàng đã được đăng tải trước đó.
+
+Điều 36. Trách nhiệm của Tổ chức vận hành Hệ thống mạng đấu thầu
+quốc gia, Báo Đấu thầu trong việc đăng tải thông tin về đấu thầu
+
+1. Ngoài các trách nhiệm quy định tại Điều §5 Luật Đấu thầu, Tổ chức
+vận hành Hệ thông mạng đầu thâu quốc gia còn có trách nhiệm sau đây:
+
+a) Chịu trách nhiệm liên quan đến thiết kế, xây dựng, nâng cấp Hệ thống
+mạng đâu thâu quôc g1a;
+
+b) Khắc phục những lỗi phát sinh khi vận hành nhằm đảm bảo Hệ thống
+mạng đầu thâu quốc gia hoạt động liên tục, ôn định, an toàn bảo mật và đáp ứng
+nhu câu người sử dụng;
+
+c) Xây dựng tài liệu hướng dẫn sử dụng, hỗ trợ bên mời thầu, nhà thâu,
+nhà đâu tư đăng ký, cập chứng thư sô tham gia Hệ thông mạng đâu thâu quôc
+gia và lựa chọn nhà thâu qua mạng. Cung cập các dịch vụ tuyên truyên, đào tạo,
+hướng dẫn bên mời thâu, nhà thâu, nhà đâu tư thực hiện cung câp và đăng tải
+thông tin vê đầu thâu trên Hệ thông mạng đâu thấu quôc gia và triên khai các
+dịch vụ liên quan đên thông tin về đâu thâu, lựa chọn nhà thâu qua mạng;
+
+đ) Tổng hợp các thông tin cân thiết để vận hành Hệ thống mạng đấu thầu
+quốc gia. Bảo đảm an toàn cho các trang thiệt bị của Hệ thông;
+
+32
+. _ đ) Thông báo danh sách các ngân hàng có kết nối đến Hệ thống mạng đấu
+thâu quôc gia đê thực hiện bảo lãnh dự thâu qua mạng, danh sách các tô chức
+cung câp dịch vụ chứng thực chữ ký sô công cộng tương thích với Hệ thống
+mạng đâu thâu quôc gia;
+
+e) Lưu trữ các thông tin đã đăng tải trên Hệ thống mạng đấu thầu quốc
+81A.
+
+2. Báo Đầu thầu có trách nhiệm:
+
+a) Tiếp nhận, đăng tải trên Báo Đầu thầu, Hệ thống mạng đấu thầu quốc gia
+thông tin về đầu thâu theo quy định tại các Khoản 2, 3 và 4 Điêu 8 Nghị định sô
+63/2014/NĐ-CP, Khoản 2, 3 và 4 Điều 5 Nghị định số 30/2015/NĐ-CP. Khi phát
+hiện những thông tin không hợp lệ, trong thời hạn tôi đa là 02 ngày làm việc kê từ
+khi bên mời thâu tự đăng tải thông tin lên Hệ thông mạng đâu thâu quốc gia hoặc
+kê từ ngày nhận được phiêu đăng ký thông tin, Báo Đâu thâu có trách nhiệm
+thông báo qua e-mail, điện thoại về nội dung thông tin không hợp lệ đê bên mời
+thâu tự chỉnh sửa, hoàn thiện, đăng tải trên Hệ thông mạng đâu thâu quôc gia,
+hoặc gửi lại cho Báo Đâu thâu đê thực hiện đăng tải theo quy định.
+
+b) Thông báo công khai trên Báo Đầu thầu, Hệ thống mạng đấu thầu quốc
+gia các mầu phiêu đăng ký thông tin băng tiêng Anh sử dụng cho gói thâu áp dụng
+đâu thâu quôc tê, dự án áp dụng sơ tuyên quốc tê.
+
+ò3. lrường hợp Tổ chức vận hành Hệ thống mạng đầu thầu quốc gia, Báo
+Đâu thâu có sai sót trong việc đăng tải thông tin về đầu thâu như: đăng chậm, sai
+nội dung hoặc cô tình không đăng tải thông tin gây thiệt hại cho bên mời thâu, nhà
+thâu, nhà đâu tư thì bát buộc phải thực hiện cải chính, công khai trên Hệ thông
+mạng đâu thâu quốc gia, Báo Đâu thâu. Ngoài ra, tùy theo mức độ sai sót, các cá
+nhân liên quan của Tô chức vận hành Hệ thông mạng đâu thâu quốc gia và Báo
+Đâu thâu còn bị xem xét xử lý trách nhiệm theo quy định của Bộ luật Lao động,
+Luật Cán bộ, công chức, Luật Viên chức và các quy định khác của pháp luật có liên
+quan.
+
+Chương VỊ -
+TÔ CHỨC THỰC HIỆN
+
+Điều 37. Hướng dẫn thi hành
+
+1. Lộ trình đăng ký thông tin nhà thâu trên Hệ thống mạng đấu thầu quốc
+gia
+
+Bắt đầu từ ngày 01/7/2016, trước thời điểm đóng thầu 02 ngày làm việc,
+nhà thầu, nhà đầu tư chưa có xác nhận đăng ký thông tin trên Hệ thông mạng
+đấu thầu quốc gia không được tham dự thâu đôi với các gói thâu, dự án có hình
+thức lựa chọn nhà thầu quy định tại các Điêu 20, 21, 22, 23, 24, 25 và 26 của
+Luật Đâu thâu. :
+
+2. Lộ trình áp dụng lựa chọn nhà thầu qua mạng
+
+33
+a) Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân
+các tỉnh, thành phó trực thuộc Trung ương, các Tập đoàn kinh tế, Tổng công ty
+nhà nước, các tổ chức chính trị - xã hội trừ các cơ quan quy định tại Điểm b
+Khoản này chỉ đạo các chủ đầu tư, bên mời thầu trực thuộc phải tổ chức lựa
+chọn nhà thầu qua mạng theo lộ trình như sau:
+
+- Năm 2016, thực hiện lựa chọn nhà thầu qua mạng tối thiểu 20% số
+lượng các gói thầu chảo hàng cạnh tranh, 10% số lượng các gói thầu quy mô nhỏ
+đấu thầu rộng rãi, đầu thầu hạn chế nhưng ít nhất là 01 gói thầu chào hàng cạnh
+tranh hoặc đầu thầu rộng rãi, đấu thầu hạn chế;
+
+- Năm 2017, thực hiện lựa chọn nhà thầu qua mạng tối thiểu 30% số
+lượng các gói thầu chào hàng cạnh tranh, 15% số lượng các gói thầu quy mô nhỏ
+đấu thầu rộng rãi, đấu thầu hạn chế; :
+
+- Từ năm 2018 trở đi, thực hiện lựa chọn nhà thầu qua mạng tôi thiểu 40%
+số lượng các gói thầu chào hàng cạnh tranh, 30% số lượng các gói thâu quy mô
+nhỏ đấu thầu rộng rãi, đấu thầu hạn chế;
+
+b) Ủy ban nhân dân Thành phố Hà Nội, Tập đoàn Điện lực Việt Nam và
+Tập đoàn Bưu chính Viễn thông Việt Nam (cơ quan, đơn vị đã thực hiện thí
+điểm đấu thầu qua mạng từ 01/7/2014 trở về trước) chỉ đạo các chủ đâu tư, bên
+mời thầu trực thuộc phải tổ chức đấu thầu qua mạng theo lộ trình như sau:
+
+- Năm 2016, tối thiểu 30% số lượng các gói thầu chào hàng cạnh tranh,
+20% số lượng các gói thầu quy mô nhỏ đấu thầu rộng rãi, đầu thầu hạn chế
+nhưng Ít nhất là 02 gói thầu chào hàng cạnh tranh hoặc đầu thầu rộng rãi, đấu
+thầu hạn chế;
+
+- Năm 2017, tối thiểu 50% số lượng các gói thầu chào hàng cạnh tranh,
+30% số lượng các gói thầu quy mô nhỏ đấu thầu rộng rãi, đầu thầu hạn chế;
+
+- Từ năm 2018 trở đi, tôi thiêu 50% số lượng các gói thầu chào hàng cạnh
+tranh, 40% số lượng các gói thầu quy mô nhỏ đấu thầu rộng rãi, đấu thầu hạn
+chê;
+
+Ộ c) Căn cứ tình hình thực tế của giai đoạn 2016 - 2018, Bộ Kế hoạch và
+Đầu tư tiến hành đánh giá tình hình áp dụng đấu thầu qua mạng đề điều chỉnh tỷ
+lệ áp dụng cho giai đoạn tiếp theo.
+
+3. Vào các dịp nghỉ lễ, tết hàng năm, Bộ Kế hoạch và Đầu tư hướng dẫn
+việc cung câp, đăng tải thông tin về đấu thầu trên Hệ thống mạng đấu thầu quốc
+gia, Báo Đâu thâu phù hợp với lịch nghỉ lễ, tết theo thông báo của Chính phủ.
+
+Điều 38. Hiệu lực thi hành
+
+1. Thông tư này có hiệu lực thi hành kê từ ngàyG/tháng Z/năm 2015.
+
+2. Kể từ ngày Thông tư này có hiệu lực thi hành, Thông tư liên tịch số
+20/2010/TTLT-BKH-BTC ngày 21 tháng 9 năm 2010 của Bộ Kế hoạch và Đầu
+tư và Bộ Tài chính quy định chỉ tiết việc cung cấp thông tin về đầu thầu để đăng
+tải trên Báo Đâu thâu; Thông tư sô 17/2010/TT-BKH ngày 22 tháng 7 năm 2010
+của Bộ Kê hoạch và Đâu tư quy định chí tiết thí điểm đấu thầu qua mạng hết
+hiệu lực thi hành ,x
+
+34
+3. Trong quá trình thực hiện, nếu có vướng mắc, các Bộ, cơ quan ngang
+Bộ, cơ quan thuộc Chính phủ, cơ quan khác ở Trung ương, Ủy ban nhân dân các
+cập, các tập đoàn kinh tê nhà nước, các tông công ty nhà nước và tỔ chức, cá
+nhân có liên quan gửi ý kiên vê Bộ Kê hoạch và Đâu tư và Bộ Tài chính để kịp
+thời xem xét, chỉnh lý./_Z
+T„BỘ TRƯỞNG KT.BỘ TRƯỞNG
+Ƒ .Á 3Ó TAI% HINH BỘ KẾ HOẠCH VÀ ĐẤU TƯ
+/ /THỮNRÙÔNGZf ZTMSRƯỞNG
+Km... A7-z%YÌI
+CS 2V "“"a 2
+@ TA 3Z
+Huỳnh Quang Hải b uang Thu
+Nơi nhận:
+- Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ;
+- VP BCĐT'W về phòng, chồng tham những;
+- HĐND, UBND các tỉnh, thành phô trực thuộc TW;
+~ Văn nhòng Trung ương và các Ban của Đảng:
+- Văn phòng Chủ tịch nước; -
+- Hội đồng Dân tộc và các Uỷ ban của Quốc hội;
+- Văn phòng Quốc hội;
+- Văn phòng Chính phủ;
+~ Tòa án nhân dân tôi cao; -
+- Viện Kiểm sát nhân dân tối cao;
+- Kiêm toán Nhà nước;
+- Cơ quan Trung ương của các đoàn thể;
+- - Phòng Thương mại và Công nghiệp Việt Nam;
+- Công thông tin điện tử Chính phủ; Công báo;
+- Các Sở KH&ĐT các tỉnh, thành phô trực thuộc TW;
+- Các Tập đoàn kinh tê nhà nước;
+- Các Tổng công ty 90, 91;
+- Các đơn vị thuộc Bộ KH&ĐT và Bộ Tài chính;
+- Bộ trưởng, các Thứ trưởng Bộ KH&ĐT và Bộ Tài chính;
+- Cục Kiêm tra văn bản QPPL-Bộ Tư pháp;
+- Lưu: VT, Bộ KH&ĐT (Cục QLĐT), Bộ Tài chính. F
++30
+35
+PHỤ LỤC]
+(Ban hành kèm theo Thông tư liên tịch số 0†/2015/TI1LT-BKHĐT-BTC
+ngày0§tháng 3 năm 2015 của Bộ Kê hoạch và Đấu tư - Bộ Tài chính)
+| Mẫu 1
+__—_ PHIẾU ĐĂNG KÝ THÔNG TIN_. :
+VĂN BẢN QUY PHẠM PHÁP LUẬT VE ĐẦU THÁU
+Kính gửi: Cục Quản lý đấu thầu - Bộ Kế hoạch và Đầu tư
+1. Tiêu đề: /ghi tên đơn vị gửi phiếu đăng Ìý}...................-. St nntitreetrerreerrrriee
+2. Số văn bản: /ghỉ số của văn bản quy phạm pháp luậ(,..........-----.-.ccccccccccccceecesằ«
+3. Cơ quan ban hành: .......................  -- TH HH TH HH g1 nh kh
+“0c 8.2177 .........................
+5. Chọn văn bản: ................. [rong nước: LÌ............ Quốc tế: L.............-ccccrcsree
+2v. na...
+7. Ngày ban hành: ............................. Ngày hiệu lực.................... Hee
+8. Tình trạng hiệu lực: ........................--- SH HH non kg ng nành nh
+........., HOẦW ............. tHhẲNG ........ HĂM........
+Đại điện hợp pháp của đơn vị đăng ký
+
+(Ký, ghỉ rõ họ tên, chức danh và đóng dấu)
+* Ghi chủ: Yêu cầu gửi kèm theo văn bản quy phạm pháp luật về đấu thấu (bản cứng và file
+mêm. File mêm gửi về địa chỉ chinhsachdauthau(@)mpi gov.vn).
+
+36
+| :
+PHIẾU ĐĂNG KÝ THÔNG TIN VỀ NHÀ THÂU,
+
+_ NHÀ ĐẦU TƯ NƯỚC NGOÀI TRÚNG THẦU TẠI VIỆT NAM
+_ Kính gửi: Cục Quản lý đấu thầu - Bộ Kế hoạch và Đầu tư
+| Ị
+“ho no nh ố . .ẽ...................ốỐ
+:
+
+vi. na... e...................... :
+- Tên nhà thầu/nhà đầu tư trúng thẦU:.........................c che Hee
+: - Địa chỉ đăng ký thành lập, hoạt động tại nước hoặc vùng lãnh thể nơi nhà thần, "
+nhà đầu tư đang hoạt động:.................. ccnQ HH nhà HH kh hờ nang
+- Địa chỉ chỉ nhánh hoặc văn phòng đại diện tại Việt Nam (nếu có}!..................-e-
+- Số điện "" . .. ...............Ố.ốỐốỐốỐ.
+¬: . . —— `...
+- Thời gian thực hiện gói thầu/dự ắn: ị
+' An  .. nn.ẽ ..................ố..
+| - Tổng số cán bộ, chuyên gia Việt Nam:..............ereetemrererdrrrrrrrrr người (
+| - Tông số cán bộ, chuyên gia nước "I8... .......ố.ẻ
+- Đội trưởng ự Án!............... ..ccc cúng HH HH0 1110101 110 nntArtrrr
+- Tên ngày tháng năm sinh, số hộ chiếu của cán bộ chủ chốt thực hiện gói thầu: |
+37 |
+«co; OẦU ............. tHẲNG ........ HĂM........
+Đại diện hợp pháp của đơn vị đăng ký
+(Ký, ghi rõ họ tên, chức danh và đóng dấu)
+
+38
+,
+
+| __ PHIẾUĐĂNG KÝTHÔNGTN
+
+XƯ LY VI PHẠM PHÁP LUẬT VỀ ĐÀU THAU |
+
+| Kính gửi: Cục Quản lý đấu thầu - Bộ Kế hoạch và Đầu tư
+
+| Á. Thông tin đơn vị đăng ký:
+
+“`... ca ẽs .ẽ.ẽẽ......... _
+Kiện Ta .................... .
+
+ị B. Thông tin tổ chức, cá nhân bị xử lý vi phạm:
+
+| - Tên tổ chức, cá nhân vi phạm:..................---- cà crk77.222 1.2 .1211.1.eHg
+
+Ị Ân . ...ẽ...................
+
+| - Hình thức xử lý vi phạm:
+
+: L_] Cảnh cáo | _
+
+_ [_] Phạt tiền (số ziễn)
+
+| [_] Cấm tham gia hoạt động đấu thần (/hởi gian cắm)
+
+- Lý do xử lý vị phạfm:......................... ung th HH0 1H tt 12114
+
+s
+
+ị . S — vv...., HOẦY ........... tHẲNG......... HĂM........
+
+| Đại điện hợp pháp của đơn vị đăng ký
+(Ký, ghỉ rõ họ tên, chức danh và đóng dấu)
+PHỤ LỤC H
+(Ban hành kèm theo Thông tư liên tịch số Ô3./2015/TTLT-BKHĐT-BTC
+ngày QŠ tháng .3.. năm 2015 của Bộ Kế hoạch và Đầu tư - Bộ Tài chính)
+Mẫu 4
+PHIÊU ĐĂNG KÝ THÔNG BÁO MỜI QUAN TÂM
+(Lựa chọn nhà thầu)
+Kính gửi: Báo Đấu thầu - Bộ Kế hoạch và Đầu tư
+Tên bên mời 0... `.  ... . .Ẽ
+D0 8s .ố.ốỐốỐốỐốốẻố.ẻẽẻố.N
+Điện thoại/fax/email: ¬...... ad.  .......
+Mã số thUÊ:,..................... HH. HH HT HT 1E nen
+Đề nghị Báo Đấu thầu đăng tải thông báo mời quan tâm với nội dung sau:
+1. Tên gói thầu: /gii theo tên gói thâu trong kế hoạch lựa chọn nhà thầu được
+VỆ TŸ .............. SH S HT HH HT HH HH HH HH HH HH re.
+-_ Giá gói thầu: /gửi fheo giá gói thầu trong kế hoạch lựa chọn nhò thâu
+CẴƯỢC đÌuVỆ(Ÿ! ..................... SH HH TH HH HH HH HH TT Hy
+-_ Nội dung chính của gói thầu: /ghi tóm tắt nội dựng chính của gói thầu
+nhưng không quá 150 Ù] .................... - ca TS HH nh tren rey
+-- Thời gian thực hiện hợp đồng: lghi theo thời gian thực hiện hợp đồng
+trong kê hoạch lựa chọn nhà thầu được đhVỆt..................... se skiceeeresses
+2. Tên dự án: (ghi rên dự ÁH} .ả................. Đà ST TH H HH HH HH HH Hee
+3. Nguồn vốn: [ghi theo nguôn vốn trong kế hoạch lựa chọn nhà thâu được
+Có 2P Phố... ad as.
+4. Hình thức lựa chọn nhà thầu: Đấu thầu rộng rãi trong nước hay quốc tế /gbí
+theo hình thức lựa chọn nhà thâu trong kế hoạch lựa chọn nhà thâu được duyệt
+5. Phương thức lựa chọn nhà thâu: lghi theo phương thức lựa chọn nhà thầu
+trong kê hoạch lựa chọn nhà tháu được duyyỆt}............ ... SH nh se eet
+6. Thời gian phát hành HSMQT: từ......... giờ..., ngày .......... tháng .......... năm
+„ «‹ đẾN TTƯỚC ........... ĐIỜ..., ngày ......... tháng .......... năm ........... /ø” thời điểm
+đóng thâu} (trong giờ hành chính) Ề.
+7. Địa điểm phát hành HSMQT: /giử ếên cơ quan, đơn vị phát hành HSMQT, địa
+chỉ, số điện thoại, fax, em] ................... sat c cv Tt HH9 HH kg nh nhe,
+8. Thời điểm đóng thầu: ........... gÌỜ..., ngày ........... tháng ........... năm ...........
+9. Thời điểm mở thầu: ........... giờ..., ngày ........... tháng ........... năm..........Š
+40
+Ị
+
+| W .
+
+‡
+
+¬.......bŠ ..ố....
+
+ị Đại diện hợp pháp của bên mời thầu
+
+ị ⁄ - ^ , x SE ;/
+
+(Ký, ghi rð họ tên, chúc danh và đóng dáu)
+
+|
+
+: .
+
+ị ,
+
+Â2 yay + , # ˆ sậ+ ^^ xẻ Ä_, „F24 7% x , Ẩ £
+: * Gửi chính xác tên, địa chỉ bên mời thấu đồ làm căn cứ xuấi hóa đơn :
+# «Œ r" 1t. `7 ~ là Ẩ- -T ` ` ~^ Ẩ v ^ 2 LA “
+
+TSMOT được phát hành niiền phí sau tôi thiểu 03 ngày làm: việc, kê từ ngây đâu tiên đăng
+
+l tái thông bảo mời quan tâm đến trước thời điểm đóng thôu.
+
+; 4 rởự Xc cổ £ Ä ¬ .-- $ XS Ã H P Ã _ NHẠC
+
+Thời điểm đóng thâu được quỹ định phải đảm bảo thời gian để nhà thâu chuẩn bị HSOT tôi
+
+" tư ` » Ẩ: cự: M2 P z ` ` ẽẼ .. 7 Ä £ 4t và » Ậâ
+
+1 thiểu lò 10 ngày đối với đấu thâu trong nước và 20 ngày đổi với đấu thầu quốc tế, kê từ ngày đề
+
+, tiên HSMQOT được phát hành đến ngày có thời điềm đồng thấu.
+
+- Š tiệc mở thu phải được tiên hành ngay sau thời điểm đóng thấu.
+|
+]
+1
+
+41
+Mẫu 5
+PHIẾU ĐĂNG KÝ THÔNG BÁO MỜI SƠ TUYỂN
+(Lựa chọn nhà thầu)
+Kính gửi: Báo Đấu thầu - Bộ Kế hoạch và Đầu tư
+Tên bên mời thầu: ...................... ¿2222222 2121111112111111227111 21711.211.111. 1.11. eeeye
+Địa CHỈ Ÿ............. Q9 3E 11 11111121111117111711111121111111521E 115111 ET1EEE E51
+Điện thoại/fax/email: "3...
+Mã số thuUÊ:...................... HH HH Tá HT TT Tá HT Tá HH TT TH HT
+Đề nghị Báo Đấu thầu đăng tải thông báo mời sơ tuyên với nội dung sau:
+1. Tên gói thầu: /ghỉ theo tên sói thâu trong kế hoạch lựa chọn nhà thâu được
+“2270 050Ẽ01ẼẺ8h hố. ...e..-...........
+- Loại gói thầu:
+Xây lắpL_ Ì Mua sắm hàng hóaL_| Phi tư vấn L_Ì Hỗn hợpL ]
+- Giá gói thầu: /ghi theo giá gói thấu trong kế hoạch lựa chọn nhà thâu
+đƯỢC dÌHUỆŸ: .......................à ẶGG S SH
+-_ Nội dung chính của gói thầu: /giỉ tóm tắt nội dung chính của gói thâu
+nhưng không quá 5Ú fÙj ........................ ch HN HH HH TH TH TH TH HH tho
+- Thời gian thực hiện hợp đồng: /giỉ heo thời gian thực hiện hợp đồng
+trong kê hoạch lựa chọn nhà thâu được dỈWVỆÍƑ...........................--.-c-cccceccccca
+2. Tên dự án hoặc tên dự toán mua sắm đối với mua sắm thường xuyên: (gửi tên
+dự án, dự tOIH HéMŒ SỐ TH ............... TH TH HT TH HH Hà TH KH Hà HH nà HH
+3. Nguồn vốn: [ghi theo nguồn vốn trong kế hoạch lựa chọn nhà thấu được
+“278... ...............
+4. Hình thức lựa chọn nhà thầu: Đấu thầu rộng rãi có sơ tuyển trong nước hay
+quôc tê (ghi theo hình thức lựa chọn nhà thâu trong kê hoạch lựa chọn nhà thấu
+c2 2P S006 n6 nh an. .ốe........
+3. Phương thức lựa chọn nhà thầu: [ghi theo phương thức lựa chọn nhà thấu
+trong kê hoạch lựa chọn nhà thâu được đuyỆ†.................. các tk nkitsireerrreerreree
+6. Thời gian phát hành HSMST: từ ......... giờ..., ngày.......... tháng ........... năm
+««  đÊẾN tƯỚC ........... HIỜ..., ngày .......... tháng .......... năm ........... /ehi thời điểm
+đóng thầu] (trong giờ hành chính).
+1. Địa điểm phát hành HSMST: /gii tên cơ quan, đơn vị phát hành HSMST, địa
+G1. ./2.8/,22108...78... 008 nnnnntta......
+8. Thời điểm đóng thầu: ........... giờ..., ngày ........... tháng ........... năm ............'
+9. Thời điểm mở thầu: ........... giỜ..., ngày ............ tháng ........... năm..........
+....‹ „ TOỜVW ........ HẲNG ........ HỐMH........
+Đại điện hợp pháp của bên mời thầu
+42
+|
+| , |
+ị i
+| (Ký, ghi rõ họ tên, chức danh và đóng dáu) |
+'
+Ù
+| ¡
+"2 Ghi chính xác tên, địa chỉ bên mời thầu để làm căn cứ xuất hóa đơn
+3 HSMST được phát hành miễn phí sau tối thiểu 03 ngày làm việc, kế từ ngày đầu tiên đăng
+tải thông báo mời sơ tuyên đên trước thời điệm đóng thấu.
+* Thời điểm đóng thầu được quy định phải đâm bảo thời gian đề nhà thầu chuẩn bị HSDST tối .
+thiểu là 10 ngày đôi với đâu thâu trong nước và 20 ngày đôi với đâu thâu quốc tê, kế từ ngày đâu
+tiên HSMST được phái hành đên ngày có thời điêm đóng thâu.
+| Š Việc mở thâu phải được tiến hành ngay sau thời đim đóng thâu.
+ị h
+{
+Ỷ
+Ị
+Ỉ
+Ệ
+| "
+ị ị
+| 1
+ta
+ị
+ị :
+: .
+‡
+: 43 ị
+Mẫu 6
+_ PHIẾU ĐĂNG KÝ THÔNG BÁO MỜI CHÀO HÀNG
+Kính gửi: Báo Đấu thầu - Bộ Kế hoạch và Đầu tư
+Tên bên mời thầu:”......................-2--¿-- 2s x41 E1 EEEE1715121E171122111211251221E111E1EcEEe re
+a7 7...
+Điện thoại/fax/email: —.  .......ẽ “(d4
+bu PA... ........
+Đề nghị Báo Đấu thầu đăng tải thông báo mời chào hàng với nội dung sau:
+1. Tên gói thầu: /gbi £heo tên gói thâu trong kế hoạch lựa chọn nhà thầu được
+Có 27PEESSSREheaL.:::.:.:.
+- Loại gói thầu:
+Xây lắpL Ì Mua sắm hàng hóaL Ì Phi tư vấnL_Ì Hẫn hợpL Ì
+- Giá gói thầu: /ghi theo giá gói thấu trong kế hoạch lựa chọn nhà thâu
+c1 c 3 27-PEEE YYNAẻẻn......................
+-_ Nội dung chính của gói thầu: /ghỉ tóm tắt nội đụng chính của gói thấu
+nhưng không quá 10 ti} ............................----+<S<cx St An KTS R41 ng ngu
+- Thời gian thực hiện hợp đồng: [ghi theo thời gian thực hiện hợp đồng
+trong kế hoạch lựa chọn nhà thâu được đVỆŸ........................ c5 S+<< Seo
+2. Tên dự án hoặc tên dự toán mua sắm đối với mua sắm thường xuyên: (bi fên
+“68.17100016... .OS^......
+3. Nguồn vốn: /ghi theo nguôn vốn trong kế hoạch lựa chọn nhà thầu được
+“3/2 nha...Ảd..................
+4. Hình thức lựa chọn nhà thầu: Chào hàng cạnh tranh trong nước hay quốc tế
+[ghi theo hình thức lựa chọn nhà thấu trong kê hoạch lựa chọn nhà thâu được
+“1 27Ẽ0PP0PẼẼẼẺ8hh he... .-:...
+5. Phương thức lựa chọn nhà thâu: [ghi theo phương thức lựa chọn nhà thâu
+trong kế hoạch lựa chọn nhà thâu đưỢC đỶMVỆTƑ..................~.- c snScSnSx Si ririereeseee
+6. Thời gian phát hành HSYC: từ ......... giờ..., ngày............. tháng............ năm
+.....„„ đÊT TTƯỚC............ ĐIỜ..., ngày .......... tháng .......... năm ........... (øhi thời điểm
+đóng thâu] (rong giờ bành chính) *.
+1-5 Địa điểm phát hành HSYC: /gii tên cơ quan, đơn vị phát hành HSVC, địa chỉ,
+SỐ điện thoại, ƒAax, ermidiÏJ ......................... -o co cà cà TH TH HH KH ngưng 4v
+8. Giá bán 01 bộ HSYC:”.......................--.ktt tt 2111221 ..T111.111....1.e.1eeree
+9. Bảo đảm dự thầu: /gii số tiền bằng số và bằng chữ, đồng tiền sử dụng, hình
+L.....1...TI0IRSNES ena.agẦẦ.........
+10. Thời điểm đóng thầu: ........... giờ..., ngày .......... tháng ........... năm ...........
+11. Thời điểm mở thầu:........... gÌỜ..., ngày........... tháng ........... năm .........."
+44
+........ ; ƯỜU ........ (HÃNG ........ HỐM ........
+¬ Đại diện hợp pháp của bên mời thầu
+(Ký, ghi rõ họ tên, chức danh và đóng dấu)
+
+12 Ghi chính xác tên, địa chỉ bên mời thâu để làm căn cứ xuất hóa đơn |
+3 Đối với gói thâu xây lắp có giá gói thâu không quó 5 tỷ đồng phải ghi rõ “gói thâu dành cho :
+nhà thâu là doanh nghiệp cắp nhỏ và siêu nhỏ ”. :
+* HSVC được phát hành sau tối thiếu 03 ngày làm việc, kế từ ngày đầu tiên đăng tải thông {
+báo mời chào hàng đến trước thời điêm đóng thấu.
+__ * Giá bán 01 bộ HSVC (bao gồm cả thuê) tối đa là 1.000.000 đồng đối với chào hàng cạnh
+tranh trong nước. Đôi với chào hàng cạnh tranh quốc tê, mức giá bán theo thông lệ đâu thâu h
+quốc tê. Trường hợp phát hành HSTYC qua đường bưưu điện, bên mời thâu ghi rõ các khoản chỉ |
+- phí phái sinh liên quan mà nhà thấu phải thanh toán đê nhận được HSVC. Trường hợp miên
+| phí, bên mời thầu ghỉ rõ là “Miễn phí”. Ị
+Š Giá trị bảo đêm dự thầu được quy định từ 1% đến 1,5% giá gói thâu. |
+7 Thời điểm đóng thầu được quy định phải đảm bảo thời gian để nhà thâu chuẩn bị HSĐX tối
+thiểu là 5 ngày làm việc, kê từ ngày đâu tiên HSYC được phái hành đên ngày có thời điêm
+| đóng thâu. :
+| Ê Viác mở thầu phải được tiến hành ngay sau thời điểm đóng thâu. ị
+| 45
+Mẫu 7
+PHIẾU ĐĂNG KÝ THÔNG BÁO MỜI THẦU
+(Lựa chọn nhà thâu)
+Kính gửi: Báo Đấu thầu - Bộ Kế hoạch và Đầu tư
+I8. 00 AB eẽẽ a1...
+Địa CHhỈ:Ể............ TT 217191110 5 16 10 Tu c1 T0 9n ve gveve cu crrrxe
+Điện thoại/fax/email: M..............................
+h8 sài: 0... ..........................
+Đề nghị Báo Đấu thầu đăng tải thông báo mời thầu với nội dung sau:
+1. Tên gói thầu: /gbi theo tên gói thâu trong kế hoạch lựa chọn nhà thấu được
+C0) TRRNGẢÝỔỔỔỔẮIĨIỒ................
+- Loại gói thầu:
+Xây lắpL Ì Mua sắm hàng hóaL Ì Tư vánL Ì Phi tư vấn Ì Hỗn hợp L_]
+- Giá gói thầu: /ghỉ theo giá gói thầu trong kế hoạch lựa chọn nhà thâu
+QƯỢC đHUỆƒ ,...........cĂGSĂ TS eeeeeerre
+-_ Nội dung chính của gói thần: /ghi tóm tắt phạm vi công việc, quy mồ, nội
+dung chính của gói thâu nhưng không quả 150 ftfƑ .........................---««cc-eeeeee
+- Thời gian thực hiện hợp đồng: /ghi theo thời gian thực hiện hợp đông
+trong kê hoạch lựa chọn nhà thâu được đuJỆ.................. --.. co s««sesnseessese
+2. Tên dự án (hoặc tên dự toán mua sắm đối với mua sắm thường xuyên) /gửi
+tên dự án, dự tOIN HQ SỐ] ..................s SG HH TH Họ ke
+3. Nguồn vốn: /ghi theo nguồn vốn trong kế hoạch lựa chọn nhà thâu được
+75/278 0nẺnẼẺẼhh.e......e...............
+4. Hình thức lựa chọn nhà thầu: Đầu thâu rộng rãi trong nước hay quốc tế /ghỉ
+theo hình thức lựa chọn nhà thấu trong kê hoạch lựa chọn nhà thấu được duyệt]
+3. Phương thức lựa chọn nhà thầu: [ghi theo phương thức lựa chọn nhà thâu
+trong kê hoạch lựa chọn nhà thâu được dÌHJỆƒ.....................- HH Hee
+6. Thời gian phát hành HSMT: từ ......... giờ..., ngày.......... tháng.......... năm
+.... 5. đến trƯỚC ......... ĐIỜ..., ngày .......... tháng ........... năm ........... /ø/ỉ thời điêm
+đóng thâu] (rong giờ hành chính) *.
+7. Địa điểm phát hành HSMT: /gii rên cơ quan, đơn vị phát hành HSMT, địa
+chỉ, số điện thoại, ƒAX, ©IiÏÏj ..................... --- -- HH nọ nh HH ngư
+8. Giá bán 01 bộ HSMTT: Ÿ........................ tt 2 HH... rrriiiee
+9. Bảo đảm dự thầu: /gii số tiền bằng số và bằng chữ, động tiền sử dụng, hình
+bó Ẵ,Ã.. JAIRRRREDOAAAA nan...
+10. Thời điểm đóng thầu.......... giờ..., ngày .......... tháng........... năm ............
+11. Thời điểm mở thầu ........... giỜ..., ngày ........... tháng .......... năm ........... °
+46
+' ` L4 -4
+c...... ; OỜẦU ........ tHẲNG ........ HĂM........ L
+- Đại diện hợp pháp của bên mời thầu
+(Ký, ghi rõ họ tên, chức danh và đóng dâu)
+*2 Ghi chính xác tên, địa chỉ bên mời thâu để làm căn cứ xuất hóa đơn :
+3 Đối với gói thâu xây lắp có giả gói thâu không quá 5 tỷ đông phải ghỉ rõ “gói thâu dành cho
+nhà thâu là doanh nghiệp cấp nhỏ và siêu nhỏ ”. ì
+* /ISMT được phát hành sau tối thiểu 03 ngày làm việc, kế từ ngày đầu tiên đăng tải TBMT
+: đên trước thời điềm đóng thâu. _
+Ÿ Giá bán 01 bộ HSMT (bao gỗm cả thuê) tối đa là 2.000.000 đồng đối với đấu thầu trong |
+: nước. Đôi với đấu thâu quốc tế, mức giá bản theo thông lệ äáu thâu quôc tê. Trường hợp phát
+| hành HSMT qua đường bưu điện, bên mời thâu ghỉ rõ các khoản chỉ phí phái sinh liên quan
+ị mà nhà thâu phải thanh toán đê nhận được HSMT. Trường hợp miễn phí, bên mời thẫu ghi rõ
+là “Miên phí”.
+| Š Giá trị bảo đảm dự thâu được quy định từ 1% đến 3% giá gói thầu. Đối với gói thầu quy mô
+ị nhỏ, giá trị bảo đàm dự thấu từ 1% đến 1,3% giá gói thầu.
+ị ú Thời điểm đóng thâu được quy định phải đâm bảo thời gian để nhà thâu chuẩn bị HSDT tối
+thiêu là 20 ngày đôi với đâu thêu trong nước và 40 ngày đôi với đâu thấu quốc tê, kê từ ngày .
+đâu tiên HSMT được phát hành đến ngày có thời điểm đóng thâu. Đối với gói thâu quy mô
+| nhỏ, thời điêm đóng thâu được quy định phải đảm bảo thời gian để nhà thâu chuẩn bị HSDT |
+tôi thiếu là 10 ngày.
+h \ Việc mở thâu phải được tiến hành công khai và bắt đầu ngay trong vòng 01 giò, kể từ thời L
+điêm đóng thầu.
+|
+|
+|
+ị
+|
+| 47
+Mẫu §
+PHIẾU ĐĂNG KÝ THÔNG TIN DANH SÁCH NGẮN
+(Danh sách nhà tháu trúng sơ tuyên đôi với đâu thâu rộng rãi có sơ tuyên/danh
+sách nhà thâu được mời tham dự thâu đôi với đầu thâu hạn chê/danh sách nhà
+thấu có hồ sơ quan tâm đáp ứng yêu cẩu của hồ sơ mời quan tâm)
+Kính gửi: Báo Đầu thầu - Bộ Kế hoạch và Đầu tư
+Tên bên mời thầu: .................. ... cv E21 EHx111117111211 711 1111211211212111211111 2111201 xe
+Địa CHỈ... TS 1111351 91151112111521101111210111121111.1118151111111E111211121511512EEEcEecesree
+Điện thoại/fax/©imail:...........................-- sọc SH TH HH nen
+2N oi N .......ố.........................
+Đề nghị Báo Đấu thầu đăng tải thông báo danh sách ngắn với nội dung sau:
+1. Tên gói thầu: (ghi theo tên gói thâu trong kế hoạch lựa chọn nhà thẩu được
+2. 2780PẼ1ẼẺ®®.........................................
+2. Hình thức lựa chọn nhà thầu: /, chỉ theo hình thức lựa chọn nhà thâu trong kế
+hoạch lựa chọn nhà thấm được đhUJỆ ...................... cong
+EU ác 07.1. 1c g7 7n... .ốẻ.................
+4. Quyết định phê duyệt danh sách ngắn: /ghỉ rõ số văn bản, ngày và chức danh
+772814482 8-/1).270 0000008086 .e....................
+5. Danh sách ngắn (Danh sách nhà thầu trúng sơ tuyển đối với đấu thâu rộng
+rãi có sơ tuyên/danh sách nhà thâu được mời tham dự tháu đôi với đâu thâu hạn
+chê/danh sách nhà thâu có hồ sơ quan tâm đáp ứng yêu cáu của hô sơ mởi quan
+tâm):
+` -_ | Nước hoặc vùng lãnh
+STT Tên nhà thầu Ÿ Địa chỉ của nhà thầu | thổ nơi nhà thầu đăng
+ký hoạt động
+BHHHIad..
+wRaiaàồỗdđẳáẳắaaađ.
+JÍĩmm  a HT
+c...... y HOT ........ (ỐNG ........ HỒMH........
+Đại diện hợp pháp của bên mời thầu.
+(Ký, ghi rõ họ tên, chức danh và đóng dâu)
+1È Ghi chính xác tên, địa chỉ bên mời thầu để làm căn cứ xuất hóa đơn.
+3 Trường hợp là liên danh cần nêu rõ tên thành viên đứng đầu và các thành viên còn lại.
+* Trường hợp đấu thầu quốc tế phải ghỉ rõ nước hoặc vùng lãnh thổ nơi nhà thầu đăng ký hoạt
+động.
+48
+l +
+r.
+Mẫu 9a
+PHIẾU ĐĂNG KÝ THÔNG TIN KÉT QUÁ LỰA CHỌN NHÀ THẢU
+(áp dụng đối với gói thầu xây lắp, tư vấn, phi tư vấn và hỗn hợp)
+Kính gửi: Báo Đấu thầu - Bộ Kế hoạch và Đầu tư
+8n 117... ...................
+Địa Chỉ:,........ vn HH HT kh gà tàng nh 4211118111810117110010171cP
+Điện thoại/fax/eImaÌÌ:...................- «sọ. HH ng T211 TT n2 00 Hit nh 7117010101111
+| Đề nghị Báo Đấu thầu đăng tải thông báo kết quả lựa chọn nhà thâu với nội :
+dung sau: |
+_ —— ————————————— _
+: IR I sé | Hình Thời
+Ỷ h ˆ £
+ị ề R ˆ hú sư .., | Nhà : lan uyệt
+ị Tên | Tên thông ỨC | Giá | Giá Loại Ễ Quy
+dự sẻ Í lựa „ , thâu thực | định
+STT| .' | gói | báo ì gót | trúng , hợp tà R .
+án À1 .. | chọn _ › 3| trúng | .4 s| hiện phê
+thâu | mời . | thâu | thâu › 3 | đông „„4
+› 2 | nhà _ | thâu hợp | duyệt
+thâu À1 ' À3
+| thâu đồng
+. ........ › HOỜY ........ [DÁNG ........ HỒ ........
+| Đại diện hợp pháp của bên mời thầu
+| (Ký, ghi rõ họ tên, chức danh và đóng đấu)
+| Hị . £ *
+Ghỉ theo kê hoạch lựa chọn nhà thâu được phê duyệt.
+Ị ‡ Ghi theo số thông báo mời thầu trên Hệ thống mạng đấu thâu quốc gia đối với gói thâu áp
+ị đụng hình thức đêu thâu rộng rãi, chào hàng cạnh tranh.
+f , r " ` r ` `
+Ÿ Ghi theo quyết định phê duyệt kê quả lựa chọn nhà thấu. Đôi với thông tin vê nhà thấu
+trúng thâu cần nêu rõ tên thành viên đứng đầu và các thành viên còn lại trong trường hợp là
+ị liên danh.
+| * Cần ghi rõ số văn bản, ngày và chức danh của người phê duyệt.
+|
+'
+ị “
+ị
+:
+Mẫu 9b
+PHIẾU ĐĂNG KÝ THÔNG TIN KÉT QUẢ LỰA CHỌN NHÀ THẦU
+(áp dụng đối với gói thầu mua sắm hàng hóa)
+Kính gửi: Báo Đấu thầu - Bộ Kế hoạch và Đầu tư
+0-6. nh... ...................
+2891177 ..........................
+9)1008101e711413i11 D0008. ......................
+Đề nghị Báo Đấu thầu đăng tải thông báo kết quả lựa chọn nhà thầu với nội
+dung sau:
+lu...
+2. Tên gói thầU”:...............:-- TQ S SE cv SH HT nu ch nhện
+3. Số thông báo mời thầu”:.............. .--- s H21 ng vn nh nh net
+c.ẽ.... nổ an 6e. ai
+5. Giá trúng thầẦUŸ:.................c cà c 01222 nE HH TT kh chen
+6. Nhà thầu trúng thầu”:..................----sn SH nH TT vn nh kh
+rốn... daaga.....
+8. Thời gian thực hiện hợp đồng”:.................-- -- Tàn nen
+9. Quyết định phê duyỆt”:...............- ng nhe kg
+10. Thông tin về các hàng hóa thuộc gói thầu:
+Tên hàng Côn Tính năng, : Giá/Đơn
+STT| hóa °Š | thôngsốkỹ | Xuất xứ | giá trúng | Ghi chú
+suat ˆ 2 Ầ .
+thuật cơ bản thâu
+DI:
+* Đối với trang thiết bị y tế, cột (3) ghỉ thông tin về công suất, cấu hình thiết bị.
+‹... y HOƯỜY ........ HẲNG ........ HỐM.........
+Đại diện hợp pháp của bên mời thầu
+(Ký, ghi rõ họ tên, chức danh và đóng đâm)
+50
+ị , ` ị
+Ì Ghi theo kế hoạch lựa chọn nhà thấu được phê duyệt. :
+
+2 Ghi theo số thông báo mời thâu trên Hệ thông mạng đấu thâu quốc gia đối với gói thâu áp :
+
+dụng hình thức đâu thầu rộng rãi, chào hàng cạnh tranh.
+
+Lầ ; . ` Lá ` ` ‹ l
+
+Ị ` Ghi theo quyết định phê duyệt kết quả lựa chọn nhà thâu. Đôi với thông tin về nhà thâu
+trúng thâu cân nêu rõ tên thành viên đứng đầu và các thành viên còn lại trong trường hợp là
+
+liên danh. .
+
+* Cân ghi rõ số văn bản, ngày và chức danh của người phê duyệt.
+
+' , !
+:
+ị
+; 1
+ị
+
+1 Ũ
+: Ị
+|
+f |
+.
+| ị
+|
+ị
+
+_
+| 31 ị
+. ị
+1
+Mẫu 10
+PHIẾU ĐĂNG KÝ THÔNG BÁO MỜI SƠ TUYẾN
+(Đôi với dự án đầu tư theo hình thức đôi tác công tư (PPP))
+Kính gửi: Báo Đâu thầu - Bộ Kế hoạch và Đầu tư
+Tên bên mời thầu: ”...................--cs+Lt HH2 1121111211111. T1... .1..Errrrkrio
+21077 1...
+Điện thoại/fax/email: ......................................
+"S0 7... ..............................
+Đề nghị Báo Đầu thầu đăng tải thông báo mời sơ tuyển lựa chọn nhà đầu tư thực
+ị hiện dự án đâu tư theo hình thức đôi tác công tư (PPP) với nội dung sau:
+1. Tên bên mời thầu:.......................--- + x21 12 2 E1 trR..E.ELE.EELTLEEEEHirrierrrirriii
+2. Nội đung chính của dự án [giỉ tóm tắt nội dung chính của dự án theo các mục
+như sau nhưng không quá 150 từ]
+KHI Ong. Ha... ........
+- Loại dự án: Nhóm CL_Ï Không thuộc Nhóm CL_ Ì _
+- Địa điểm dự kiến thực hiện dự án:................. ¿c5 ch 2v Sen 2211114011101 11121 tre
+- Thời gian đự kiến thực hiện dự án:.......................----- ¿se csct 2v Ex 2221111711...
+VI Ai goyaạ..
+(5ï ion na ..... .  .....................
+v00... an 6 ẽ  ẽ . . ................
+no 1n... ...................
+- Vốn đầu tư của Nhà nước tham gia thực hiện dự án (nếu tàn
+3. Hình thức: ƒghỉ cụ thể sơ tuyển quốc tế hoặc trong nHỚ€}.....................-..cc-ec«cceccee
+4. Thời gian phát hành HSMST: từ ....... giờ..., ngày ....... tháng .......... năm ........
+đến........ giờ... ngày......... tháng......... năm......... /gửỉ thời điểm đóng
+thâu] (trong giờ hành chính).
+5. Địa điểm phát hành HSMST: /gii tên cơ quan, đơn vị phát hành HSMST, địa
+chỉ, số điện thoại, ƒAx, eldiÏ] .......................... «ch HH HH HH1 1414 1111 crre
+6. Giá bán 01 bộ HSMST: /gii giá bán một bộ HSDSTỶ'......................ccccccsccereereeree
+7. Thời điểm đóng thầu: ........... giờ..., ngày ..............tháng............. năm _.
+8. Thời điểm mở thầu .......... giỜ..., ngày .............. tháng........... năm .............
+¬...................Ắ..Ắ.........
+Đại diện hợp pháp của bên mời thầu
+52
+|
+Ị ` r |
+(Ký. ghi rõ họ tên, chức danh và đóng dâu) |
+È Ghi chính xác tên, địa chỉ bên mời thâu để làm căn cứ xuất hóa đơn
+3 HSA/ST được phái hành sau tôi thiểu 03 ngày làm việc, kỂ từ ngày đâu tiên đăng tải thông
+bảo mời sơ tuyên.
+* Giá bản 01 bộ HSMST không quá 5.000.000 đồng đối với đấu thâu trong nước và không quá
+10.000.000 đông đổi với đầu thâu quốc tê. Riêng đôi với dự án PPP nhóm C, giá bán 01 bộ
+TSMST không quá 5.000.000 động. Trường hợp phát hành HSMST qua đường bưu điện, bên
+mời thấu ghỉ rõ các khoản chỉ phí phát sinh liên quan mà nhà thâu phải thanh toán để nhận
+được HSMST.
+T1 hời điềm đóng thâu được quy định phải đảm bảo thời gian để nhà thầu chuẩn bị HSDST tối
+thiêu là 30 ngày kê từ ngày đâu tiên phát hành HSMST cho đên ngày có thời điểm đóng thâu.
+kiêng đôi với dự án PPP nhóm C, thời điêm đóng thâu tôi thiêu là 10 ngày kê từ ngày đầu tiên
+phát hành HSMST cho đến ngày có thời điểm đóng thâu.
+* HSDST được mở công khai và bắt đầu trong vòng 01 giờ, kễ từ thời điểm đóng thâu.
+_
+š '
+- Ỉ H
+' 53 |
+Mẫu 11
+PHIẾU ĐĂNG KÝ THÔNG BÁO MỜI SƠ TUYỂN _
+(Đối với dự án đầu tư có sử dụng đất)
+Kính gửi: Báo Đấu thầu - Bộ Kế hoạch và Đầu tư
+I0... An... ...................
+0...
+915a80ise;apsd¬i1I 010088... .....................
+R0... .....ằ .................
+Đề nghị Báo Đấu thầu đăng tải thông báo mời sơ tuyển lựa chọn nhà đầu tư thực :
+hiện dự án đâu tư có sử dụng đât với nội dung sau:
+1. Tên bên mời thầu:.....................---s---++tt+Evt 227313 2571712E17 1111. 11.1111. 1...
+2. Nội dung chính của dự án [ghi tóm tắt nội dung chính của dự án theo các mục
+như sau nhưng không quá 150 từ]
+VI. .....................
+- Tên và địa điểm quỹ đất, khu đất dự kiến thực hiện dự án:......................---ccccsccccses |
+- Tổng diện tích sử dụng đấtt:....................--. + tt t2 n2 HE HH 712m etkeerrrrriee
+- Sơ bộ tổng chi phí thực hiện dự án:..................... --- cntv nHrHH.H 0221 trerrre.
+- Mục tiêu của dự ắn:....................... -- sgk ng 00118 1 117 1141 KH
+3. Hình thức: ƒghỉ cụ thể sơ tuyến quốc tẾ hoặc tFOHg HưỚ€] ..........-.....-.--cccccSccccieree
+4. Thời gian phát hành HSMST: từ ....... giờ..., ngày ....... tháng .......... năm ........
+đến........ giờ... ngày......... tháng........... năm......... /gửí /hời điểm đóng
+thâu? (trong giờ hành chính)Ÿ.
+5. Địa điểm phát hành HSMST: /ghi tên cơ quan, đơn vị phát hành HSMST, địa
+Chỉ, sô điện thoại, ƒqx, €IAiÏ ..................... sóng tà tk vn nh khe tư
+6. Giá bản 01 bộ HSMST: /gihi giá bản một bộ ;2191Y/EEEEE.......
+7. Thời điểm đóng thầu: ........... giờ..., ngày .............tháng............. năm ............ _
+8. Thời điểm mở thầu: .......... giỜ..., ngày .............. tháng........... năm .............”
+¬—.. ..... ae... .....
+Đại diện hợp pháp của bên mời thầu
+(Ký, ghi rõ họ tên, chức danh và đóng dấu) :
+1ˆ Ghi chính xác tên, địa chỉ bên mời thâu để làm căn cứ xuất hóa đơn |
+54 |
+Ị
+
+l +
+
+3 HSMST được phát hành sau tối thiêu 03 ngày làm việc, kế từ ngày đâu tiên đăng tải thông
+
+bảo mời sơ tuyên. ,
+* Giá bán 01 bộ HSMST không quá 5.000.000 đông đối với đấu thâu trong nước và không
+' quá 10.000.000 đồng đôi với đâu thâu quốc tễ. Trường hợp phái hành HSMST qua đường bưu
+
+: điện, bên mời thấu ghì rõ các khoản chỉ phí phát sinh liên quan mà nhà thâu phải thanh toán
+đề nhận được HSMST :
+
+Ỉ Š Thời điểm đóng thâu được quy định phải đảm bảo thời gian để nhà thâu chuẩn bị HSDST tối
+thiêu là 30 ngày kê từ ngày đầu tiên phát hành [ISMST cho đên ngày có thời điêm đóng thấu.
+® ƑISDST được mở công khai và bắt đầu trong vòng 01 giờ, kế từ thời điểm đóng thâu.
+
+Ï ,
+
+ị |
+H
+
+.
+
+f
+
+:
+
+| .
+55
+Mẫu 12
+PHIẾU ĐĂNG KÝ THÔNG TIN DANH SÁCH NGẮN
+(Đối với dự án đầu tư theo hình thức đôi tác công tư (PPP)
+và đự án đầu tư có sử dụng đất)
+Kính gửi: Báo Đấu thầu - Bộ Kế hoạch và Đầu tư
+I8: 8) 1... .....................
+21.00110077... ...Ả....................
+Điện thoại/fax/eimaiÏ:............................ cành
+II 0117 ............................
+Đề nghị Báo Đấu thầu đăng tải danh sách ngắn nhà đầu tư trúng sơ tuyển dự án
+đầu tư theo hình thức đôi tác công tư (PPP) hoặc danh sách ngăn nhà đâu tư
+trúng sơ tuyên dự án đâu tư có sử dụng đât với nội dung sau:
+Danh sách ngắn (Danh sách nhà đầu tư trúng sơ tuyển):
+Nước
+: hoặc
+| vùng
+^ uyết An cha lãnh
+Bộ, Q l „ | Tên nhà : ; "
+` định phê h Địachỉ | thô nơi
+ˆ . 3 ¡ ngành/UBND N đâu › : `
+STT| Tên dựán rà duyệt LA của nhà nhà
+câp tỉnh thực , tư/liên À À
+„ , 4 | danh sách 6 đầu tư đâu tư
+hiện dự án v5 danh x
+ngăn đăng
+ký
+hoạt
+động”
+TAESAAx  g aaAAI1.£+
+TH AAAH
+K aAAaddẠgă(K.(.
+M...ÔÔ....................
+Đại điện hợp pháp của bên mời thầu
+(Ký, ghi rõ họ tên, chức danh và đóng dấu)
+°ˆ Ghi chính xác tên, địa chỉ bên mời thầu để làm căn cứ xuất hóa ñơn.
+`⁄* Ghi theo đề xuất dự án được duyệt đối với dự án PPP nhóm C/ báo cáo nghiên cứu khả thí
+được duyệt đôi với dự án PPP. Đôi với dự án đấu tư có sử dụng đất, ghỉ theo danh mục dự án
+đều tư có sử dụng đái được duyệt.
+* Ghi rõ số văn bản, ngày và người phê đuyệt.
+56
+: .
+: 6 ` X T1TA 2- CÓ ÀU HA £ + Z» z. z z L2 `
+_ Phk, hợp là liên danh phải ghi rõ tên/quốc tịch đối với tất cả các thành viên thuộc liên
+anh. :
+: 7 ` Ậ ẤT VẤ TT CÀ 2 xo - 4% xã Ï
+: PB uà. hợp sơ tuyên quốc tế phải ghi rõ nước hoặc vùng lãnh thô nơi nhà đâu tư đăng ký hoạt
+: 0H. :
+l
+Ị
+Ï
+ị
+|
+ị
+|
+| ị
+| |
+|
+ị
+H
+'
+Ỉ
+' |
+1
+ị h
+| :
+|
+Mẫu 13
+PHIẾU ĐĂNG KÝ THÔNG BẢO MỜI THU
+(Đối với dự án đầu tư theo hình thức đối tác công tư (PPP))
+Kính gửi: Báo Đấu thầu - Bộ Kế hoạch và Đầu tư
+II :8.:70,7 A8... ........................
+Địa TT
+Điện thoạ1/fax/emalÌ; ........................... -- -- cà tt như tr HH 0110.171 110g
+IS. 101011175 .......................
+Đề nghị Báo Đấu thầu đăng tải thông báo mời thầu dự án đầu tư theo hình thức
+đôi tác công tư (PPP) với nội dung sau:
+M80 88... ......................
+2. Nội dung chính của dự án [ghi fóm tốt nội dung chính của dự án theo các mục
+như sau nhưng không quá 150 từ]
+- Tên dự án: (gi theo kế hoạch lựa chọn nhà đầu tư được phê đuyệtJ.......................-
+- Loại dự án: Nhóm C L_Ï Không thuộc Nhóm C L_]
+Si) 0.2401.001... n“”“rrrdidaáa....................
+- Thời gian dự kiến thực hiện dự án:........................-ccs-ccsnt nhe rườu
+MO. . 7a... ..................
+- Mục tiêu của ự án:.....................-- -- - si Họ 978 1.18 1
+"1.0... naaa...............,ÔỎ
+Ni in. ưng...
+- Vốn đầu tư của Nhà nước tham gia thực hiện dự án (nếu có):......................-----+--«--
+3. Hình thức lựa chọn nhà đầu tư: rộng rãi /gi cụ thể rộng rãi trong rước hoặc
+7...2 15®h..................................
+4. Thời gian phát hành HSMT: từ..... giờ..., ngày..... tháng...... năm..... đến
+trước ...... giờ..., ngày ...... tháng ...... năm ...... (gi thời điểm đóng thấuj (trong
+giờ hành chính}'. |
+5. Địa điểm phát hành HSMT: /ghi zên cơ quan, đơn vị phát hành HSMT, địa
+Chỉ, số điện thoại, ƒAX, €IHQÏÏ] ..................... cà nọ HH nu th KT ng TH it
+6. Giá bán 01 bộ HSMT:.......................-cc cr vhnhhTHTHg.1.1cecrre
+7. Bảo đảm dự thầu: /gii số tiền bằng số và bằng chữ, động tiền sử dụng, hình
+thức bảo đảm] Ÿ................... «ch ng HH HH TH nà HH Hư ae
+8. Thời điểm đóng thầu: .... giờ..., ngày ..... tháng ..... năm....... °
+9. Thời điểm mở thầu: .... giờ..., ngày ..... tháng ..... năm....... ˆ
+5§
+¬AA.. ốẺ......... ....ẻ.. nan nen |
+-Đại điện hợp pháp của bên mời thầu ị
+ị (Xý, ghỉ rõ họ tên, chức danh và đóng dầu)
+" 2 Œhị chính xác tên, địa chỉ bên mời thâu để làm căn cú xuất bóa đơn
+Ì 3 HSMT được phát hành sau tối thiểu 03 ngày làm việc, kế từ ngày đầu tiên đăng tải TBMMT.
+* Giá bản 01 bộ HISMT (bao gầm cả thuô) tắt đa là 20.000.000 đồng đối với đấu thầu trong |
+ị nước, tôi ẳa là 30.000. 000 đôi với đấu thấu quốc tê. Đổi với dự án PPP nhóm C, giả bán 01
+Ỉ bộ HSMT (bao gồm cả thuê) tôi đa là 15.000.000 đồng. Trường hợp phát hành JSMT qua
+đường bưu điện, bên mời thâu ghi rõ các khoản chỉ phí phát sinh liên quan mà nhà thâu phải |
+( thanh toản đê nhận được HAT. |
+Ï Giá trị bảo đảm dự thâu được quy định từ 0,3% đến 1,5% tổng mức đâu tự của đự đm. Đối |
+với dự án PPP nhóm C, giá trị bảo đảm dự thâu được quy định từ 0,5% đến 13 tổng mức đâu |
+tư của dự án. |
+| ợ Thời điểm đóng thâu được qgiu„ định phải ãảm bảo thời gian để nhà thâu chuẩn bị HSDT tối :
+| thiểu là 60 ngày đôi với đều thâu trong nước và 90 ngày đôi với đâu thâu quốc tê. Đôi với dự
+| án PPP nhóm C, thời điềm đóng thâu được quy định phải đảm bảo thời gian để nhà thâu
+chuẩn bị HSDT tối thiểu là 30 ngày.
+R 7 HSDT được mở công khai và bắt đâu trong vòng 01 giờ, kế từ thời điểm đóng thấu.
+[
+Ị ' , Ị
+l |
+- Ị
+| ;
+| |
+|
+Ị
+Mẫu 14
+PHIẾU ĐĂNG KÝ THÔNG BÁO MỜI THẦU '
+(Đối với dự án đầu tư có sử dụng đãt)
+Kính gửi: Báo Đấu thầu - Bộ Kế hoạch và Đầu tư
+8.6 n0 ..........................
+. Địa TT —.............
+Điện thoại/fax/email: 6...
+IUER- ii  ......................a.
+Đề nghị Báo Đấu thầu đăng tải thông báo mời thầu dự án đầu tư có sử dụng đất
+với nội dung sau:
+In 8n n .. .....................
+2. Nội dung chính của dự án [ghi fóm tắt nội dung chính của dự án theo các mục
+như sau nhưng không quá 150 từ]
+- Tên dự án: /øửhi theo kế hoạch lựa chọn nhà đâu tư được phê duyệt}......................-
+- Tên và địa điểm quỹ đất, khu đất dự kiến thực hiện dự án:.....................------‹c<ccccce
+- Tổng điện tích sử dụng đất:.......................-.----crerrrrrrrttrierrrrrierirerdrirriirrrrirrrrrreririii
+- Sơ bộ tông chi phí thực hiện dự án: ..................... ---:---ccerererrrrrrrrrrrrrrrrdrrrrrrrrrre
+- Mục tiêu của dự án:..................... cành ng tr. r0 1 1110111101011
+3. Hình thức lựa chọn nhà đầu tư: rộng rãi /shỉ cụ thể rộng rãi trong nước hoặc
+U87 0 PP0Ẽ0ẼẼ®888®...........ố.ố..ẽẽẽ aanỶ .
+4. Thời gian phát hành HSMT: từ ..... giờ..., ngày..... tháng ..... năm ..... đến
+trước ...... giỜ..., ngày ...... tháng ...... năm ...... (ghỉ thời điểm đóng thấu] (trong
+giờ hành chính}.
+5. Địa điểm phát hành HSMT: /gii zên cơ quan, đơn vị phát hành LISMIT, địa
+chỉ, số điện thoại, ƒax, emAiÏ] ...................-- cc cxxehhhhhhhhhhhrhrrhreeterrrrrrereiiirrrrrrrre
+6. Giá bán 01 bộ HSMT:Í................... ch nh... tri `
+7. Bảo đảm dự thầu: /ghi số tiền bằng số và bằng chữ, đồng tiền sử dụng, hình
+| /8275..-,/I8RRRRRERESSehS.............))).)N.
+8. Thời điểm đóng thầu: .... giờ..., ngày ..... tháng ..... năm....... ế
+9. Thời điểm mở thầu: .... giờ..., ngày ...... tháng ..... năm....... ˆ
+-..............—.........
+Đại diện hợp pháp bên mời thầu ˆ
+(Ký, ghỉ rõ họ tên, chức danh và đóng dâu)
+_60
+: .
+| È2 Ghi chính xác tên, địa chỉ bên mời thầu để làm căn cứ xuất hóa đơn s
+3 HSMT được phát hành sau tối thiểu 03 ngày làm việc, kể tù ngày đầu tiên đăng tải TBMT,
+“ Giá bán 01 bộ HSMT (bao gầm cả thuê) tối đa là 20.000.000 đồng đối với đấu thầu trong
+trước, tôi ấa là 30.000.000 đổi với đầu thâu quốc tế. Trường hợp phát hành TISMT qua đường
+bưu điện, bên mời thâu ghỉ rõ các khoản chỉ phí phát sinh liên quan mà nhà thâu phải thanh Ï
+toán đê nhận được HSMT. |
+Ÿ Giá trị bảo đảm dự thầu được quy định từ 0,5% đến 1,5% tổng mức đầu tư của đự án.
+5 Thời điểm đóng thâu được quy định phải đâm bảo thời gian đề nhà thâu chuẩn bị HSDT tối
+thiếu là 60 ngày đổi với đâu thâu trong nước và 90 ngày đối với đấu thầu quốc tế. -
+“ HSDT được mở công khai và bắt đầu trong vòng 01 giờ, kê từ thời điểm đóng thâu.
+.
+.
+Ị
+| i
+ị
+|
+Mẫu 15
+PHIẾU ĐĂNG KÝ THÔNG TIN KÉT QUÁ LỰA CHỌN NHÀ ĐẦU TƯ
+(Đắi với dự án đầu tư theo hình thức đôi tác công tư (PPP))
+Kính gửi: Báo Đấu thầu - Bộ Kế hoạch và Đầu tư
+"1.16 8n... ............. |
+21-80100757 ................ố.ố.anaốan..a nan
+Điện thoại/fax/eImalÌL................ cv tt t1. tri
+Đề nghị Báo Đấu thầu đăng tải kết quả lựa chọn nhà đầu tư thực hiện dự án đầu
+tư theo hình thức đôi tác công tư (PPP) với nội dung sau:
+Nội dung kết quả lựa chọn nhà đầu tư:
+Thời hạn Địa
+. khởi cÄ H
+Địa R điểm, | Tông ".
+:Ä công, :A . Giá dịch ,
+điêm ˆ ` diện | mức À Các
+Tên hoàn : à vụ, phân ^i
+thực ` N .„ | tích, | đâu ở nội £
+R :A nhà . | thành xây . | vôn góp Quyêt
+Tên | hiện À Loại mục | tư và ` . | dung . :
+: đầu dựng, ; R của Nhà À định
+STT| dự và hợp . đích, | tông R cân ˆ
+án! ưu tự đồng” kinh thời | vốn TưỢC, lưu ý phê
+quy trúng Š | doanh, R › phân nộp F duyệt”
+mô à Š Ậ gian | của ¬-= (nêu
+thâu chuyên l ngân sách .
+dự . ˆ sử dự `. „8| CÓ)
+„2 giao công , ; | nhà nước
+. án ` dụng | án
+trình dự Z6
+x5 đât
+án
+nị | | Ì | | LÍ | |
+"——............®.....
+HắM...............
+Đại diện hợp pháp của bên mời thầu
+(Ký, ghi rõ họ tên, chức danh và đóng
+dáu)
+b253%3 6 5 8 Ghị theo Quyết định phê duyệt kết quả lựa chọn nhà đầu tư.
+Ÿ Trường hợp nhà đầu tư là liên danh, cần nêu rõ thành viên đứng đầu và các thành viên còn
+lại trong liên danh.
+? Cần ghi rõ số văn bản, ngày và chức danh của người có thẩm quyên phê duyệt.
+;
+Mẫu 16
+' PHIẾU ĐĂNG KÝ THÔNG TIN KÉT QUÁ LỰA CHỌN NHÀ ĐẦU TƯ
+| | (Đôi với dự án đầu tư có sử dụng đắp
+Kính gửi: Báo Đấu thầu - Bộ Kế hoạch và Đầu tư
+| Tên bên mời thâu: na. em.
+Địa “7...1...
+| Điện thOạl/ŸaX/GTHAÌÏ:............ Sóc tà TH nH11211 111211111111 ETEEEnnre neo
+' Đề nghị Báo Đấu thầu đăng tải kết quả lựa chọn nhà đầu tư thực hiện dự án đầu
+tư có sử dụng đất với nội dung Sau:
+| Nội dung kết quả lựa chọn nhà đầu tư:
+| | T Tổng chỉ phí
+ị thực hiện dự án |
+Mục Địa Các (hông ao Ệ°"'Í Thời :
+tẠ :ễ R điêu chi phí bôi `
+| tiêu, điểm Tên kiên sử | thường giải hạn và | Quyết
+Tên |công | thực nhà : Nào tiến | Nội dung | <` |
+| v . à dụng phóng mặt *A Xử định
+SIT dự |năng | hiệnvà | đâu tư Ấy HẢ NG sự độ khác R .
+; Í l R . J đât đê ! băng); đơn giá l_c phê
+: án | của | quy mô | trúng up thực -| (nêu có) duyệt x
+d của đ thằu? thực tiên sử dụng hiện uyệt :
+_ m | ám |. | hiện | đấtthuêđất | tố z .
+an an dự án" | giáti nộp ` |
+ngân sách nhà
+| nước”
+1
+| coi, HOẦU ................ CHẲNG ................ HỘNH,..à.......c....
+Đại điện hợp pháp của bên mời thầu _
+(Ký, ghi rõ họ tên, chức danh và đóng dâu)
+525% Š%É7 Qhị theo Quyết định phê duyệt kết quả lựa chọn nhà đẩu tư. :
+_ “ Trường hợp nhà đâu tư là liên danh, cân nêu rõ thành viên đưng đầu và các thành viên còn ị
+lại trong liên danh. Ị
+? Cân ghi rõ số văn bản, ngày và chức danh của người cá thâm quyền phê duyệt. "
+| 63 ị
+| , .
+|
+Mẫu 17
+PHIẾU ĐĂNG KÝ THÔNG BẢO HỦY/GIA HẠN/ĐIÊU CHỈNH/
+ĐÍNH CHÍNH THÔNG TIN ĐÃ ĐĂNG TÀI
+Kính gửi: Báo Đấu thầu - Bộ Kế hoạch và Đầu tư
+[Tên bên mời thu} đề nghị Báo Đẫu thầu đăng tải thông báo hủy/gia hạn/điều _
+chỉnh/đính chính thông tin đã đăng tải với nội dung sau:
+1. Tên gói thầu: /gbi theo tên gói thầu trong kế hoạch lựa chọn nhà thâu được
+đhuỆẨÏ ............  àằc cành HH HH H111 ng
+2. Tên dự án: /g fÊn: dự H1 ........................ Ăn TH HH HH gi nen
+3. Thời gian phát hành HSMQT/HSMST/HSMT1/HSYC: từ .......... giờ..., ngày
+-ò....„ tháng .......... năm ........... đến trƯỚC........... gIỜ..., ngày .......... tháng............
+năm ........... ong giờ hành chính).
+4. Thời điểm đóng thầu: ........... giờ..., ngày ........... tháng ........... năm ...........
+Thông tin đã đăng tải trên Báo Đấu thầu số ........... (ngày ........... tháng ......... năm
+Nay (ghi tên bên mời thâu thông báo hủy/gia hạn/điều chỉnh/đính chính với nội
+dung như sau:
+- [ghi nội dung cần hủy/gia bạn/điều chỉnh/đỉnh chính).
+(Các thông tin khác giữ nguyên không thay đổi)...
+‹....... › ƯỜW ........ thẲNG ........ HỐM........
+Đại diện hợp pháp của bên mời thầu
+(Ký, ghi rõ họ tên, chức danh và đóng dáu)
+64
+Mẫu 18
+PHIẾU ĐĂNG KÝ THÔNG BẢO MỜI THẢU
+(Áp dụng với các gói thầu sử dụng vốn tài trợ)
+Kính gửi: Báo Đấu thầu - Bộ Kế hoạch và Đầu tư
+Tên bên mời 0... . ......
+Địa CHỈ”... . cv 2221 111111 7111112212112 T212
+Điện thoại/fax/email: 8d.
+PP xa...
+Đề nghị Báo Đầu thầu đăng tải thông báo mời thầu với nội dung sau:
+A. Thông tin đăng tải rút gọn
+1. Tên gói thầu: /giử theo tên sói thâu trong kế hoạch lựa chọn nhà thầu được
+“270... nh. T 1 ..
+- Loại gói thầu:
+Xây lắpL Ì Mua sắm hàng hóaL ] Tư vẫn L] Phi tư vấnL Ì Hễn hợp LÌ
+- Giá gói thầu: /ghỉ heo giá gói thầu trong kế hoạch lựa chọn nhà thầu
+đƯưỢC chVỆƑ .................... Gv ekrsea
+-_ Nội dung chính của gói thầu: /ghỉ tóm tắt phạm vi công việc, quy mô, nội
+dung chính của gói thâu nhưng không quá 1 5Ú từ] .................... so ccccciccrcrceeo
+- Thời gian thực hiện hợp đồng: /giỉ /heo thời gian thực hiện hợp đồng
+trong kê hoạch lựa chọn nhà thâu được đhưVỆf................... So cc cv kstrecsracsee
+2. Tên dự án /gh tên dự đH ................. àcnStST SH HH HH 01111111 HH ray
+3. Nguồn vốn: [ghi theo nguồn vốn trong kế hoạch lựa chọn nhà thâu được
+2270 P88 nen ..........
+4. Hình thức lựa chọn nhà thầu: /gñi theo hình thức lựa chọn nhà thấu trong kế
+hoạch lựa chọn nhà thẩm đhược dẪuyVÊ[Ƒ ..................... cac Set HH nrkverrcrree
+5. Phương thức lựa chọn nhà thầu: [ghi theo phương thức lựa chọn nhà thâu
+trong kê hoạch lựa chọn nhà thâu được duy ỆÍ...................... o-cSĂ SĂ ca kSx Sen nEerecey
+6. Thời gian phát hành HSMIT: từ ......... giờ... ngày .......... tháng ........... năm
+-«. . đến tƯỚC ......... SỜ... ngày ......... tháng .......... năm .......... (ø”i /bời điểm
+đóng thấu] (trong giờ hành chính) .
+7. Địa điểm phát hành HSMT: /ghi tên cơ quan, ẩơn vị phát hành HSMT, địa
+chỉ, sô điện thoại, ƒAX, ©FW(đÌÏ] ................... ch ng TH ng Hà Hàn 1 1 rà
+LAI C. ác in cn 0n hố... ...............
+9, Bảo đảm dự thầu: /gbi số tiền bằng số và bằng chữ, đồng tiền sử dụng, hình
+/s2.282/2/.TPPERREERERRERASA.n......................
+10. Thời điểm đóng thầu ........... giờ... ngày ........... thẳng ........... năm ....................
+11. Thời điểm mở thầu ............ giờ..., ngày ........... tháng ........... nĂm ..........................
+6Š
+:
+
+B. Thông tin đăng tải chỉ tiết
+[Nội dung đăng tải theo quy định của nhà tài trợ]
+
+...... , HOÀW ........ tHẲNG ........ HỐH ........
+
+Đại điện hợp pháp của bên mời thầu
+
+(Ký, ghi rõ họ tên, chức danh và đóng dấu)
+1ˆ Ghị chính xác tên, địa chỉ bên mời thấu để làm căn cứ xuất hóa đơn
+66
+PHỤ LỤC HI ï
+| (Ban hành kèm theo Thông tư liên tịch số 01 /2015/TTLT-BKHĐT-BTC '
+ị ngày0§ tháng 3 năm 2015 của Bộ Kế hoạch và Đầu tư - Bộ Tài chính) ị
+BIẾU MỨC THU CHI PHÍ ĐĂNG TẢI THÔNG TIN VỀ ĐẦU THẦU, i
+LỰA CHỌN NHÀ THÁU QUA MẠNG |
+1. Chi phí đăng tải thông tin về đầu thầu trên Hệ thống mạng đấu thầu |
+quốc gia, Báo Đấu thầu |
+ị C7 ẽ 77T [| Mứethu :
+STT Nội dung Đơn vị tính (chưa bao gôm
+—— ——————_14 YA1),
+_ b hông báo mời quan tâm, thông | bàng/gói/thứ tiếng | 300.000 :
+ao mời SƠ tuyến
+2_ | Thông báo mời chào hàng Đồng/gói/thứ tiếng 150.000 |
+| 3 | Thông báo mời thầu Đồng/gói/thứ tiếng 300.000 :
+ị 4_ | Danh sách ngắn ] Đồng/gói/thứ tiếng 150.000
+2. Chỉ phí tham gia Hệ thống mạng đâu thầu quốc gia và lựa chọn nhà -
+thầu qua mạng
+Cố 76T | Mứctu |
+: STT Nội dung Đơn vị tính | (chưa bao gồm |
+| “mẽ ÃL...À.......\).
+Chỉ phí đăng ký tham gia Hệ thống| _
+Ì 1 | mạng đầu thâu quôc gia (nộp một lân khi | Đông 500.000 |: i
+i đăng ký)
+ị .đẶ-—Ặ——ằẰẶẰằẶẰ—————ằœNn T———T
+Chi phí duy trì tên và dữ liệu trên Hệ | ‹
+2| thông mạng đầu thâu quôc gia (nộp hàng | Đông/năm 500.000 l
+năm, không kê năm thực hiện đăng ký)
+Chi phí nộp hồ sơ dự thầu Đồng/gói 300.000 |
+| Chi phí nộp hồ sơ đề xuất Đồng/gói 200.000 :
+ị
+|
+|
+|
+ị |
+PHỤ LỤC IV
+KÉ HOẠCH THU VÀ KÉ HOẠCH CHI CÁC KHOẢN CHI PHÍ ĐĂNG TẢI
+THÔNG TIN VẺ ĐẦU THẢU VÀ LỰA CHỌN NHÀ THÀU QUA MẠNG :
+(Ban hành kèm theo Thông tư liên tịch s07 /201 3/TTLT-BKHĐT -BTC
+ngày0Ềtháng 3 năm 2015 của Bộ Kê hoạch và Đầu tư - Bộ Tài chính)
+A. KÊ HOẠCH THU | _
+_ (Đơn vị tính: đồng)
+[STT][ — TT NỘIDUNGTIHU | SÓTHỂN
+mm TÔNG SỐ (+H+IH+TV) }]
+c1. KINH PHÍ NĂM TRƯỚC CHUYÊN SANG | _
+_ CHI PHÍ ĐĂNG TÁI THÔNG TIN VẺ ĐẦU THÂU _
+H |TRÊN HỆ THÓÔNG MẠNG ĐAU THÁU QUỐC GIA,
+BẢO ĐẦU THAU
+Đăng tải thông báo mời quan tâm, thông báo mời sơ tuyển Ta.
+2 | Đăng tải thông báo mời chào hàng, thông báo mời thầu Tư
+3 | Đăng tải danh sách ngắn Ta. .
+CHI PHÍ THAM GIA HỆ THÓNG MẠNG ĐẤU
+II | THẦU QUỐC GIA VÀ LỰA CHỌN NHÀ THẢU
+QUA MẠNG
+Chỉ phí tham gia Hệ thống mạng đấu thầu quốc gia Mmw
+Chỉ phí đăng ký tham gia Hệ thông mạng đầu thâu quôc
+1.1 . R A4 TÀ .
+¡ gia (nộp một lần khi đăng ký)
+12 Chi phí duy trì tên và dữ liệu của nhà thầu, nhà đầu tư trên
+' '“ | Hệ thông mạng đâu thâu quốc gia
+2_ | Chi phí nộp hồ sơ dự thầu, hồ sơ đề xuất má
+68
+B. KẾ HOẠCH CHI
+(Đơn vị tính: đồng)
+STT NỘI DUNG CHI SỐ
+- TIEN
+_— |TỎNGSÓ 1"HSIV
+I_ | THỰC HIỆN NGHĨA VỤ VỚI NGÂN SÁCH NHÀ NƯỚC
+CHI CHO HOẠT ĐỘNG CỦA BÁO ĐẦU THÀU
+Em. CHI LỰA CHỌN NHÀ THU QUA MẠNG
+Ị Chỉ phục vụ vận hành Hệ thống mạng đấu thầu quốc gia, bao
+gôm:
+- Thuê đường truyền, tiền điện
+ị - Mua sắm bổ sung, thay thế, nâng cấp các thiết bị, bản quyền |
+phân mêm, nâng cấp, chỉnh sửa phân mềm ứng dụng
+- Bỗ sung chi nghiệp vụ chuyên môn, vật tư văn phòng
+Chi cho việc tổ chức lưu trữ, quản lý các cơ sở đữ liệu trên Hệ
+thông mạng đâu thâu quốc gia
+Chí cho hoạt động giải đáp thắc mắc, hỗ trợ người sử dụng Hệ
+3 thông mạng đầu thâu quốc gia; đào tạo nâng cao năng lực -
+chuyên môn cho cá nhân liên quan trực tiệp đên công tác hỗ trợ
+người sử dụng, vận hành Hệ thông mạng đâu thâu quôc gia
+Các khoản chỉ khác liên quan trực tiếp đến công việc tiếp nhận,
+Ạ xử lý hỗ sơ đăng ký tham gia Hệ thông mạng đâu thâu quôc gia,
+¡ lựa chọn nhà thâu qua mạng, ứng dụng thanh toán trực tuyến và
+tích hợp với các hệ thông công nghệ thông tin khác -
+s Chỉ duy tu, bảo dưỡng theo định kỳ hoặc theo yêu cầu kỹ thuật,
+nghiệp vụ của Hệ thông mạng đâu thâu quôc gia
+Chỉ phí thuê hệ thống dự phòng để đảm bảo Hệ thống mạng đầu
+thâu quốc gia hoạt động liên tục  _ :
+CÁC KHOẢN CHI KHÁC PHỤC VỤ TRỰC TIẾP CHO
+IV | VIỆC ĐĂNG TẠI THỐNG TIN VẺ ĐẦU THÂU VÀ LỰA
+CHỌN NHÀ THẦU QUA MẠNG |
+¡y |DƯ PHÒNG |
+(Tỷ lệ trích lập bằng 5% tổng mục II+II+IV) |
+69
+PHỤ LỤC V
+QUYÉT TOÁN THU VÀ QUYẾT TOÁN CHI CÁC KHOẢN CHI PHÍ ĐĂNG
+TẢI THÔNG TIN VỀ ĐÁU THẦU VÀ LỰA CHỌN NHÀ THÂU QUA MẠNG
+(Ban hành kèm theo Thông tư liên tịch số 0? /201 5/TTLT-BKHĐT -BTC
+ngày0§ tháng 3 năm 2015 của Bộ Kê hoạch và Đầu tư - Bộ Tài chính)
+A. QUYÉT TOÁN THU _
+(Đơn vị tính: đông) _
+NỘI DUNG THU SỐ TIÊN
+mm TÔNG SỐ (+H+IïH+IV) _
+KINH PHÍ NĂM TRƯỚC CHUYỂN SANG |
+CHI PHÍ ĐĂNG TẢI THÔNG TIN VẺ ĐẦU THẢU
+MH | TRÊN HỆ THÔNG MẠNG ĐẦU THẢU QUỐC GIA,
+BÁO ĐẦU THÂU
+1 | Đăng tải thông báo mời quan tâm, thông báo mời sơ tuyển |
+Đăng tải thông báo mời chào hàng, thông báo mời thầu má
+Đăng tải danh sách ngắn 1mww
+CHI PHÍ THAM GIA HỆ THÓNG MẠNG ĐẦU |
+THÂU QUỐC GIA VÀ LỰA CHỌN NHÀ THÂU
+QUA MẠNG
+Chỉ phí tham gia Hệ thống mạng đấu thầu quốc gia AwWw
+Chi phí đăng ký tham gia Hệ thông mạng đâu thâu quôc .
+—| gia (nộp một lân khi đăng ký)
+12 Chỉ phí duy trì tên và dữ liệu của nhà thầu, nhà đầu tư trên :
+“| Hệ thông mạng đâu thâu quôc gia .
+Chi phí nộp hồ sơ dự thầu, hồ sơ đề xuất mm
+THU KHÁC (NÉU CÓ) mw
+70
+b. QUYẾT TOÁN CHÍ
+_ (Đơn vị tính: đông).
+C———————rrr—— TT ———
+ˆ SƠ
+STT NỘI DUNG CHÍ TIỀN
+—  —————
+TỎNG SÓ (+IHIEIV ———
+1 | THỰC HIỆN NGHĨA VỤ VỚI NGÂN SÁCH NHÀ NƯỚC
+CHI CHO HOẠT ĐỘNG CỦA BÁO ĐẦU THẢU
+CHI LỰA CHỌN NHÀ THẦU QUA MẠNG " ——} |
+1 Chi phục vụ vận hành Hệ thống mạng đấu thầu quốc gia, bao |
+gồm ——————————T
+- Thuê đường truyền, tiền điện " ¬ | | \
+: - Mua sắm bổ sung, thay thế, nâng cấp các thiết bị, bản quyền |
+hẳn mềm, nâng cấp, chỉnh sửa phân mêm ứng dụng ____. — |
+- Bồ sung chí nghiệp vụ chuyên môn, vật tư văn phòng -
+„ | Chỉ cho việc tô chức lưu trữ, quản lý các cơ sở dữ liệu trên Hệ
+thống mạng đâu thâu quôc gia
+Chí cho hoạt động giải đáp thắc mắc, hỗ trợ người sử dụng Hệ
+3 thống mạng đầu thâu quôc gia; đào tạo nâng cao năng lực -
+chuyên môn cho cá nhân liên quan trực tiếp đên công tác hô trợ ị
+người sử dụng, vận hành Hệ thông mạng đầu thâu quôc ø1a
+Các khoản chỉ khác liên quan trực tiếp đến công việc tiếp nhận,
+r xử lý hô sơ đăng ký tham gia Hệ thông mạng đầu thâu quôc gia,
+lựa chọn nhà thâu qua mạng, ứng dụng thanh toán trực tuyên và
+| tích hợp với các hệ thông công nghệ thông tin khác |
+Ề Chi duy tu, bảo dưỡng theo định kỳ hoặc theo yêu cầu kỹ thuật,
+` nghiệp vụ của Hệ thông mạng đầu thâu quôc gia Ị
+¿ | Chiphí thuê hệ thống dự phòng để đảm bảo Hệ thống mạng đấu Ì
+thầu quốc gia hoạt động liên tục — ¬ _—
+CÁC KHOẢN CHI KHÁC PHỤC VỤ, TRỰC TIẾP CHO |
+IV | VIỆC ĐÁNG TẠI THÔNG TIN VỀ ĐẦU THÂU VÀ LỰA
+CHON NHÀ THÁU QUA MẠNG
+V DỰ PHÒNG
+__ | (Tỷ lệ trích lập bằng 5% tổng mục II+HI+HIV) — —

@@ -1,0 +1,1 @@
+(window.MW_LAWDOC=window.MW_LAWDOC||{})["311-2025-qd-byt"]={"head":{},"bases":[],"tree":[],"defs":[],"facts":{},"tags":{},"eff":[],"amend":[],"appx":[],"stats":{"dieu":0,"khoan":0,"chars":1164234,"appx_chars":0},"amby":{},"rel":[],"dan":{}};
