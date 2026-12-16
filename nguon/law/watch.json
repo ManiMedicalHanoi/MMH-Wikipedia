@@ -1,0 +1,79 @@
+{
+ "_ghi_chu": "Cấu hình bot dò văn bản (tools/law/discover.py). Sửa từ khoá / luật phân loại ở đây, không sửa mã. Luật so trên trích yếu đã bỏ dấu, chữ thường.",
+ "search": [
+  "đấu thầu",
+  "lựa chọn nhà thầu",
+  "mua sắm",
+  "thiết bị y tế",
+  "bảo hiểm y tế",
+  "khám bệnh, chữa bệnh",
+  "giá dịch vụ",
+  "danh mục kỹ thuật",
+  "quy trình kỹ thuật",
+  "tiêu chuẩn và quy chuẩn",
+  "hợp chuẩn",
+  "đánh giá sự phù hợp",
+  "gói thầu",
+  "kê khai giá",
+  "trang thiết bị y tế",
+  "Luật Đấu thầu",
+  "vật tư y tế",
+  "dịch vụ kỹ thuật y tế",
+  "phân loại phẫu thuật"
+ ],
+ "pages": 2,
+ "from_year": 2013,
+ "orgs_ok": [
+  "Quốc hội",
+  "Ủy ban Thường vụ Quốc hội",
+  "Chính phủ",
+  "Thủ tướng Chính phủ",
+  "Bộ Y tế",
+  "Bộ Tài chính",
+  "Bộ Kế hoạch và Đầu tư",
+  "Bộ Khoa học và Công nghệ",
+  "Bảo hiểm xã hội Việt Nam"
+ ],
+ "code_ok": "(/QH\\d+|NĐ-CP|QĐ-TTg|TT-BYT|TT-BTC|TT-BKHĐT|TT-BKHCN|TTLT-|VBHN-(BYT|BTC|BKHĐT|BKHCN|VPQH)|VBHN-TT-(BYT|BTC|BKHĐT|BKHCN)|VBHN-NĐ|NQ-CP)",
+ "topics": {
+  "dauthau": {
+   "name": "Đấu thầu, mua sắm",
+   "re": "dau thau|lua chon nha thau|mang dau thau|mua sam|ho so moi thau|chi dinh thau|mua thuoc tap trung|dam phan gia"
+  },
+  "tbyt": {
+   "name": "Thiết bị y tế",
+   "re": "thiet bi y te|trang thiet bi y te|vat tu y te|hop chuan|danh gia su phu hop|tieu chuan va quy chuan ky thuat|phan nhom thiet bi"
+  },
+  "bhyt": {
+   "name": "Bảo hiểm y tế",
+   "re": "bao hiem y te"
+  },
+  "kythuat": {
+   "name": "Danh mục, quy trình kỹ thuật",
+   "re": "danh muc ky thuat|quy trinh ky thuat|phan loai phau thuat|ky thuat (trong )?kham benh|bo sung ky thuat|phau thuat, thu thuat"
+  },
+  "gia": {
+   "name": "Giá dịch vụ y tế",
+   "re": "gia dich vu kham benh|gia dich vu y te|gia dich vu ky thuat|dinh gia dich vu|khung gia"
+  },
+  "kcb": {
+   "name": "Khám bệnh, chữa bệnh",
+   "re": "kham benh, chua benh|kham benh chua benh"
+  }
+ },
+ "exclude": "nha dau tu|doi tac cong tu|du an dau tu co su dung dat|dau khi|dien luc|xang dau|thuy loi|giao thong|duong sat|hang khong|quoc phong|cong an|ngan hang|chung khoan|du tru quoc gia|dat dai|khoang san|nong nghiep|dau gia|tai san cong|xe co gioi|chuyen doi so|cong nghe so|hat nhan|vien thong|chuyen mang|mat ma",
+ "far": "hiep dinh|cptpp|evfta|ukvfta|dau thau thuoc|thuoc co truyen|duoc lieu|vac xin|sinh pham|mau ho so (lua chon )?nha dau tu|giam dinh y khoa|giam dinh phap y|le phi|phi tham dinh|muc thu|duoc lam sang|ke don|pha che|thuoc thiet yeu|cong tac xa hoi|tieu chuan chat luong co ban|he thong thong tin|phan cap giai quyet thu tuc hanh chinh trong linh vuc",
+ "_muc_do": "loai nếu khớp exclude_hard; hoặc khớp exclude mà không khớp protect (trừ 'lựa chọn nhà đầu tư'); core = có chủ đề, không thuộc far; far = hiện ở 'Liên quan xa'",
+ "kcb_vn": [
+  {
+   "url": "https://kcb.vn/tai-lieu/quy-trinh-ky-thuat",
+   "keep": "mat|rang ham mat|nhan khoa|danh muc ky thuat"
+  },
+  {
+   "url": "https://kcb.vn/van-ban/van-ban-phap-quy",
+   "keep": "dau thau|thiet bi y te|bao hiem y te|danh muc ky thuat|quy trinh ky thuat|mat|rang ham mat|gia dich vu|bo sung ky thuat"
+  }
+ ],
+ "protect": "luat dau thau|lua chon nha thau|thiet bi y te|bao hiem y te",
+ "exclude_hard": "ma tuy|khai sinh|lien thong dien tu|hiv|ke toan quy|dau tu tu quy|chi phi quan ly bao hiem|kiem tra linh vuc|co che tai chinh ve bao hiem|muc dong|ho tro (muc )?dong|bao hiem xa hoi tu nguyen|that nghiep|chung chi nghiep vu|dao tao chuyen gia|mien thue|chuyen mang|hat nhan|mat ma|tam than|bat buoc chua benh|luc luong vu trang|quan dan y|luong y|thuoc mien phi"
+}

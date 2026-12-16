@@ -1,0 +1,1549 @@
+{
+ "last": {
+  "46-2026-tt-byt": "Chưa tải nội dung",
+  "168-2026-tt-btc": "Chưa tải nội dung",
+  "374-2026-nd-cp": "Chưa tải nội dung",
+  "349-2026-nd-cp": "Đang áp dụng",
+  "134-2026-tt-btc": "Đang áp dụng",
+  "25-2026-tt-byt": "Chưa tải nội dung",
+  "24-2026-tt-byt": "Đang áp dụng",
+  "16-2026-tt-bkhcn": "Chưa tải nội dung",
+  "14-2026-tt-bkhcn": "Đang áp dụng",
+  "4-2026-tt-byt": "Đang áp dụng",
+  "12-2026-tt-btc": "Đang áp dụng",
+  "2-2026-tt-byt": "Chưa tải nội dung",
+  "22-2026-nd-cp": "Đang áp dụng",
+  "1-2026-tt-byt": "Đang áp dụng",
+  "luat-bhyt-vbhn-2026": "Văn bản hợp nhất",
+  "57-2025-tt-byt": "Áp dụng từ 2027",
+  "55-2025-tt-byt": "Chưa tải nội dung",
+  "46-2025-tt-byt": "Đang áp dụng",
+  "3635-2025-qd-byt": "Chưa tải nội dung",
+  "3634-2025-qd-byt": "Chưa tải nội dung",
+  "34-2025-tt-bkhcn": "Đang áp dụng",
+  "3518-2025-qd-byt": "Áp dụng từ 2028",
+  "3517-2025-qd-byt": "Chưa tải nội dung",
+  "14-2025-vbhn-byt": "Văn bản hợp nhất",
+  "80-2025-tt-btc": "Hết hiệu lực",
+  "37-2025-tt-byt": "Chưa tải nội dung",
+  "79-2025-tt-btc": "Đang áp dụng · một phần đã hết hiệu lực",
+  "214-2025-nd-cp": "Đang áp dụng · đã được sửa đổi",
+  "27-2025-tt-byt": "Chưa tải nội dung",
+  "188-2025-nd-cp": "Đang áp dụng",
+  "26-2025-tt-byt": "Chưa tải nội dung",
+  "24-2025-tt-byt": "Đang áp dụng",
+  "90-2025-qh15": "Đang áp dụng",
+  "70-2025-qh15": "Đang áp dụng",
+  "4-2025-tt-bkhcn": "Đang áp dụng",
+  "74-2025-nd-cp": "Đang áp dụng · một phần đã hết hiệu lực",
+  "441-2025-qd-byt": "Tham chiếu",
+  "17-2025-nd-cp": "Đang áp dụng · một phần đã hết hiệu lực",
+  "311-2025-qd-byt": "Tham chiếu",
+  "4-2025-nd-cp": "Đang áp dụng",
+  "2-2025-nd-cp": "Đang áp dụng · một phần đã hết hiệu lực",
+  "1-2025-tt-byt": "Đang áp dụng",
+  "57-2024-tt-byt": "Chưa tải nội dung",
+  "51-2024-tt-byt": "Chưa tải nội dung",
+  "23-2024-tt-bkhdt": "Đang áp dụng",
+  "17-2024-vbhn-byt": "Văn bản hợp nhất",
+  "57-2024-qh15": "Đang áp dụng",
+  "51-2024-qh15": "Đang áp dụng",
+  "39-2024-tt-byt": "Đang áp dụng",
+  "22-2024-tt-bkhdt": "Đang áp dụng",
+  "38-2024-tt-byt": "Chưa tải nội dung",
+  "37-2024-tt-byt": "Chưa tải nội dung",
+  "77-2024-tt-btc": "Đang áp dụng · chưa đọc được ngày hiệu lực",
+  "29-2024-tt-byt": "Đang áp dụng",
+  "28-2024-tt-byt": "Chưa tải nội dung",
+  "23-2024-tt-byt": "Đang áp dụng",
+  "22-2024-tt-byt": "Đang áp dụng",
+  "21-2024-tt-byt": "Đang áp dụng · một phần đã hết hiệu lực",
+  "19-2024-tt-byt": "Đang áp dụng · chưa đọc được ngày hiệu lực",
+  "55-2024-tt-btc": "Chưa tải nội dung",
+  "7-2024-tt-byt": "Chưa tải nội dung",
+  "5-2024-tt-byt": "Chưa tải nội dung",
+  "7-2024-tt-bkhdt": "Chưa tải nội dung",
+  "6-2024-tt-bkhdt": "Chưa tải nội dung",
+  "5-2024-tt-bkhdt": "Đang áp dụng · đã được sửa đổi",
+  "24-2024-nd-cp": "Hết hiệu lực",
+  "1-2024-tt-bkhdt": "Chưa tải nội dung",
+  "96-2023-nd-cp": "Chưa tải nội dung",
+  "22-2023-tt-byt": "Hết áp dụng",
+  "21-2023-tt-byt": "Chưa tải nội dung",
+  "75-2023-nd-cp": "Hết hiệu lực",
+  "22-2023-qh15": "Đang áp dụng · đã được sửa đổi",
+  "10-2023-tt-byt": "Chưa tải nội dung",
+  "6-2023-tt-byt": "Chưa tải nội dung",
+  "7-2023-nd-cp": "Chưa tải nội dung",
+  "15-2023-qh15": "Chưa tải nội dung",
+  "19-2022-tt-byt": "Chưa tải nội dung",
+  "15-2022-tt-byt": "Chưa tải nội dung",
+  "8-2022-tt-bkhdt": "Chưa tải nội dung",
+  "9-2022-nd-cp": "Chưa tải nội dung",
+  "3-2022-qh15": "Đang áp dụng · một phần đã hết hiệu lực",
+  "36-2021-tt-byt": "Đang áp dụng · một phần đã hết hiệu lực",
+  "35-2021-tt-byt": "Chưa tải nội dung",
+  "30-2021-tt-byt": "Chưa tải nội dung",
+  "98-2021-nd-cp": "Đang áp dụng · đã được sửa đổi",
+  "6-2021-tt-bkhdt": "Chưa tải nội dung",
+  "56-2021-nd-cp": "Chưa tải nội dung",
+  "131-2020-nd-cp": "Chưa tải nội dung",
+  "5-2020-tt-bkhdt": "Chưa tải nội dung",
+  "3-2020-nd-cp": "Chưa tải nội dung",
+  "11-2019-tt-bkhdt": "Chưa tải nội dung",
+  "50-2019-nd-cp": "Chưa tải nội dung",
+  "17-2019-qd-ttg": "Chưa tải nội dung",
+  "169-2018-nd-cp": "Chưa tải nội dung",
+  "5-2018-tt-bkhdt": "Chưa tải nội dung",
+  "39-2018-tt-byt": "Chưa tải nội dung",
+  "37-2018-tt-byt": "Chưa tải nội dung",
+  "78-2018-nd-cp": "Hết hiệu lực",
+  "6-2017-tt-bkhdt": "Chưa tải nội dung",
+  "4-2017-tt-bkhdt": "Chưa tải nội dung",
+  "2-2017-tt-bkhcn": "Chưa tải nội dung",
+  "183-2016-tt-btc": "Chưa tải nội dung",
+  "35-2016-tt-byt": "Đang áp dụng · một phần đã hết hiệu lực",
+  "107-2016-nd-cp": "Hết hiệu lực",
+  "36-2016-nd-cp": "Chưa tải nội dung",
+  "19-2015-tt-bkhdt": "Chưa tải nội dung",
+  "190-2015-tt-btc": "Hết hiệu lực",
+  "10-2015-tt-bkhdt": "Chưa tải nội dung",
+  "7-2015-ttlt-bkhdt-btc": "Chưa tải nội dung",
+  "50-2014-tt-byt": "Chưa tải nội dung",
+  "63-2014-nd-cp": "Chưa tải nội dung",
+  "43-2013-qh13": "Hết hiệu lực",
+  "27-2013-tt-byt": "Chưa tải nội dung",
+  "3207-2013-qd-byt": "Tham khảo",
+  "3906-2012-qd-byt": "Tham khảo"
+ },
+ "log": [
+  {
+   "d": "2026-12-16",
+   "id": "168-2026-tt-btc",
+   "k": "moi",
+   "x": "Văn bản mới: 168/2026/TT-BTC — Quy định chi tiết về lập hồ sơ đấu thầu đối với gói thầu thuộc phạm vi điều chỉnh của Hiệp định Đối tác Toàn diện và Tiế"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "374-2026-nd-cp",
+   "k": "moi",
+   "x": "Văn bản mới: 374/2026/NĐ-CP — Hướng dẫn thực hiện đấu thầu theo Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương, Hiệp định Thương mại tự "
+  },
+  {
+   "d": "2026-12-16",
+   "id": "349-2026-nd-cp",
+   "k": "moi",
+   "x": "Văn bản mới: 349/2026/NĐ-CP — Sửa đổi, bổ sung một số điều của các Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu về lựa "
+  },
+  {
+   "d": "2026-12-16",
+   "id": "134-2026-tt-btc",
+   "k": "moi",
+   "x": "Văn bản mới: 134/2026/TT-BTC — Quy định chi tiết mẫu hồ sơ yêu cầu áp dụng hình thức chỉ định thầu, báo cáo đánh giá, báo cáo thẩm định, kiểm tra, giám"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "25-2026-tt-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 25/2026/TT-BYT — Sửa đổi TT 32/2023, TT 23/2024 và một số thông tư"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "24-2026-tt-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 24/2026/TT-BYT — Quy định về xác định mức độ rủi ro, biện pháp quản lý đối với sản phẩm, hàng hóa là thiết bị y tế và sửa đổi, bổ sung mộ"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "16-2026-tt-bkhcn",
+   "k": "moi",
+   "x": "Văn bản mới: 16/2026/TT-BKHCN — Quy định chi tiết việc ký kết, thực hiện các hiệp định, thỏa thuận thừa nhận lẫn nhau, thừa nhận đơn phương kết quả đánh"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "14-2026-tt-bkhcn",
+   "k": "moi",
+   "x": "Văn bản mới: 14/2026/TT-BKHCN — Quy định về công bố hợp chuẩn, công bố hợp quy và phương thức đánh giá sự phù hợp với tiêu chuẩn, quy chuẩn kỹ thuật"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "4-2026-tt-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 04/2026/TT-BYT — Quy định việc phân cấp giải quyết thủ tục hành chính đối với việc bổ sung kỹ thuật thuộc danh mục kỹ thuật loại đặc biệt"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "12-2026-tt-btc",
+   "k": "moi",
+   "x": "Văn bản mới: 12/2026/TT-BTC — Quy định trình tự, thủ tục giám định chi phí khám bệnh, chữa bệnh bảo hiểm y tế, biểu mẫu tổng hợp thanh toán, quyết toá"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "2-2026-tt-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 02/2026/TT-BYT — Sửa đổi, bổ sung, bãi bỏ một số điều của Thông tư số 57/2024/TT-BYT ngày 31 tháng 12 năm 2024 của Bộ trưởng Bộ Y tế quy "
+  },
+  {
+   "d": "2026-12-16",
+   "id": "22-2026-nd-cp",
+   "k": "moi",
+   "x": "Văn bản mới: 22/2026/NĐ-CP — Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Tiêu chuẩn và quy chuẩn kỹ thuật"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "1-2026-tt-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 01/2026/TT-BYT — Ban hành danh mục mua sắm tập trung cấp quốc gia đối với thiết bị y tế, vật tư xét nghiệm"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "luat-bhyt-vbhn-2026",
+   "k": "moi",
+   "x": "Văn bản mới: VBHN Luật BHYT 2026 — Luật Bảo hiểm y tế 25/2008/QH12, sửa đổi bởi Luật 51/2024/QH15 (hiệu lực 01/7/2025)"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "57-2025-tt-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 57/2025/TT-BYT — Hướng dẫn về phân nhóm thiết bị y tế theo tiêu chuẩn kỹ thuật, chất lượng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "55-2025-tt-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 55/2025/TT-BYT — Quy định về kê đơn thuốc cổ truyền, thuốc dược liệu và kê đơn kết hợp thuốc cổ truyền, thuốc dược liệu với thuốc hóa dượ"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "46-2025-tt-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 46/2025/TT-BYT — Phân cấp thẩm quyền quyết định tiêu chuẩn, định mức sử dụng máy móc, thiết bị chuyên dùng là thiết bị y tế thuộc thẩm qu"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "3635-2025-qd-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 3635/QĐ-BYT — Hướng dẫn quy trình kỹ thuật về Răng Hàm Mặt – Tập 2"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "3634-2025-qd-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 3634/QĐ-BYT — Hướng dẫn quy trình kỹ thuật về Răng Hàm Mặt – Tập 1"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "34-2025-tt-bkhcn",
+   "k": "moi",
+   "x": "Văn bản mới: 34/2025/TT-BKHCN — Quy định về sản phẩm, dịch vụ công nghệ số được hưởng ưu đãi về lựa chọn nhà thầu trong thuê, mua sắm sản phẩm, dịch vụ "
+  },
+  {
+   "d": "2026-12-16",
+   "id": "3518-2025-qd-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 3518/QĐ-BYT — Hướng dẫn quy trình kỹ thuật về Mắt – Tập 2"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "3517-2025-qd-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 3517/QĐ-BYT — Hướng dẫn quy trình kỹ thuật về Mắt – Tập 1"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "14-2025-vbhn-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 14/VBHN-BYT — Danh mục và tỷ lệ, điều kiện thanh toán thiết bị y tế BHYT (hợp nhất)"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "80-2025-tt-btc",
+   "k": "moi",
+   "x": "Văn bản mới: 80/2025/TT-BTC — Quy định chi tiết mẫu hồ sơ yêu cầu, báo cáo đánh giá, báo cáo thẩm định, kiểm tra, báo cáo tình hình thực hiện hoạt độn"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "37-2025-tt-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 37/2025/TT-BYT — Sửa đổi, bổ sung Thông tư số 05/2024/TT-BYT ngày 14 tháng 5 năm 2024 của Bộ trưởng Bộ Y tế quy định danh mục thuốc, thiế"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "79-2025-tt-btc",
+   "k": "moi",
+   "x": "Văn bản mới: 79/2025/TT-BTC — Hướng dẫn việc cung cấp, đăng tải thông tin về đấu thầu và mẫu hồ sơ đấu thầu trên Hệ thống mạng đấu thầu quốc gia"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "214-2025-nd-cp",
+   "k": "moi",
+   "x": "Văn bản mới: 214/2025/NĐ-CP — Quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu về lựa chọn nhà thầu"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "27-2025-tt-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 27/2025/TT-BYT — Quy định nguyên tắc, tiêu chí xây dựng, cập nhật, ghi thông tin, cấu trúc danh mục và hướng dẫn thanh toán đối với thuốc"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "188-2025-nd-cp",
+   "k": "moi",
+   "x": "Văn bản mới: 188/2025/NĐ-CP — Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Bảo hiểm y tế"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "26-2025-tt-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 26/2025/TT-BYT — Quy định về đơn thuốc và việc kê đơn thuốc hóa dược, sinh phẩm trong điều trị ngoại trú tại cơ sở khám bệnh, chữa bệnh"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "24-2025-tt-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 24/2025/TT-BYT — Sửa đổi, bổ sung một số điều của Thông tư số 04/2017/TT-BYT ngày 14 tháng 4 năm 2017 của Bộ trưởng Bộ Y tế ban hành Danh"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "90-2025-qh15",
+   "k": "moi",
+   "x": "Văn bản mới: 90/2025/QH15 — Luật sửa đổi, bổ sung một số điều của Luật Đấu thầu, Luật Đầu tư theo phương thức đối tác công tư, Luật Hải quan, Luật T"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "70-2025-qh15",
+   "k": "moi",
+   "x": "Văn bản mới: 70/2025/QH15 — Sửa đổi, bổ sung một số điều của Luật Tiêu chuẩn và quy chuẩn kỹ thuật (68/2006/QH11, sửa bởi 35/2018/QH14)"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "4-2025-tt-bkhcn",
+   "k": "moi",
+   "x": "Văn bản mới: 04/2025/TT-BKHCN — Sửa đổi, bổ sung một số điều của Thông tư số 28/2012/TT-BKHCN ngày 12 tháng 12 năm 2012 của Bộ trưởng Bộ Khoa học và Côn"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "74-2025-nd-cp",
+   "k": "moi",
+   "x": "Văn bản mới: 74/2025/NĐ-CP — Sửa đổi, bổ sung một số điều của Nghị định số 70/2015/NĐ-CP ngày 01 tháng 9 năm 2015 của Chính phủ quy định chi tiết và "
+  },
+  {
+   "d": "2026-12-16",
+   "id": "441-2025-qd-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 441/QĐ-BYT — Giá dịch vụ khám bệnh, chữa bệnh tại BV Đại học Y Dược – ĐHQG Hà Nội"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "17-2025-nd-cp",
+   "k": "moi",
+   "x": "Văn bản mới: 17/2025/NĐ-CP — Sửa đổi, bổ sung một số điều của các Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "311-2025-qd-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 311/QĐ-BYT — Giá dịch vụ khám bệnh, chữa bệnh tại BV Trường ĐH Y Dược Huế"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "4-2025-nd-cp",
+   "k": "moi",
+   "x": "Văn bản mới: 04/2025/NĐ-CP — Sửa đổi, bổ sung một số điều của Nghị định số 98/2021/NĐ-CP ngày 08 tháng 11 năm 2021 của Chính phủ về quản lý thiết bị "
+  },
+  {
+   "d": "2026-12-16",
+   "id": "2-2025-nd-cp",
+   "k": "moi",
+   "x": "Văn bản mới: 02/2025/NĐ-CP — Sửa đổi, bổ sung một số điều của Nghị định số 146/2018/NĐ-CP ngày 17 tháng 10 năm 2018 của Chính phủ quy định chi tiết v"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "1-2025-tt-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 01/2025/TT-BYT — Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Bảo hiểm y tế"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "57-2024-tt-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 57/2024/TT-BYT — Quy định việc phân cấp giải quyết thủ tục hành chính trong lĩnh vực khám bệnh, chữa bệnh thuộc thẩm quyền quản lý của Bộ"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "51-2024-tt-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 51/2024/TT-BYT — Quy định về thực hiện công tác xã hội trong cơ sở khám bệnh, chữa bệnh"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "23-2024-tt-bkhdt",
+   "k": "moi",
+   "x": "Văn bản mới: 23/2024/TT-BKHĐT — Quy định chi tiết mẫu hồ sơ yêu cầu, báo cáo đánh giá, báo cáo thẩm định, kiểm tra, báo cáo tình hình thực hiện hoạt độn"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "17-2024-vbhn-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 17/VBHN-BYT — Danh mục và tỷ lệ, điều kiện thanh toán dịch vụ kỹ thuật y tế BHYT (hợp nhất)"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "57-2024-qh15",
+   "k": "moi",
+   "x": "Văn bản mới: 57/2024/QH15 — Luật sửa đổi, bổ sung một số điều của Luật Quy hoạch, Luật Đầu tư, Luật Đầu tư theo phương thức đối tác công tư và Luật "
+  },
+  {
+   "d": "2026-12-16",
+   "id": "51-2024-qh15",
+   "k": "moi",
+   "x": "Văn bản mới: 51/2024/QH15 — Luật Sửa đổi, bổ sung một số điều của Luật Bảo hiểm y tế"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "39-2024-tt-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 39/2024/TT-BYT — Sửa đổi TT 35/2016 về thanh toán dịch vụ kỹ thuật BHYT"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "22-2024-tt-bkhdt",
+   "k": "moi",
+   "x": "Văn bản mới: 22/2024/TT-BKHĐT — Hướng dẫn việc cung cấp, đăng tải thông tin về lựa chọn nhà thầu và mẫu hồ sơ đấu thầu trên Hệ thống mạng đấu thầu quốc "
+  },
+  {
+   "d": "2026-12-16",
+   "id": "38-2024-tt-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 38/2024/TT-BYT — Quy định xây dựng, quản lý, khai thác và sử dụng Hệ thống thông tin về quản lý hoạt động khám bệnh, chữa bệnh"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "37-2024-tt-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 37/2024/TT-BYT — Quy định nguyên tắc, tiêu chí xây dựng, cập nhật, ghi thông tin, cấu trúc danh mục và hướng dẫn thanh toán đối với thuốc"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "77-2024-tt-btc",
+   "k": "moi",
+   "x": "Văn bản mới: 77/2024/TT-BTC — Bãi bỏ Thông tư số 190/2015/TT-BTC ngày 17 tháng 11 năm 2015 của Bộ trưởng Bộ Tài chính quy định việc quản lý, sử dụng c"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "29-2024-tt-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 29/2024/TT-BYT — Quy định đặc điểm kinh tế - kỹ thuật của thiết bị y tế thực hiện kê khai giá"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "28-2024-tt-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 28/2024/TT-BYT — Ban hành Danh mục thuốc thiết yếu và đặc điểm kinh tế - kỹ thuật của thuốc được sử dụng tại cơ sở khám bệnh, chữa bệnh t"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "23-2024-tt-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 23/2024/TT-BYT — Ban hành Danh mục kỹ thuật trong khám bệnh, chữa bệnh"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "22-2024-tt-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 22/2024/TT-BYT — Quy định về thanh toán chi phí thuốc, thiết bị y tế trực tiếp cho người có thẻ bảo hiểm y tế đi khám bệnh, chữa bệnh"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "21-2024-tt-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 21/2024/TT-BYT — Phương pháp định giá dịch vụ khám bệnh, chữa bệnh"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "19-2024-tt-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 19/2024/TT-BYT — Ban hành Danh mục thiết bị y tế xuất khẩu, nhập khẩu đã được xác định mã số hàng hóa theo Danh mục hàng hóa xuất khẩu, n"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "55-2024-tt-btc",
+   "k": "moi",
+   "x": "Văn bản mới: 55/2024/TT-BTC — Bãi bỏ Thông tư số 210/2015/TT-BTC ngày 30/12/2015 của Bộ trưởng Bộ Tài chính quy định sử dụng nguồn ngân sách nhà nước "
+  },
+  {
+   "d": "2026-12-16",
+   "id": "7-2024-tt-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 07/2024/TT-BYT — Quy định về đấu thầu thuốc tại cơ sở y tế công lập"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "5-2024-tt-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 05/2024/TT-BYT — Quy định danh mục thuốc, thiết bị y tế, vật tư xét nghiệm được áp dụng hình thức đàm phán giá và quy trình, thủ tục lựa "
+  },
+  {
+   "d": "2026-12-16",
+   "id": "7-2024-tt-bkhdt",
+   "k": "moi",
+   "x": "Văn bản mới: 07/2024/TT-BKHĐT — Quy định chi tiết mẫu hồ sơ yêu cầu, báo cáo đánh giá, báo cáo thẩm định, kiểm tra, báo cáo tình hình thực hiện hoạt độn"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "6-2024-tt-bkhdt",
+   "k": "moi",
+   "x": "Văn bản mới: 06/2024/TT-BKHĐT — Hướng dẫn việc cung cấp, đăng tải thông tin về lựa chọn nhà thầu và mẫu hồ sơ đấu thầu trên Hệ thống mạng đấu thầu quốc "
+  },
+  {
+   "d": "2026-12-16",
+   "id": "5-2024-tt-bkhdt",
+   "k": "moi",
+   "x": "Văn bản mới: 05/2024/TT-BKHĐT — Quy định về quản lý và sử dụng các chi phí trong lựa chọn nhà thầu, nhà đầu tư trên Hệ thống mạng đấu thầu quốc gia"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "24-2024-nd-cp",
+   "k": "moi",
+   "x": "Văn bản mới: 24/2024/NĐ-CP — Quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu về lựa chọn nhà thầu"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "1-2024-tt-bkhdt",
+   "k": "moi",
+   "x": "Văn bản mới: 01/2024/TT-BKHĐT — Hướng dẫn việc cung cấp, đăng tải thông tin về lựa chọn nhà thầu và mẫu hồ sơ đấu thầu trên Hệ thống mạng đấu thầu quốc "
+  },
+  {
+   "d": "2026-12-16",
+   "id": "96-2023-nd-cp",
+   "k": "moi",
+   "x": "Văn bản mới: 96/2023/NĐ-CP — Quy định chi tiết một số điều của Luật Khám bệnh, chữa bệnh"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "22-2023-tt-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 22/2023/TT-BYT — Giá dịch vụ BHYT thống nhất giữa bệnh viện cùng hạng (cũ)"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "21-2023-tt-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 21/2023/TT-BYT — Quy định khung giá dịch vụ khám bệnh, chữa bệnh trong các cơ sở khám bệnh, chữa bệnh của Nhà nước và hướng dẫn áp dụng g"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "75-2023-nd-cp",
+   "k": "moi",
+   "x": "Văn bản mới: 75/2023/NĐ-CP — Sửa đổi, bổ sung một số điều của Nghị định số 146/2018/NĐ-CP ngày 17 tháng 10 năm 2018 của Chính phủ quy định chi tiết v"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "22-2023-qh15",
+   "k": "moi",
+   "x": "Văn bản mới: 22/2023/QH15 — Luật Đấu thầu"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "10-2023-tt-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 10/2023/TT-BYT — Sửa đổi, bổ sung một số điều của Thông tư số 19/2021/TT-BYT ngày 16 tháng 11 năm 2021 của Bộ trưởng Bộ Y tế quy định mẫu"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "6-2023-tt-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 06/2023/TT-BYT — Sửa đổi, bổ sung một số điều của Thông tư số 15/2019/TT-BYT ngày 11 tháng 7 năm 2019 của Bộ trưởng Bộ Y tế quy định việc"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "7-2023-nd-cp",
+   "k": "moi",
+   "x": "Văn bản mới: 07/2023/NĐ-CP — Sửa đổi, bổ sung một số điều của Nghị định số 98/2021/NĐ-CP ngày 08 tháng 11 năm 2021 của Chính phủ về quản lý trang thi"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "15-2023-qh15",
+   "k": "moi",
+   "x": "Văn bản mới: 15/2023/QH15 — Luật Khám bệnh, chữa bệnh"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "19-2022-tt-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 19/2022/TT-BYT — Hướng dẫn xây dựng định mức kinh tế - kỹ thuật của dịch vụ khám bệnh, chữa bệnh thuộc lĩnh vực quản lý nhà nước của Bộ Y"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "15-2022-tt-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 15/2022/TT-BYT — Sửa đổi, bổ sung một số điều và Phụ lục tại Thông tư số 03/2019/TT-BYT ngày 28 tháng 3 năm 2019 của Bộ trưởng Bộ Y tế ba"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "8-2022-tt-bkhdt",
+   "k": "moi",
+   "x": "Văn bản mới: 08/2022/TT-BKHĐT — Quy định chi tiết việc cung cấp, đăng tải thông tin về đấu thầu và lựa chọn nhà thầu trên Hệ thống mạng đấu thầu quốc gi"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "9-2022-nd-cp",
+   "k": "moi",
+   "x": "Văn bản mới: 09/2022/NĐ-CP — Sửa đổi, bổ sung một số điều của Nghị định số 95/2020/NĐ-CP ngày 24 tháng 8 năm 2020 của Chính phủ hướng dẫn thực hiện v"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "3-2022-qh15",
+   "k": "moi",
+   "x": "Văn bản mới: 03/2022/QH15 — Luật sửa đổi, bổ sung một số điều của Luật đầu tư công, Luật đầu tư theo phương thức đối tác công tư, Luật Đầu tư, Luật "
+  },
+  {
+   "d": "2026-12-16",
+   "id": "36-2021-tt-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 36/2021/TT-BYT — Quy định khám bệnh, chữa bệnh và thanh toán chi phí khám bệnh, chữa bệnh bảo hiểm y tế liên quan đến khám bệnh, chữa bện"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "35-2021-tt-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 35/2021/TT-BYT — Sửa đổi, bổ sung khoản 1 Điều 9 Thông tư số 30/2020/TT-BYT ngày 31 tháng 12 năm 2020 của Bộ trưởng Bộ Y tế quy định chi "
+  },
+  {
+   "d": "2026-12-16",
+   "id": "30-2021-tt-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 30/2021/TT-BYT — Quy định về hoạt động pha chế thuốc để điều trị người bệnh tại cơ sở khám bệnh, chữa bệnh"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "98-2021-nd-cp",
+   "k": "moi",
+   "x": "Văn bản mới: 98/2021/NĐ-CP — Về quản lý trang thiết bị y tế"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "6-2021-tt-bkhdt",
+   "k": "moi",
+   "x": "Văn bản mới: 06/2021/TT-BKHĐT — Quy định chi tiết việc thu, nộp, quản lý và sử dụng các chi phí về đăng ký, đăng tải thông tin, lựa chọn nhà thầu, nhà đ"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "56-2021-nd-cp",
+   "k": "moi",
+   "x": "Văn bản mới: 56/2021/NĐ-CP — Quy định chi tiết Nghị quyết số 1024/2020/UBTVQH14 ngày 09 tháng 10 năm 2020 của Ủy ban Thường vụ Quốc hội về việc bổ su"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "131-2020-nd-cp",
+   "k": "moi",
+   "x": "Văn bản mới: 131/2020/NĐ-CP — Quy định về tổ chức, hoạt động dược lâm sàng của cơ sở khám bệnh, chữa bệnh"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "5-2020-tt-bkhdt",
+   "k": "moi",
+   "x": "Văn bản mới: 05/2020/TT-BKHĐT — Sửa đổi, bổ sung một số điều của Thông tư số 04/2017/TT-BKHĐT ngày 15 tháng 11 năm 2017 của Bộ Kế hoạch và Đầu tư quy đị"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "3-2020-nd-cp",
+   "k": "moi",
+   "x": "Văn bản mới: 03/2020/NĐ-CP — Sửa đổi, bổ sung Điều 68 Nghị định số 36/2016/NĐ-CP ngày 15 tháng 5 năm 2016 của Chính phủ về quản lý trang thiết bị y t"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "11-2019-tt-bkhdt",
+   "k": "moi",
+   "x": "Văn bản mới: 11/2019/TT-BKHĐT — Quy định chi tiết việc cung cấp, đăng tải thông tin về đấu thầu, lộ trình áp dụng lựa chọn nhà thầu qua mạng và quản lý,"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "50-2019-nd-cp",
+   "k": "moi",
+   "x": "Văn bản mới: 50/2019/NĐ-CP — Quy định cấp chứng chỉ hành nghề đối với người hành nghề khám bệnh, chữa bệnh và cấp giấy phép hoạt động đối với cơ sở k"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "17-2019-qd-ttg",
+   "k": "moi",
+   "x": "Văn bản mới: 17/2019/QĐ-TTg — Về một số gói thầu, nội dung mua sắm nhằm duy trì hoạt động thường xuyên được áp dụng hình thức lựa chọn nhà thầu trong "
+  },
+  {
+   "d": "2026-12-16",
+   "id": "169-2018-nd-cp",
+   "k": "moi",
+   "x": "Văn bản mới: 169/2018/NĐ-CP — Sửa đổi, bổ sung một số điều của Nghị định số 36/2016/NĐ-CP ngày 15 tháng 5 năm 2016 của Chính phủ về quản lý trang thiế"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "5-2018-tt-bkhdt",
+   "k": "moi",
+   "x": "Văn bản mới: 05/2018/TT-BKHĐT — Quy định chi tiết lập báo cáo đánh giá hồ sơ dự thầu đối với gói thầu được tổ chức lựa chọn nhà thầu trên Hệ thống mạng "
+  },
+  {
+   "d": "2026-12-16",
+   "id": "39-2018-tt-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 39/2018/TT-BYT — Quy định thống nhất giá dịch vụ khám bệnh, chữa bệnh bảo hiểm y tế giữa các bệnh viện cùng hạng trên toàn quốc và hướng "
+  },
+  {
+   "d": "2026-12-16",
+   "id": "37-2018-tt-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 37/2018/TT-BYT — Quy định mức tối đa khung giá dịch vụ khám bệnh, chữa bệnh không thuộc phạm vi thanh toán của Quỹ bảo hiểm y tế trong cá"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "78-2018-nd-cp",
+   "k": "moi",
+   "x": "Văn bản mới: 78/2018/NĐ-CP — Sửa đổi, bổ sung một số điều của Nghị định số 127/2007/NĐ-CP ngày 01 tháng 8 năm 2007 của Chính phủ quy định chi tiết th"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "6-2017-tt-bkhdt",
+   "k": "moi",
+   "x": "Văn bản mới: 06/2017/TT-BKHĐT — Quy định chi tiết việc cung cấp thông tin về đấu thầu, báo cáo tình hình thực hiện hoạt động đấu thầu về lựa chọn nhà th"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "4-2017-tt-bkhdt",
+   "k": "moi",
+   "x": "Văn bản mới: 04/2017/TT-BKHĐT — Quy định chi tiết về lựa chọn nhà thầu qua Hệ thống mạng đấu thầu Quốc gia"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "2-2017-tt-bkhcn",
+   "k": "moi",
+   "x": "Văn bản mới: 02/2017/TT-BKHCN — Sửa đổi, bổ sung một số điều của Thông tư số 28/2012/TT-BKHCN ngày 12 tháng 12 năm 2012 của Bộ trưởng Bộ Khoa học và Côn"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "183-2016-tt-btc",
+   "k": "moi",
+   "x": "Văn bản mới: 183/2016/TT-BTC — Quy định mức thu, chế độ thu, nộp, quản lý lệ phí cấp giấy đăng ký công bố hợp chuẩn, hợp quy"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "35-2016-tt-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 35/2016/TT-BYT — Ban hành Danh mục và tỷ lệ, điều kiện thanh toán đối với dịch vụ kỹ thuật y tế thuộc phạm vi được hưởng của người tham g"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "107-2016-nd-cp",
+   "k": "moi",
+   "x": "Văn bản mới: 107/2016/NĐ-CP — Quy định về điều kiện kinh doanh dịch vụ đánh giá sự phù hợp"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "36-2016-nd-cp",
+   "k": "moi",
+   "x": "Văn bản mới: 36/2016/NĐ-CP — Về quản lý trang thiết bị y tế"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "19-2015-tt-bkhdt",
+   "k": "moi",
+   "x": "Văn bản mới: 19/2015/TT-BKHĐT — Quy định chi tiết lập báo cáo thẩm định trong quá trình tổ chức lựa chọn nhà thầu"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "190-2015-tt-btc",
+   "k": "moi",
+   "x": "Văn bản mới: 190/2015/TT-BTC — Quy định việc quản lý, sử dụng chi phí trong quá trình lựa chọn nhà thầu các dự án sử dụng vốn ngân sách nhà nước và vốn"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "10-2015-tt-bkhdt",
+   "k": "moi",
+   "x": "Văn bản mới: 10/2015/TT-BKHĐT — Quy định chi tiết về kế hoạch lựa chọn nhà thầu"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "7-2015-ttlt-bkhdt-btc",
+   "k": "moi",
+   "x": "Văn bản mới: 07/2015/TTLT-BKHĐT-BTC — Quy định chi tiết việc cung cấp, đăng tải thông tin về đấu thầu và lựa chọn nhà thầu qua mạng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "50-2014-tt-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 50/2014/TT-BYT — Phân loại phẫu thuật, thủ thuật và định mức nhân lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "63-2014-nd-cp",
+   "k": "moi",
+   "x": "Văn bản mới: 63/2014/NĐ-CP — Quy định chi tiết thi hành một số điều của Luật Đấu thầu về lựa chọn nhà thầu"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "43-2013-qh13",
+   "k": "moi",
+   "x": "Văn bản mới: 43/2013/QH13 — Luật đấu thầu"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "27-2013-tt-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 27/2013/TT-BYT — Ban hành Danh mục vật tư y tế thuộc phạm vi thanh toán của Quỹ bảo hiểm y tế"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "3207-2013-qd-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 3207/QĐ-BYT — Hướng dẫn quy trình kỹ thuật chuyên ngành Răng Hàm Mặt (cũ)"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "3906-2012-qd-byt",
+   "k": "moi",
+   "x": "Văn bản mới: 3906/QĐ-BYT — Quy trình kỹ thuật chuyên ngành Nhãn khoa (cũ)"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "349-2026-nd-cp",
+   "k": "st",
+   "x": "349/2026/NĐ-CP: Chưa đọc được hiệu lực ⇒ Đang áp dụng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "134-2026-tt-btc",
+   "k": "st",
+   "x": "134/2026/TT-BTC: Chưa đọc được hiệu lực ⇒ Đang áp dụng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "24-2026-tt-byt",
+   "k": "st",
+   "x": "24/2026/TT-BYT: Chưa đọc được hiệu lực ⇒ Đang áp dụng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "14-2026-tt-bkhcn",
+   "k": "st",
+   "x": "14/2026/TT-BKHCN: Chưa đọc được hiệu lực ⇒ Đang áp dụng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "4-2026-tt-byt",
+   "k": "st",
+   "x": "04/2026/TT-BYT: Chưa đọc được hiệu lực ⇒ Đang áp dụng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "12-2026-tt-btc",
+   "k": "st",
+   "x": "12/2026/TT-BTC: Chưa đọc được hiệu lực ⇒ Đang áp dụng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "22-2026-nd-cp",
+   "k": "st",
+   "x": "22/2026/NĐ-CP: Chưa đọc được hiệu lực ⇒ Đang áp dụng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "1-2026-tt-byt",
+   "k": "st",
+   "x": "01/2026/TT-BYT: Chưa đọc được hiệu lực ⇒ Đang áp dụng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "46-2025-tt-byt",
+   "k": "st",
+   "x": "46/2025/TT-BYT: Chưa đọc được hiệu lực ⇒ Đang áp dụng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "34-2025-tt-bkhcn",
+   "k": "st",
+   "x": "34/2025/TT-BKHCN: Chưa đọc được hiệu lực ⇒ Đang áp dụng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "80-2025-tt-btc",
+   "k": "st",
+   "x": "80/2025/TT-BTC: Chưa đọc được hiệu lực ⇒ Hết hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "79-2025-tt-btc",
+   "k": "st",
+   "x": "79/2025/TT-BTC: Chưa đọc được hiệu lực ⇒ Hết hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "22-2023-qh15",
+   "k": "st",
+   "x": "22/2023/QH15: Đang áp dụng ⇒ Đang áp dụng · đã được sửa đổi"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "98-2021-nd-cp",
+   "k": "st",
+   "x": "98/2021/NĐ-CP: Chưa đọc được hiệu lực ⇒ Đang áp dụng · một phần đã hết hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "214-2025-nd-cp",
+   "k": "st",
+   "x": "214/2025/NĐ-CP: Đang áp dụng ⇒ Đang áp dụng · đã được sửa đổi"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "188-2025-nd-cp",
+   "k": "st",
+   "x": "188/2025/NĐ-CP: Chưa đọc được hiệu lực ⇒ Đang áp dụng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "24-2025-tt-byt",
+   "k": "st",
+   "x": "24/2025/TT-BYT: Chưa đọc được hiệu lực ⇒ Đang áp dụng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "90-2025-qh15",
+   "k": "st",
+   "x": "90/2025/QH15: Chưa đọc được hiệu lực ⇒ Đang áp dụng · đã được sửa đổi"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "4-2025-tt-bkhcn",
+   "k": "st",
+   "x": "04/2025/TT-BKHCN: Chưa đọc được hiệu lực ⇒ Đang áp dụng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "74-2025-nd-cp",
+   "k": "st",
+   "x": "74/2025/NĐ-CP: Chưa đọc được hiệu lực ⇒ Đang áp dụng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "2-2025-nd-cp",
+   "k": "st",
+   "x": "02/2025/NĐ-CP: Chưa đọc được hiệu lực ⇒ Hết hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "23-2024-tt-bkhdt",
+   "k": "st",
+   "x": "23/2024/TT-BKHĐT: Chưa đọc được hiệu lực ⇒ Hết hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "22-2024-tt-bkhdt",
+   "k": "st",
+   "x": "22/2024/TT-BKHĐT: Chưa đọc được hiệu lực ⇒ Hết hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "5-2024-tt-bkhdt",
+   "k": "st",
+   "x": "05/2024/TT-BKHĐT: Chưa đọc được hiệu lực ⇒ Đang áp dụng · đã được sửa đổi"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "15-2022-tt-byt",
+   "k": "st",
+   "x": "15/2022/TT-BYT: Chưa đọc được hiệu lực ⇒ Hết hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "98-2021-nd-cp",
+   "k": "st",
+   "x": "98/2021/NĐ-CP: Đang áp dụng · một phần đã hết hiệu lực ⇒ Chưa đọc được hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "4-2017-tt-bkhdt",
+   "k": "st",
+   "x": "04/2017/TT-BKHĐT: Chưa đọc được hiệu lực ⇒ Hết hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "90-2025-qh15",
+   "k": "st",
+   "x": "90/2025/QH15: Đang áp dụng · đã được sửa đổi ⇒ Đang áp dụng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "4-2025-nd-cp",
+   "k": "st",
+   "x": "04/2025/NĐ-CP: Chưa đọc được hiệu lực ⇒ Đang áp dụng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "1-2025-tt-byt",
+   "k": "st",
+   "x": "01/2025/TT-BYT: Chưa đọc được hiệu lực ⇒ Đang áp dụng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "57-2024-qh15",
+   "k": "st",
+   "x": "57/2024/QH15: Chưa đọc được hiệu lực ⇒ Đang áp dụng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "51-2024-qh15",
+   "k": "st",
+   "x": "51/2024/QH15: Chưa đọc được hiệu lực ⇒ Đang áp dụng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "39-2024-tt-byt",
+   "k": "st",
+   "x": "39/2024/TT-BYT: Chưa đọc được hiệu lực ⇒ Đang áp dụng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "77-2024-tt-btc",
+   "k": "st",
+   "x": "77/2024/TT-BTC: Chưa đọc được hiệu lực ⇒ Chưa có hiệu lực · áp dụng từ 2625-04-94"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "29-2024-tt-byt",
+   "k": "st",
+   "x": "29/2024/TT-BYT: Chưa đọc được hiệu lực ⇒ Đang áp dụng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "23-2024-tt-byt",
+   "k": "st",
+   "x": "23/2024/TT-BYT: Chưa đọc được hiệu lực ⇒ Đang áp dụng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "22-2024-tt-byt",
+   "k": "st",
+   "x": "22/2024/TT-BYT: Chưa đọc được hiệu lực ⇒ Đang áp dụng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "21-2024-tt-byt",
+   "k": "st",
+   "x": "21/2024/TT-BYT: Chưa đọc được hiệu lực ⇒ Hết hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "19-2024-tt-byt",
+   "k": "st",
+   "x": "19/2024/TT-BYT: Chưa đọc được hiệu lực ⇒ Đang áp dụng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "98-2021-nd-cp",
+   "k": "st",
+   "x": "98/2021/NĐ-CP: Chưa đọc được hiệu lực ⇒ Đang áp dụng · đã được sửa đổi"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "35-2016-tt-byt",
+   "k": "st",
+   "x": "35/2016/TT-BYT: Chưa đọc được hiệu lực ⇒ Hết hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "190-2015-tt-btc",
+   "k": "st",
+   "x": "190/2015/TT-BTC: Chưa đọc được hiệu lực ⇒ Hết hiệu lực từ 2625-04-94"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "46-2026-tt-byt",
+   "k": "st",
+   "x": "46/2026/TT-BYT: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "168-2026-tt-btc",
+   "k": "st",
+   "x": "168/2026/TT-BTC: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "374-2026-nd-cp",
+   "k": "st",
+   "x": "374/2026/NĐ-CP: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "25-2026-tt-byt",
+   "k": "st",
+   "x": "25/2026/TT-BYT: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "16-2026-tt-bkhcn",
+   "k": "st",
+   "x": "16/2026/TT-BKHCN: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "2-2026-tt-byt",
+   "k": "st",
+   "x": "02/2026/TT-BYT: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "55-2025-tt-byt",
+   "k": "st",
+   "x": "55/2025/TT-BYT: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "3635-2025-qd-byt",
+   "k": "st",
+   "x": "3635/QĐ-BYT: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "3634-2025-qd-byt",
+   "k": "st",
+   "x": "3634/QĐ-BYT: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "3517-2025-qd-byt",
+   "k": "st",
+   "x": "3517/QĐ-BYT: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "37-2025-tt-byt",
+   "k": "st",
+   "x": "37/2025/TT-BYT: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "27-2025-tt-byt",
+   "k": "st",
+   "x": "27/2025/TT-BYT: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "26-2025-tt-byt",
+   "k": "st",
+   "x": "26/2025/TT-BYT: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "74-2025-nd-cp",
+   "k": "st",
+   "x": "74/2025/NĐ-CP: Đang áp dụng ⇒ Đang áp dụng · chưa đọc được ngày hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "57-2024-tt-byt",
+   "k": "st",
+   "x": "57/2024/TT-BYT: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "51-2024-tt-byt",
+   "k": "st",
+   "x": "51/2024/TT-BYT: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "38-2024-tt-byt",
+   "k": "st",
+   "x": "38/2024/TT-BYT: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "37-2024-tt-byt",
+   "k": "st",
+   "x": "37/2024/TT-BYT: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "77-2024-tt-btc",
+   "k": "st",
+   "x": "77/2024/TT-BTC: Chưa có hiệu lực · áp dụng từ 2625-04-94 ⇒ Đang áp dụng · chưa đọc được ngày hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "28-2024-tt-byt",
+   "k": "st",
+   "x": "28/2024/TT-BYT: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "19-2024-tt-byt",
+   "k": "st",
+   "x": "19/2024/TT-BYT: Đang áp dụng ⇒ Đang áp dụng · chưa đọc được ngày hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "55-2024-tt-btc",
+   "k": "st",
+   "x": "55/2024/TT-BTC: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "7-2024-tt-byt",
+   "k": "st",
+   "x": "07/2024/TT-BYT: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "5-2024-tt-byt",
+   "k": "st",
+   "x": "05/2024/TT-BYT: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "7-2024-tt-bkhdt",
+   "k": "st",
+   "x": "07/2024/TT-BKHĐT: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "6-2024-tt-bkhdt",
+   "k": "st",
+   "x": "06/2024/TT-BKHĐT: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "1-2024-tt-bkhdt",
+   "k": "st",
+   "x": "01/2024/TT-BKHĐT: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "96-2023-nd-cp",
+   "k": "st",
+   "x": "96/2023/NĐ-CP: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "21-2023-tt-byt",
+   "k": "st",
+   "x": "21/2023/TT-BYT: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "75-2023-nd-cp",
+   "k": "st",
+   "x": "75/2023/NĐ-CP: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "10-2023-tt-byt",
+   "k": "st",
+   "x": "10/2023/TT-BYT: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "6-2023-tt-byt",
+   "k": "st",
+   "x": "06/2023/TT-BYT: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "7-2023-nd-cp",
+   "k": "st",
+   "x": "07/2023/NĐ-CP: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "15-2023-qh15",
+   "k": "st",
+   "x": "15/2023/QH15: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "19-2022-tt-byt",
+   "k": "st",
+   "x": "19/2022/TT-BYT: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "8-2022-tt-bkhdt",
+   "k": "st",
+   "x": "08/2022/TT-BKHĐT: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "9-2022-nd-cp",
+   "k": "st",
+   "x": "09/2022/NĐ-CP: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "36-2021-tt-byt",
+   "k": "st",
+   "x": "36/2021/TT-BYT: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "35-2021-tt-byt",
+   "k": "st",
+   "x": "35/2021/TT-BYT: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "30-2021-tt-byt",
+   "k": "st",
+   "x": "30/2021/TT-BYT: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "6-2021-tt-bkhdt",
+   "k": "st",
+   "x": "06/2021/TT-BKHĐT: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "56-2021-nd-cp",
+   "k": "st",
+   "x": "56/2021/NĐ-CP: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "131-2020-nd-cp",
+   "k": "st",
+   "x": "131/2020/NĐ-CP: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "5-2020-tt-bkhdt",
+   "k": "st",
+   "x": "05/2020/TT-BKHĐT: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "3-2020-nd-cp",
+   "k": "st",
+   "x": "03/2020/NĐ-CP: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "11-2019-tt-bkhdt",
+   "k": "st",
+   "x": "11/2019/TT-BKHĐT: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "50-2019-nd-cp",
+   "k": "st",
+   "x": "50/2019/NĐ-CP: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "17-2019-qd-ttg",
+   "k": "st",
+   "x": "17/2019/QĐ-TTg: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "169-2018-nd-cp",
+   "k": "st",
+   "x": "169/2018/NĐ-CP: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "5-2018-tt-bkhdt",
+   "k": "st",
+   "x": "05/2018/TT-BKHĐT: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "39-2018-tt-byt",
+   "k": "st",
+   "x": "39/2018/TT-BYT: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "37-2018-tt-byt",
+   "k": "st",
+   "x": "37/2018/TT-BYT: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "78-2018-nd-cp",
+   "k": "st",
+   "x": "78/2018/NĐ-CP: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "6-2017-tt-bkhdt",
+   "k": "st",
+   "x": "06/2017/TT-BKHĐT: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "2-2017-tt-bkhcn",
+   "k": "st",
+   "x": "02/2017/TT-BKHCN: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "183-2016-tt-btc",
+   "k": "st",
+   "x": "183/2016/TT-BTC: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "107-2016-nd-cp",
+   "k": "st",
+   "x": "107/2016/NĐ-CP: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "36-2016-nd-cp",
+   "k": "st",
+   "x": "36/2016/NĐ-CP: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "19-2015-tt-bkhdt",
+   "k": "st",
+   "x": "19/2015/TT-BKHĐT: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "190-2015-tt-btc",
+   "k": "st",
+   "x": "190/2015/TT-BTC: Hết hiệu lực từ 2625-04-94 ⇒ Hết hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "10-2015-tt-bkhdt",
+   "k": "st",
+   "x": "10/2015/TT-BKHĐT: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "7-2015-ttlt-bkhdt-btc",
+   "k": "st",
+   "x": "07/2015/TTLT-BKHĐT-BTC: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "50-2014-tt-byt",
+   "k": "st",
+   "x": "50/2014/TT-BYT: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "63-2014-nd-cp",
+   "k": "st",
+   "x": "63/2014/NĐ-CP: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "27-2013-tt-byt",
+   "k": "st",
+   "x": "27/2013/TT-BYT: Chưa đọc được hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "79-2025-tt-btc",
+   "k": "st",
+   "x": "79/2025/TT-BTC: Hết hiệu lực ⇒ Đang áp dụng · một phần đã hết hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "17-2025-nd-cp",
+   "k": "st",
+   "x": "17/2025/NĐ-CP: Hết hiệu lực ⇒ Đang áp dụng · một phần đã hết hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "2-2025-nd-cp",
+   "k": "st",
+   "x": "02/2025/NĐ-CP: Hết hiệu lực ⇒ Đang áp dụng · một phần đã hết hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "23-2024-tt-bkhdt",
+   "k": "st",
+   "x": "23/2024/TT-BKHĐT: Hết hiệu lực ⇒ Đang áp dụng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "22-2024-tt-bkhdt",
+   "k": "st",
+   "x": "22/2024/TT-BKHĐT: Hết hiệu lực ⇒ Đang áp dụng"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "21-2024-tt-byt",
+   "k": "st",
+   "x": "21/2024/TT-BYT: Hết hiệu lực ⇒ Đang áp dụng · một phần đã hết hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "24-2024-nd-cp",
+   "k": "st",
+   "x": "24/2024/NĐ-CP: Hết hiệu lực ⇒ Đang áp dụng · một phần đã hết hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "15-2022-tt-byt",
+   "k": "st",
+   "x": "15/2022/TT-BYT: Hết hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "3-2022-qh15",
+   "k": "st",
+   "x": "03/2022/QH15: Hết hiệu lực ⇒ Đang áp dụng · một phần đã hết hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "4-2017-tt-bkhdt",
+   "k": "st",
+   "x": "04/2017/TT-BKHĐT: Hết hiệu lực ⇒ Chưa tải nội dung"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "35-2016-tt-byt",
+   "k": "st",
+   "x": "35/2016/TT-BYT: Hết hiệu lực ⇒ Đang áp dụng · một phần đã hết hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "74-2025-nd-cp",
+   "k": "st",
+   "x": "74/2025/NĐ-CP: Đang áp dụng · chưa đọc được ngày hiệu lực ⇒ Đang áp dụng · một phần đã hết hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "24-2024-nd-cp",
+   "k": "st",
+   "x": "24/2024/NĐ-CP: Đang áp dụng · một phần đã hết hiệu lực ⇒ Hết hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "75-2023-nd-cp",
+   "k": "st",
+   "x": "75/2023/NĐ-CP: Chưa tải nội dung ⇒ Hết hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "36-2021-tt-byt",
+   "k": "st",
+   "x": "36/2021/TT-BYT: Chưa tải nội dung ⇒ Đang áp dụng · một phần đã hết hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "78-2018-nd-cp",
+   "k": "st",
+   "x": "78/2018/NĐ-CP: Chưa tải nội dung ⇒ Hết hiệu lực"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "107-2016-nd-cp",
+   "k": "st",
+   "x": "107/2016/NĐ-CP: Chưa tải nội dung ⇒ Hết hiệu lực"
+  }
+ ]
+}

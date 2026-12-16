@@ -62,3 +62,10 @@ App tĩnh: `index.html` + `app.js` + `app.css`, dữ liệu `data/*.js` do `tool
   (thẻ đầu rộng gấp đôi) + ma trận nhóm thủ thuật × sản phẩm; `#/<khu>/sp/<nhóm>` (`prodOne`) = khung lớn `.phero` (con số, ảnh lớn đổi theo ảnh nhỏ) · dải màu cán (dao) ·
   Dòng sản phẩm · Công nghệ (ảnh kính hiển vi khi có) · minh họa thủ thuật có sản phẩm · thủ thuật dùng theo nhóm · BHYT · nhóm trước / sau. Hiện dần khi cuộn (`.rv`, tắt khi giảm chuyển động).
   Nội dung + ảnh: `prodx.js` (`window.MW_PROD`), lấy từ dữ liệu sản phẩm MMH (catalogue, brochure, IFU) — không giá, thị phần, so hãng khác, lịch ra mắt, tài liệu Confidential.
+
+- **Văn bản pháp quy tự cập nhật (v2.6, 16/12/2026, người dùng chọn giai đoạn 1 của bản rà soát `docs/review-2026-12-15.md`, CHỈ tầng 1 — quy tắc, không AI, không API)**: workflow `law-watch.yml` hằng ngày
+  `tools/law/discover.py` (vanban.chinhphu.vn tìm theo từ khoá + kcb.vn; cấu hình `nguon/law/watch.json`) ⇒ `fetch.py` (tải, OCR Tesseract `vie` khi là bản scan; bản gốc ⇒ Release `law-src`) ⇒ `parse.py` (cây điều khoản, hiệu lực, quan hệ, sửa đổi, định nghĩa, thời hạn, thẻ chủ đề) ⇒ `build.py` (`data/law.js`, `data/law/<mã>.js`, `data/law-arts.js`, trạng thái tự tính).
+  Danh sách văn bản chọn tay + ghi chú MMH: `nguon/law/registry.json` (thay biến `DOCS` cũ trong app.js); KHÔNG viết văn bản cứng trong mã nữa. Mã văn bản = số-năm-đuôi (`214-2025-nd-cp`, bỏ số 0 đầu, VBHN không năm ⇒ năm ban hành).
+  Giao diện ở `law.js` (+ CSS `lw-*` trong app.css), app.js chỉ định tuyến (`#/<khu>/vb`, `#/vb/<mã>[/d<điều>]`) và cho mượn tiện ích qua `window.MW_APP`. Sửa luật phân tích ⇒ thêm ca vào `tools/law/test_parse.py`; sửa giao diện ⇒ chạy `tools/law/test_ui.cjs`.
+  Luật quan hệ: trong 1 câu chỉ văn bản ĐẦU TIÊN (và văn bản liệt kê bằng "và", ",") là đối tượng; văn bản sau "của / theo / bởi …" chỉ là mô tả (tránh hiểu "TT A sửa TT B hướng dẫn NĐ C hết hiệu lực" thành NĐ C hết hiệu lực). Thông tư không thể làm Luật / Nghị định hết hiệu lực — nếu thấy thì là lỗi đọc.
+  Giai đoạn 2 (chưa làm): lưu đồ văn bản, lưu đồ quy trình lựa chọn nhà thầu, thanh toán BHYT, cây quyết định TT 57, tra cứu tình huống.

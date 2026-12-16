@@ -1,0 +1,2711 @@
+=>... Ký bởi: BỘ TÀI CHÍNH
+“., Dung 28 Trân Hưng
+Thời gian ký:
+BỘ TÀI CHÍNH CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập —- Tự do —- Hạnh phúc
+Số: 12 /2026/TT-BTC Hà Nội, ngày 10 tháng 02 năm 2026
+THÔNG TƯ
+Quy định trình tự, thủ tục giám định chỉ phí khám bệnh, chữa bệnh
+bảo hiểm y tế, biểu mẫu tông hợp thanh toán, quyết toán và biện pháp thi hành
+Nghị định số 188/2025/NĐ-CP ngày 01 tháng 7 năm 2025 của Chính phủ
+quy định chỉ tiết và hướng dẫn thi hành một số điều của Luật Bảo hiểm y tế
+
+Căn cứ Luật Bảo hiểm y tế số 25/2008/QH12 được sửa đôi, bồ sung bởi
+Luật số 46/2014/QH13 và Luật số 51/2024/QH15;
+
+Căn cứ Luật Khám bệnh, chữa bệnh số 1 53/2023/QH15:
+
+Căn cứ Nghị định số 188/2025/NĐ-CP ngày 01 tháng 7 năm 2025 của Chính
+phủ quy định chỉ tiết và hướng dẫn thi hành một số điều của Luật Bảo hiểm y tế,
+
+Căn cứ Nghị định số 96/2023/NĐ-CP ngày 30 tháng 12 năm 2023 của
+Chính phủ quy định chỉ tiết một số điều của Luật Khám bệnh, chữa bệnh;
+
+Căn cứ Nghị định số 233/2025/NĐ-CP ngày 26 tháng 8 năm 2025 của
+Chính phú quy định cơ chế tài chính về bảo hiểm xã hội, bảo hiểm thất nghiệp,
+bảo hiểm y tế, chỉ tô chức và hoạt động bảo hiểm xã hội, bảo hiểm thất nghiệp,
+bảo hiểm y tế;
+
+Căn cứ Nghị định số 29/2025/NĐ-CP ngày 24 tháng 02 năm 2025 của
+Chính phú quy định chức năng, nhiệm vụ, quyên hạn và cơ cấu tô chức của Bộ
+Tài chính được sửa đối, bô sung bởi Nghị định số 166/2025/NĐ-CP ngày 30 tháng
+6 năm 2025;
+
+Theo đề nghị của Giảm đốc Bảo hiểm xã hội Việt Nam;
+
+Bộ trưởng Bộ Tài chính ban hành Thông tư qwy định trình tự, thủ tục giảm
+định chỉ phí khám bệnh, chữa bệnh bảo hiêm y tê, biêu máu tông hợp thanh toán,
+quyết toán và biện pháp thi hành Nghị định sô 188/2025/NĐ-CP ngày 01 tháng 7
+năm 2025 của Chính phủ quy định chỉ tiết và hướng dân thì hành một só điêu của
+Luật Bảo hiệm y tê.
+
+Chương Ï
+QUY ĐỊNH CHUNG
+
+Điều 1. Phạm ví điều chỉnh và đối tượng áp dụng
+
+I. Phạm vi điều chinh
+
+Thông tư này quy định về:
+{
+2
+a) Trình tự, thủ tục giám định chi phí khám bệnh, chữa bệnh bảo hiểm y tế,
+biểu mẫu tông hợp thanh toán, quyết toán chi phí khám bệnh, chữa bệnh bảo hiểm
+y tế quy định tại điểm d khoản 2 Điều 71 Nghị định số 188/2025/NĐ-CP ngày 01
+tháng 7 năm 2025 của Chính phủ quy định chỉ tiết và hướng dẫn thi hành một số
+điều của Luật Bảo hiểm y tế;
+b) Biện pháp thực hiện thanh toán, quyết toán chi phí khám bệnh, chữa bệnh
+bảo hiểm y tế.
+2. Đối tượng áp dụng
+a) Cơ quan bảo hiểm xã hội bao gồm: Bảo hiểm xã hội Việt Nam, Bảo hiểm
+xã hội tỉnh, thành phố trực thuộc Trung ương, Bảo hiểm xã hội cơ sở;
+b) Cơ sở khám bệnh, chữa bệnh có ký hợp đồng khám bệnh, chữa bệnh bảo :
+hiểm y tế với cơ quan bảo hiểm xã hội;
+c) Các cơ quan, tổ chức và cá nhân khác có liên quan đến khám bệnh, chữa
+bệnh và thanh toán bảo hiểm y tế.
+Điều 2. Cổng tiếp nhận dữ liệu
+1. Công tiếp nhận dữ liệu thuộc Hệ thống thông tin giám định bảo hiểm y
+tế của Bảo hiểm xã hội Việt Nam quy định tại điểm c khoản 1 Điều 71 Nghị định
+số 188/2025/NĐ-CP tại địa chỉ https://gdbhyt.baohiemxahoi.gov.vn (sau đây gọi
+là Cổng tiếp nhận dữ liệu).
+2. Các tài liệu, dữ liệu khám bệnh, chữa bệnh điện tử đề nghị thanh toán
+bảo hiểm y tế gửi đến Cổng tiếp nhận dữ liệu phải được ký số, xác thực theo quy
+định của pháp luật về giao dịch điện tử. -
+3. Việc gửi đữ liệu, tài liệu, thông báo, phản hồi giữa cơ quan bảo hiểm xã
+hội và cơ sở khám bệnh, chữa bệnh quy định tại Thông tư này được thực hiện trên
+Cổng tiếp nhận dữ liệu; thời điểm gửi đến hoặc gửi đi được hiển thị trên Cổng
+tiếp nhận dữ liệu. _
+4. Bảo hiểm xã hội Việt Nam có trách nhiệm thông báo thời gian bảo trì
+Cổng tiếp nhận dữ liệu tối thiêu 12 giờ trước thời điểm thực hiện; thông báo thời
+điểm có sự cố và thời điểm hoạt động trở lại của Công tiếp nhận dữ liệu chậm nhất
+01 giờ kể từ thời điểm sự cô được khắc phục và hiển thị lịch sử thông báo công
+khai trên Công tiếp nhận dữ liệu. Thời hạn gửi hồ sơ và thực hiện các giao dịch
+được gia hạn tương ứng với thời gian Công tiếp nhận dữ liệu ngừng hoạt động.
+Ũ .
+Điều 3. Tạo lập tài khoản trên Công tiếp nhận dữ liệu
+" 1. Mỗi cơ sở khám bệnh, chữa bệnh được cấp 01 tài khoản quản trị ngay
+sau khi ký hợp đồng khám bệnh, chữa bệnh bảo hiểm y tế (sau đây gọi là hợp "
+đồng) lần đầu. Cơ sở khám bệnh, chữa' bệnh khai báo các trường thông tin trên
+Cổng tiếp nhận dữ liệu theo Mẫu số 08/BH Phụ lục I ban hành kèm theo Thông
+tư này khi đề nghị tạo lập tài khoản quản trị.
+2. Trong thời hạn 01 ngày làm việc kể từ ngày nhận được yêu cầu tạo lập
+tài khoản, cơ quan bảo hiểm xã hội thực hiện đối chiếu thông tin do cơ sở khám
+bệnh, chữa bệnh cung cấp với hồ sơ ký hợp đồng, gửi thông tin xác thực hoặc
+thông báo thông tin sai lệch cân điều chỉnh cho cơ sở khám bệnh, chữa bệnh qua
+địa chỉ thư điện tử đã cung cấp. :
+3. Cơ sở khám bệnh, chữa bệnh nhập thông tin xác thực để kích hoạt tài
+khoản quản trị trên Công tiếp nhận dữ liệu; sử dụng tài khoản quản trị để tạo lập
+các tài khoản giao dịch thực hiện các quy định tại Thông tư này hoặc đề thay đôi
+phân quyên, hủy quyền truy cập Cổng tiếp nhận đữ liệu của tài khoản giao dịch. "
+4. Cơ sở khám bệnh, chữa bệnh đẻ nghị thay đôi hoặc khôi phục tải khoản
+quản trị thực hiện khai báo các trường thông tin cần thay đổi theo quy định tại
+. khoản 1 Điều này và kích hoạt tàt khoản quản trị khi nhận được thông tin xác thực
+của cơ quan bảo hiểm xã hội.
+:.... Điêu4. Tra cứu thông tin thẻ bảo hiểm y tế và lịch sử khám bệnh, chữa bệnh
+1. Cơ sở khám bệnh, chữa bệnh sử dụng tài khoản được phân quyền tra cứu
+thông tin thẻ bảo hiểm Vy tế hoặc tài khoản được phân quyền tra cứu lịch sử khám
+bệnh, chữa bệnh ngay khi người bệnh đến khám bệnh, trong quả trình điều trị hoặc
+khi kết thúc lần khám bệnh, chữa bệnh theo quy định tại khoản 2 Điều 21, điểm b
+khoản 1 Điều 37, khoản 2 Điều 38 và điểm a khoản 1 Điều 50 Nghị định số
+188/2025/NĐ-CP.
+2. Công tiếp nhận dữ liệu gửi phân hồi tự động các thông tin của thẻ bảo l
+hiểm y tế và thông tin số tiền cùng chỉ trả lũy kế trong năm tài chính của người
+bệnh quy định tại khoản 1 Điều 10 và điểm b khoản 2 Điều 18 Nghị định số
+188/2025/NĐ-CP; các trường hợp thẻ bảo hiểm y tế bị thu hôi, tạm giữ hoặc tạm
+khóa giá trị sử dụng quy định tại khoản 5 Điều 12 Nghị định số 188/2025/NĐ-
+CP; hiển thị lịch sử khám bệnh, chữa bệnh của người bệnh theo quy định tại điểm
+a khoản 2 Điều 6 Thông tư số 48/2017/TT-BYT ngày 28 tháng 12 năm 2017 của
+Bộ trưởng Bộ Y tế quy định trích chuyển dữ liệu điện tử trong quản lý và thanh
+toán chi phí khám bệnh, chữa bệnh bảo hiểm y tế.
+4
+Chương H
+BIẾU MÁU THANH TOÁN,QUYÉTTOÁN _
+_ CHI PHÍ KHÁM BỆNH, CHỮA BỆNH BẢO HIÊM Y TẾ |
+Điều 5. Biểu mẫu đề nghị thanh toán chỉ phí khám bệnh, chữa bệnh bảo
+hiểm y tế
+1. Biểu mẫu đề nghị thanh toán chỉ phí khám bệnh, chữa bệnh bảo hiểm y tế
+được lập dưới dạng dữ liệu điện tử (sau đây gọi là hồ sơ đẻ nghị thanh toán) bao gồm:
+a) Bảng kê đề nghị thanh toán chỉ phí khám bệnh, chữa bệnh bảo hiểm y tế
+(sau đây gọi là Bảng kê chỉ tiế) được lập theo chuẩn và định dạng dữ liệu do Bộ
+trưởng Bộ Y tế quy định tại Quyết định số 130/QĐÐ-BYT ngày 18 tháng 01 năm
+2023 quy định chuẩn và định dạng đữ liệu đầu ra phục vụ việc quản lý, giám định,
+thanh toán chi phí khám bệnh, chữa bệnh và giải quyết các chế độ liên quan được
+sửa đổi, bỗ sung bởi Quyết định số 4750/QĐÐ-BYT ngày 29 tháng 12 năm 2023
+và Quyết định số 3176/QĐ-BYT ngày 29 tháng 10 năm 2024;
+b) Bảng tổng hợp đề nghị thanh toán chỉ phí khám bệnh, chữa bệnh bảo hiểm
+y;tÊ (sau đây gọi là Bảng tổng hợp) được lập hằng tháng theo chuẩn và định dạng dữ
+liệu theo Mẫu số 01/BH Phụ lục I ban hành kèm theo Thông tư này;
+- _@) Báo cáo quyết toán chỉ khám bệnh, chữa bệnh bảo hiểm y tế (sau đây gọi
+: là Báo cáo quyết toán) được lập hằng quý theo Mẫu số 02/BH Phụ lục I ban hành '
+kèm theo Thông tư này. _
+` + 2. Hồ sơ đề nghị thanh toán do cơ sở khám bệnh, chữa bệnh lập, gửi cơ quan _
+bảo hiểm xã hội nơi ký hợp đồng qua Cổng tiếp nhận dữ liệu. Cơ sở khám bệnh, '
+chữa bệnh chịu trách nhiệm trước pháp luật về tính trung thực, chính xác, khớp đúng
+thông tin giữa Bảng kê chỉ tiết, Bảng tổng hợp và Báo cáo quyết toán với hỗ sơ bệnh
+án của người bệnh.
+Điều 6. Biểu mẫu tổng hợp thanh toán, quyết toán chỉ phí khám bệnh, chữa
+bệnh bảo hiểm y tế
+Biểu mẫu tổng hợp thanh toán, quyết toán chi phí khám bệnh, chữa bệnh
+bảo hiểm y tế do cơ quan bảo hiểm xã hội lập dưới dạng điện tử, ký số xác thực
+gửi cơ sở khám bệnh, chữa bệnh qua Cổng tiếp nhận dữ liệu, bao gồm:
+1. Biên bản giám định chỉ phí khám bệnh, chữa bệnh bảo hiểm y tế theo Mẫu số
+03/BH Phụ lục I ban hành kèm theo Thông tư này (sau đây gọi là Biên bản giám định). ¬
+2. Thông báo kết quả giám định chỉ phí khám bệnh, chữa bệnh bảo hiểm y
+tế theo Mẫu số 05/BH Phụ lục I ban hành kèm theo Thông tư này (sau đây gọi là
+Thông báo kết quả giám định).
+5 |
+3. Biên bản quyết toán, thanh toán chỉ phí khám bệnh, chữa bệnh bảo hiểm y
+tế theo Mẫu số 06/BH Phụ lục I ban hành kèm theo Thông tư này (sau đây gọi là
+Biên bản quyết toán). :
+` ChưonglI
+TRÌNH TỤ, THỦ TỤC GIAM ĐỊNH . -
+CHI PHÍ KHÁM BỆNH, CHỮA BỆNH BẢO HIÊM Y TẾ
+Điều 7. Tạo lập danh mục sử dụng trong liên thông dữ liệu khám bệnh,
+chữa bệnh bảo hiểm y tế
+1. Danh mục sử dụng trong liên thông dữ liệu khám bệnh, chữa bệnh bảo
+hiểm y tế áp dụng tại cơ sở khám bệnh, chữa bệnh (sau đây gọi là danh mục sử
+dụng trong liên thông dữ liệu) được tạo lập như sau:
+a) Mã hóa theo quy định của Bộ trưởng Bộ Y tế tại Quyết định số 7603/QĐ-
+BYT ngày 25 tháng 12 năm 2018 về việc ban hành bộ mã danh mục dùng chung áp
+dụng trong quản lý khám bệnh, chữa bệnh và thanh toán bảo hiểm y tế (phiên bản số
+6) được sửa đổi, bỗ sung bởi Quyết định số 4905/QĐ-BYT ngày 21 tháng 10 năm _
+: 2019, Quyết định số 5937/QĐ-BYT ngày 30 tháng 12 năm 2021, Quyết định số
+§24/QĐ-BYT ngày 15 tháng 02 năm 2023, Quyết định số 2010/QĐ-BYT ngày 19
+tháng 6 năm 2025 và Quyết định số 3276/QĐ-BYT ngày 17 tháng 10 năm 2025;
+ï b) Chuẩn và định dạng đữ liệu theo quy định tại Phụ lục II ban hành kèm
+` theo Thông tư này.
+2. Sau khi ký hợp đồng lần đầu, cơ sở khám bệnh, chữa bệnh lập danh mục
+quy định tại khoản 1 Điều này, ký số xác thực dữ liệu gửi cơ quan bảo hiểm xã
+hội qua Cổng tiếp nhận dữ liệu, đảm bảo khớp đúng với hồ sơ ký hợp đồng.
+3. Trường hợp cơ sở khám bệnh, chữa bệnh gửi danh mục sử dụng trong liên
+thông dữ liệu đúng quy định tại khoản 1 Điều này và cung cấp đủ tải liệu liên quan
+đến việc sử dụng danh mục thuốc, thiết bị V tế, dịch vụ khám bệnh, chữa bệnh tại
+cơ sở khám bệnh, chữa bệnh, thời điểm áp dụng danh mục từ ngày hợp đồng có
+hiệu lực. Riêng thời điểm áp dụng danh mục thuốc, thiết bị y tế không sớm hơn
+thời điểm có hiệu lực của hợp đồng mua sắm hoặc thời điểm mua sắm theo quy
+định tại Điều 49 Nghị định số 188/2025/NĐ-CP hoặc khoản 4 Điều 80 Nghị định
+số 214/2025/NĐ-CP ngày 04 tháng 8 năm 2025 của Chính phủ quy định chỉ tiết
+một số điều và biện pháp thi hành Luật Đấu thâu vẻ lựa chọn nhà thầu.
+4. Trường hợp cơ sở khám bệnh, chữa bệnh gửi danh mục chưa đúng quy
+định tại khoản I Điều này hoặc chưa cung cấp đủ tài liệu liên quan, cơ quan bảo
+hiểm xã hội thông báo cho cơ sở khám bệnh, chữa bệnh các thông tin danh mục
+6
+cần điều chỉnh, tải liệu cần cung cấp bỏ sung: thời điểm áp dụng đối với các danh
+mục đủ tải liệu theo quy định tại khoản 3 Điều này.
+Điều 8. Cập nhật, điều chỉnh danh mục sử dụng trong liên thông dữ
+liệu khám bệnh, chữa bệnh bảo hiểm y tế
+1. Cơ sở khám bệnh, chữa bệnh gửi thông tin đề nghị cập nhật, điều chỉnh
+đanh mục sử dụng trong liên thông dữ liệu đến Công tiếp nhận dữ liệu, đồng thời
+gửi văn bản thông báo và các tài liệu kèm theo cho cơ quan bảo hiểm xã hội trong
+các trường hợp ký phụ lục hợp đồng và thông báo thông tin thay đổi trong thực
+hiện hợp đồng theo quy định tại khoản 2 và khoản 3 Điều 24 Nghị định số
+188/2025/NĐ-CP. Trường hợp cơ sở khám bệnh, chữa bệnh mua sắm thuốc, thiết
+bị y tế để cấp cứu người bệnh trong tình trạng cấp cứu theo quy định tại điểm đ
+khoản 1 Điều 78 và khoản 4 Điều 80 Nghị định số 214/2025/NĐ-CP nhưng chưa
+có văn bản thông báo cho cơ quan bảo hiểm xã hội, cơ sở khám bệnh, chữa bệnh
+ghi rõ các trường hợp đã sử dụng thuốc, thiết bị y tế trong văn bản gửi cơ quan
+bảo hiểm xã hội. ¬
+ñ „2. Trong thời hạn tối đa không quá 05 ngày làm việc kê từ ngày nhận được
+t đề nghị cập nhật, điều chỉnh danh mục sử dụng trong liên thông đữ liệu của cơ sở
+khám bệnh, chữa bệnh, cơ quan bảo hiểm xã hội thực hiện như sau:
+a) Trường hợp danh mục đề nghị cập nhật, điều chỉnh đúng quy định tại
+khoản l Điều 7 Thông tư này và đủ tài liệu để chứng minh, cơ quan bảo hiểm xã
+. hội áp dụng danh mục kể từ ngày nhận được văn bản thông báo của cơ sở khám
+' bệnh, chữa bệnh hoặc ngày cơ sở khám bệnh, chữa bệnh đề nghị nếu thời điểm đề
+nghị áp dụng sau ngày gửi văn bản thông báo. Riêng thuốc, thiết bị y tế mua sắm
+để cấp cứu người bệnh trong tình trạng cấp cứu thco quy định tại khoản 1 Điều này, _
+thời điểm áp dụng theo ngày ghi trên hóa đơn của cơ sở khám bệnh, chữa bệnh;
+b) Trường hợp danh mục đề nghị cập nhật, điều chỉnh gửi không đúng quy
+định tại khoản 1 Điều 7 Thông tư này hoặc không đây đủ tài liệu, cơ quan bảo
+hiểm xã hội phản hồi qua Cổng tiếp nhận đữ liệu cho cơ sở khám bệnh, chữa bệnh _
+và nêu rõ lý do, căn cứ không áp dụng.
+3. Trong thời hạn tối đa không quá 15 ngày kê từ ngày nhận được phản hồi
+của cơ quan bảo hiểm xã hội vẻ việc không thống nhất cập nhật, điều chỉnh danh
+mục theo quy định tại điểm b khoản 2 Điều này, cơ sở khám bệnh, chữa bệnh gửi "¬
+lại danh mục và bổ sung tải liệu chứng minh việc thay đổi (nếu có).
+4. Trong thời hạn tối đa không quá 05 ngày làm việc kế từ ngày nhận được
+danh mục và tài liệu của cơ sở khám bệnh, chữa bệnh chứng minh việc thay đổi,
+cơ quan bảo hiểm xã hội thực hiện theo quy định tại khoản 2 Điều này.
+1
+5. Trường hợp phát hiện danh mục trên Công tiếp nhận dữ liệu có nội dung
+sai lệch so với danh mục dùng chung đã được Bộ trưởng Bộ Y tế ban hành hoặc
+không đúng với văn bản được cấp có thầm quyền phê duyệt, cơ quan bảo hiểm xã
+hội và cơ sở khám bệnh, chữa bệnh phối hợp thực hiện điều chỉnh hoặc hủy áp
+dụng thông tin trong danh mục trong thời hạn 05 ngày làm việc kể từ ngày nhận
+được văn bản thông báo của bên phát hiện. Thời điểm điều chỉnh hoặc hủy áp
+đụng thông tin kể từ ngày tạo lập danh mục hoặc cập nhật, điều chỉnh thông tin :
+danh mục trên Cổng tiếp nhận dữ liệu.
+Điều 9. Gủi và tiếp nhận hồ sơ đề nghị thanh toán
+1. Cơ sở khám bệnh, chữa bệnh gửi Bảng kê chỉ tiết theo thời hạn quy định
+tại Điều 7 hoặc Điều 8 Thông tư số 48/2017/TT-BYT; Bảng tổng hợp trong thời
+hạn 15 ngày đầu mỗi tháng và Báo cáo quyết toán quý trước trong thời hạn 15
+ngày đầu mỗi quý theo quy định tại điểm a khoản 2 Điều 32 Luật Bảo hiểm y tế.
+Hồ sơ đề nghị thanh toán được ký số xác thực theo quy định tại điểm c khoản 2
+Điều 35 và khoản 9 Điều 69 Nghị định số 188/2025/NĐ-CP.
+_ ; 2. Cổng tiếp nhận dữ liệu gửi phản hồi tự động hồ sơ đề nghị thanh toán chỉ
+phí khám bệnh, chữa bệnh bảo hiểm y tế như sau:
+›  a) Chậm nhất 06 giờ kế từ thời điểm nhận được hồ sơ đề nghị thanh toán
+: không gửi đúng thời hạn quy định tại khoản 1 Điều này;
+; _ b} Chậm nhất 24 giờ kế từ thời điểm nhận được hồ sơ đề nghị thanh toán
+" sải cầu trúc hoặc định dạng đữ liệu và ghi rõ lỗi sai của từng trường thông tin;
+c) Chậm nhất 48 giờ kể từ thời điểm nhận được Bảng tông hợp có sai lệch
+với Bảng kê chỉ tiết hoặc chậm nhất 48 giờ kẻ từ thời điểm nhận được Báo cáo
+quyết toán không khớp với Bảng tổng hợp.
+3. Trong thời hạn 02 ngày làm việc kể từ ngày nhận được phản hồi từ Công
+tiếp nhận dữ liệu đối với hồ sơ quy định tại điểm b hoặc điểm c khoản 2 Điều này,
+trường hợp phát hiện các sai sót, cơ sở khám bệnh, chữa bệnh gửi Bảng kê chi
+tiết, Bảng tổng hợp hoặc Báo cáo quyết toán điều chỉnh kèm theo văn bản ghi rõ
+thông tin số liệu sửa chữa, điều chỉnh gửi cơ quan bảo hiểm xã hội.
+4. Cơ sở khám bệnh, chữa bệnh ký hợp đồng theo quy định tại điểm b khoản 1
+Điều 23 Nghị định số 188/2025/NĐ-CP gửi Bảng tổng hợp, Báo cáo quyết toán của _
+các cơ sở khám bệnh, chữa bệnh có tên trong hợp đồng theo quy định tại Điều này.
+5. Hồ sơ đề nghị thanh toán thuộc trường hợp bảo vệ bí mật nhà nước do
+cơ sở khám bệnh, chữa bệnh lập, gửi cơ quan bảo hiểm xã hội theo đúng quy định
+pháp luật về bảo vệ bí mật nhà nước. "
+§
+
+Điều 10. Trình tự giám định chỉ phí khám bệnh, chữa bệnh bảo hiểm
+y tế theo phương thức tự động :
+
+Giám định chi phí khám bệnh, chữa bệnh bảo hiểm y tế theo phương thức
+tự động do Hệ thống thông tin giám định bảo hiểm y tế của Bảo hiểm xã hội Việt
+Nam xử lý hồ sơ đề nghị thanh toán theo các nội dung quy định tại khoản 1 Điều
+này, cảnh báo gia tăng chị khám bệnh, chữa bệnh bình quân quy định tại Điều 13
+Thông tư này.
+
+1. Các nội dung rà soát hồ sơ đề nghị thanh toán bao gồm:
+
+a) Thông tin thẻ bảo hiểm y tế;
+
+b) Mức hưởng và quyền lợi hưởng của người bệnh bảo hiểm y tế;
+
+c) Phạm vi thanh toán đối với thuốc, thiết bị y tế, dịch vụ khám bệnh, chữa
+bệnh theo danh mục sử dụng tại cơ sở khám bệnh, chữa bệnh;
+
+d) Mức thanh toán chỉ phí thuốc, máu và chế phẩm máu, thiết bị y tế, dịch
+vụ kỹ thuật, khám bệnh, ngày giường, vận chuyển người bệnh;
+
+t 3  đ) Chi phí thuốc, thiết bị \ tế, địch vụ khám bệnh, chữa bệnh có quy định
+
+: tỷ lệ, điều kiện thanh toán;
+
+, =... Ố) Phạm vi hoạt động chuyên môn, thời gian khám bệnh, chữa bệnh của cơ
+
+: sở khám bệnh, chữa bệnh; | |
+' + ø) Phạm vi hành nghề, thời gian làm việc của người hành nghề;
+
+__h) Thời gian giữa các lần khám bệnh, chữa bệnh của một người bệnh;
+
+1) Cung cấp dịch vụ khám bệnh, chữa bệnh hợp lý theo tiêu chuẩn, tiêu chí
+được Bộ trưởng Bộ Y tế ban hành theo quy định tại khoản 3 Điều 6 Luật Bảo
+hiểm Vy tế;
+
+k) Số liệu thống nhất trên Bảng kê chỉ tiết; |
+
+m) Số lượng thuốc, thiết bị y tế sử dụng theo số lượng được mua sắm theo
+quy định của pháp luật về đấu thầu hoặc được điều chuyển theo quy định tại Điều
+43 Nghị định số 188/2025/NĐ-CP.
+
+2. Trong thời hạn 07 ngày làm việc kể từ ngày tiếp nhận hồ sơ đề nghị thanh
+toán, kết quả giảm định bằng phương thức tự động được gửi cho cơ sở khám bệnh,
+chữa bệnh trên Cổng tiếp nhận đữ liệu như sau:
+
+a) Hồ sơ đẻ nghị thanh toán đúng quy định của pháp luật đối với các nội
+dung tại khoản 1 Điều này; :
+
+b) Bảng kê chỉ tiết có chỉ phí từ chối thanh toán đo không đúng quy định
+của pháp luật đối với nội dung tại khoản 1 Điều này;
+9
+
+c) Bảng kê chỉ tiết có nội dung quy định tại điểm đ hoặc điểm ¡ khoản 1
+Điều nảy nhưng không đủ thông tin đề xác định chỉ phi khám bệnh, chữa bệnh đủ
+điều kiện thanh toán.
+
+3. Trong thời hạn 03 ngày làm việc kể từ ngày nhận được phản hồi từ Công
+tiếp nhận dữ liệu, cơ sở khám bệnh, chữa bệnh có trách nhiệm rà soát, cung cấp,
+bổ sung tài liệu, đữ liệu như sau:
+
+a) Văn bản kèm theo tài liệu chứng minh đủ điều kiện thanh toán đối với
+nội dung quy định tại điểm b, điểm c khoản 2 Điều này hoặc bản sao nội dung
+trong hồ sơ bệnh án khi cơ sở khám bệnh, chữa bệnh phát hiện Bảng kê chỉ tiết
+không khớp đúng hồ sơ bệnh án;
+
+b) Bảng kê chỉ tiết điều chỉnh được lập theo Mẫu số 09/BH Phụ lục I ban
+hành kèm thco Thông tư nảy đối với nội dung quy định tại điểm b hoặc điểm c
+khoản 2 Điều này.
+
+4. Hệ thông thông tin giám định bảo hiểm y tế xử lý dữ liệu quy định tại |
+điểm b khoản 3 Điều này; từ chối thanh toán đối với trường hợp đã điều chỉnh
+
+: nhưng không đúng quy định của pháp luật đối với nội dung tại khoản 1 Điều này.
+
+_ Điều 11. Trình tự giám định chỉ phí khám bệnh, chữa bệnh bảo hiễm
+
+. y tế theo phương thức chủ động
+
+| -— Giám định chi phí khám bệnh, chữa bệnh bảo hiểm y tế theo phương thức
+
+_ chủ động do cơ quan bảo hiểm xã hội thực hiện rà soát, đồi chiếu quy định của pháp
+
+" luật về bảo hiểm y tế với hồ sơ, tài liệu liên quan đến chi phí khám bệnh, chữa bệnh
+bảo hiểm y tế đề nghị thanh toán của cơ sở khám bệnh, chữa bệnh, bao gồm:
+
+1. Hồ sơ ký hợp đồng với điều kiện thực tế tại cơ sở khám bệnh, chữa bệnh
+lần đầu ký hợp đồng trong kỳ giám định chi phí khám bệnh, chữa bệnh bảo hiểm
+y tê gần nhất, ghi nhận kết quả theo Mẫu số 07/BH Phụ lục I ban hành kèm theo
+Thông tư này. Trường hợp cơ sở khám bệnh, chữa bệnh không bảo đảm một trong
+các điều kiện theo quy định tại Điều 22 Nghị định số 188/2025/NĐ-CP hoặc nội
+dung hồ sơ ký hợp đồng theo quy định tại Điều 26 Nghị định số 188/2025/NĐ-
+CP và phát sinh các chi phí khám bệnh, chữa bệnh đề nghị thanh toán bảo hiểm y
+tế không đúng quy định, chậm nhất trong thời hạn 02 ngày làm việc kể từ ngày
+thực hiện việc đối chiếu hồ sơ ký hợp đồng, cơ quan bảo hiểm xã hội thực hiện
+theo quy định tại Điều 5I Nghị định số 188/2025/NĐ-CP và có văn bản kiến nghị
+cơ quan có thầm quyền xem xét, xử lý theo quy định của pháp luật.
+
+2. Bảng kê chỉ tiết đã điều chỉnh theo quy định tại điểm b khoản 3 Điều 10
+Thông tư nảy với tài liệu cơ sở khám bệnh, chữa bệnh cung cấp theo quy định tại
+
+điểm a khoản 3 Điều 10 Thông tư này. Từ chối thanh toán trong trường hợp cơ sở
+1Ô
+khám bệnh, chữa bệnh không cung cấp tài liệu hoặc tài liệu cung cấp không có
+căn cứ đề thanh toán. .
+
+3. Hồ sơ bệnh án, tài liệu liên quan đến thanh toán chỉ phí khám bệnh, chữa
+bệnh bảo hiểm y tế và văn bản thuyết minh kết quả rà soát, kiểm tra các chỉ phí
+khám bệnh, chữa bệnh tăng cao theo quy định tại điểm đ khoản 2 Điều 35 Nghị
+định số 188/2025/NĐ-CP.
+
+a) Cơ quan bảo hiểm xã hội phân tích dữ liệu khám bệnh, chữa bệnh và
+đánh giá mức độ cảnh báo, thông báo cho cơ sở khám bệnh, chữa bệnh số lượng
+hồ sơ và nội dung đề nghị cơ sở khám bệnh, chữa bệnh tự rà soát hằng tháng. Xác
+định nội dung, số lượng hồ sơ cần giám định trực tiếp trong kỳ và gửi văn bản
+thông báo cho cơ sở khám bệnh, chữa bệnh thời gian làm việc, người thực hiện,
+các tài liệu, hồ sơ đề nghị cung cấp tối thiểu 03 ngày làm việc trước khi thực hiện.
+
+Trong thời hạn 03 ngày làm việc kể từ ngày nhận được yêu cầu của cơ quan
+bảo hiểm xã hội, cơ sở khám bệnh, chữa bệnh có trách nhiệm cung cấp đầy đủ hỗ sơ,
+tài liệu theo yêu cầu, cử người có thâm quyên làm việc với cơ quan bảo hiểm xã hội;
+
+n + b) Đối chiếu các nội dung cần giám định trực tiếp quy định tại điểm a khoản
+: này với hồ sơ bệnh án, tài liệu do cơ sở khám bệnh, chữa bệnh cung cấp, từ chối
+thanh toán chỉ phí khám bệnh, chữa bệnh bảo hiểm y tế theo quy định tại khoản l
+và khoản 2 Điều 51 Nghị định số 188/2025/NĐ-CP;
+„ €©) Cơ quan bảo hiểm xã hội và cơ sở khám bệnh, chữa bệnh lập Biên bản
+t làm việc để ghi nhận nội dung các lần làm việc trực tiếp với cơ sở khám bệnh,
+chữa bệnh theo Mẫu số 04/BH Phụ lục I ban hành kèm theo Thông tư này.
+
+Điều 12. Lập Biên bản giám định và thông báo kết quả giám định chỉ
+phí khám bệnh, chữa bệnh bảo hiểm y tế
+
+1. Trong thời hạn 03 ngày làm việc kê từ ngày kết thúc giám định chi phí
+khám bệnh, chữa bệnh: bảo hiểm y tế trong quý, cơ quan bảo hiểm xã hội lập Biên
+bản giám định gửi cơ sở khám bệnh, chữa bệnh qua Công tiếp nhận dữ liệu. Biên
+bản giám định có đầy đủ nội dung quy định tại điểm a và điểm c khoản 2 Điều 9,
+khoản 3 và khoản 4 Điều 10, khoản 2 và điểm b khoản 3 Điều 11 và khoản 3 Điều
+13 Thông tư này, chí phí đề nghị thanh toán, từ chối thanh toán theo quy định tại
+khoản 1, khoản 2 Điều 5I Nghị định số 188/2025/NĐ-CP.
+
+2. Trong thời hạn 02 ngày làm việc kê từ ngày nhận được Biên bản giám
+định tử cơ quan bảo hiểm xã hội, cơ sở khám bệnh, chữa bệnh ký, gửi lại cơ quan
+bảo hiểm xã hội qua Cổng tiếp nhận dữ liệu. Trường hợp không thống nhất với
+nội dung từ chối thanh toán, cơ sở khám bệnh, chữa bệnh ghi rõ căn cứ pháp lý
+đề nghị thanh toán hoặc ý kiến đề nghị cấp có thâm quyền xem xét, giải quyết
+lỗi
+theo quy định tại khoản 3 Điều 51 Nghị định số 188/2025/NĐ-CP trong Biên bản
+giám định, ký và gửi lại cơ quan bảo hiểm xã hội.
+3. Cơ quan bảo hiểm xã hội thông báo kết quả giám định theo Mẫu số
+05/BH Phụ lục I ban hành kèm theo Thông tư này, gửi cơ sở khám bệnh, chữa
+bệnh trực tiếp ký hợp đồng qua Công tiếp nhận đữ liệu trong thời hạn 05 ngày làm
+việc kể từ ngày gửi Biên bản giám định quy định tại khoản 1 Điều này.
+4. Thời gian thực hiện các quy định tại Điều 10, Điều 11 và Điều 12 Thông
+tư nảy không vượt quá thời hạn theo quy định tại điểm b khoản 2 Điều 32 Luật
+Bảo hiểm y tế. Cơ sở khám bệnh, chữa bệnh chịu trách nhiệm trước pháp luật về
+tính hợp pháp, trung thực và chính xác của hỗ sơ, tài liệu, dữ liệu đề nghị cơ quan |
+bảo hiểm xã hội thanh toán chỉ phí khám bệnh, chữa bệnh bảo hiểm y tế và kết
+quả tự kiểm tra, rà soát các chi phí khám bệnh, chữa bệnh bảo hiểm y tế tăng cao
+theo quy định tại điểm đ khoản 2 Điều 35 Nghị định số 188/2025/NĐ-CP. Cơ
+quan bảo hiểm xã hội chịu trách nhiệm về kết quả giám định chi phí khám bệnh,
+chữa bệnh bảo hiểm y tế quy định tại Điều 10 và Điều 11 Thông tư này; trường
+| hợp phát hiện dấu hiệu gian lận bảo hiểm y tế, cơ quan bảo hiểm xã hội báo cáo
+H cấp có thẩm quyên xử lý theo quy định của pháp luật.
+. Điều 13. Cảnh báo gia tăng chỉ khám bệnh, chữa bệnh bình quân |
+: >1. Trước ngày 15 hằng tháng, cơ quan bảo hiểm xã hội thông báo qua Công
+: tiếp nhận dữ liệu thông tin cảnh báo cơ sở khám bệnh, chữa bệnh có chỉ phí khám
+$ bệnh, chữa bệnh bảo hiểm y tế tăng cao hơn so với mức chỉ phí bình quân của các
+cơ sở khám bệnh, chữa bệnh cùng cấp chuyên môn kỹ thuật, cùng loại hình cơ sở ¬
+khám bệnh, chữa bệnh đa khoa hoặc chuyên khoa trong năm trên địa bàn tỉnh,
+thành phố trực thuộc Trung ương hoặc toàn quốc hoặc mức tăng bình quân của cơ
+sở khám bệnh, chữa bệnh đó cùng kỳ năm trước theo quy định tại điểm b khoản
+1 Điều 35 Nghị định số 188/2025/NĐ-CP.
+2. Mức độ cảnh báo gia tăng chỉ khám bệnh, chữa bệnh bảo hiểm y tế bình
+quần được phân loại như sau:
+a) Tăng thấp;
+| b) Tăng cao;
+_ c) Tăng rất cao. |
+3. Trong thời hạn 10 ngày kể từ ngày nhận được thông báo của cơ quan bảo hiểm
+xã hội, cơ sở khám bệnh, chữa bệnh có trách nhiệm rà soát, kiểm tra các chỉ phí khám
+bệnh, chữa bệnh đã được cảnh bảo; xác định các nguyên nhân chủ quan, khách quan,
+xây dựng và tô chức thực hiện các giải pháp đề khắc phục các nguyên nhân chủ quan,
+bắt cập theo quy định tại điểm đ khoản 2 Điều 35 Nghị định số 188/2025/NĐ-CP.
+12
+
+Điều 14. Quyết toán chỉ phí khám bệnh, chữa bệnh bảo hiểm y tế
+
+1. Quyết toán, thanh toán chi phí khám bệnh, chữa bệnh bảo hiểm y tế của
+cơ sở khám bệnh, chữa bệnh trong phạm vi dự kiến chỉ khám bệnh, chữa bệnh
+bảo hiểm y tế (bao gồm số thông báo đầu năm và số điều chỉnh trong năm) và
+trong dự toán chi khám bệnh, chữa bệnh bảo hiểm Vụ tế được giao theo quy định
+tại điểm a, điểm b, điểm d khoản 2 và điểm a khoản 4 Điều 65 Nghị định số _
+188/2025⁄NĐ-CP.
+
+2. Cơ quan bảo hiểm xã hội lập Biên bản quyết toán theo Mẫu số 06/BH
+Phụ lục I ban hành kèm theo Thông tư này, gửi cơ sở khám bệnh, chữa bệnh trực
+tiếp ký hợp đồng qua Cổng tiếp nhận dữ liệu cùng thời điểm thông báo kết quả
+giám định chi phí khám bệnh, chữa bệnh bảo hiểm y tế quy định tại khoản 3 Điều
+12 Thông tư này.
+
+3. Trong thời hạn 02 ngày làm việc kê từ ngày nhận được Biên bản quyết
+toán, cơ sở khám bệnh, chữa bệnh gửi Biên bản quyết toán đã ký và hóa đơn điện
+tử khớp đúng số chỉ khám bệnh, chữa bệnh được quyết toán trên Biên bản quyết
+
+h toán; hoàn trả kinh phí đã tạm ứng lớn hơn kinh phí quyết toán (nếu có) cho cơ
+
+; quan bảo hiểm xã hội.
+
+:.... Trường hợp có ý kiến, cơ sở khám bệnh, chữa bệnh ghi nhận nội dung trên
+X Biên bản quyết toán, ký số gửi cơ quan bảo hiểm xã hội. Cơ quan bảo hiểm xã hội
+
+ậ ký số Biên bản quyết toán, gửi cơ sở khám bệnh, chữa bệnh trong thời hạn 01 ngày
+
+¿ làm việc kể từ ngày nhận được Biên bản quyết toán từ cơ sở khám bệnh, chữa bệnh.
+
+4. Cơ sở khám bệnh, chữa bệnh có số chỉ khám bệnh, chữa bệnh bảo hiểm y
+tế thực tế phát sinh trong năm tài chính vượt số dự kiến chi khám bệnh, chữa bệnh
+bảo hiểm y tế đã được cơ quan bảo hiểm xã hội thông báo (bao gồm số thông báo
+đầu năm và điều chỉnh trong năm) gửi văn bản thuyết minh các nguyên nhân tác
+động đến số chỉ vượt dự kiến chi khám bệnh, chữa bệnh bảo hiểm y tế theo quy
+định tại khoản 3 Điều 65 Nghị định số 188/2025/NĐ-CP và hướng dẫn của Bộ Y
+tế theo quy định tại điểm h khoản 1 Điều 71 Nghị định số 188/2025/NĐ-CP.
+
+5. Chậm nhất ngày 31 tháng 5 hằng năm, Bảo hiểm xã hội tỉnh, thành phố
+trực thuộc Trung ương báo cáo số chi vượt dự kiến chi khám bệnh, chữa bệnh bảo
+hiểm y tế đã rà soát theo quy định tại điểm a và điểm b khoản 3 Điều 65 Nghị
+định số 188/2025/NĐ-CP và hướng dẫn của Bộ Y tế theo quy định tại điểm h
+khoản 1 Điều 71 Nghị định số 188/2025/NĐ-CP gửi Bảo hiểm xã hội Việt Nam
+để tông hợp, báo cáo theo quy định.
+
+6. Trường hợp số chỉ khám bệnh, chữa bệnh bảo hiểm y tế được quyết toán
+trong năm có thay đôi, chênh lệch với các hóa đơn đã xuất; cơ sở khám bệnh, chữa
+13
+bệnh lập hóa đơn điện tử mới đối với số chênh lệch theo quy định tại Điều 19
+Nghị định số 123/2020/NĐ-CP ngày 19 tháng 10 năm 2020 của Chính phủ quy
+định về hóa đơn, chứng từ được sửa đồi, bổ sung bởi khoản 13 Điều I Nghị định
+số 70/2025/NĐ-CP ngày 20 tháng 3 năm 2025.
+
+Điều 15. Thanh toán chỉ phí khám bệnh, chữa bệnh bảo hiểm y tế nó
+
+1. Trong thời hạn 03 ngày làm việc kể từ ngày nhận được Biên bản quyết
+toán đã ký và hóa đơn điện tử của cơ sở khám bệnh, chữa bệnh, cơ quan bảo hiểm
+xã hội hoàn thành việc thanh toán với cơ sở khám bệnh, chữa bệnh.
+
+2. Trường hợp cơ sở khám bệnh, chữa bệnh có số chỉ khám bệnh, chữa bệnh _
+bảo hiểm V tế vượt dự kiến chi khám bệnh, chữa bệnh bảo hiểm V tế và dự toán
+chi khám bệnh, chữa bệnh bảo hiểm V tế quy định tạt khoản Ï Điều 14 Thông tư
+này, cơ quan bảo hiểm xã hội thực hiện thanh toán phần kinh phí còn lại sau khi
+được Thủ tướng Chính phủ phê duyệt theo quy định tại điểm b khoản 4 Điều 65
+Nghị định số 188/2025/NĐ-CP và quyết toán vào kỳ quyết toán gần nhất.
+
+. 3. Cơ sở khám bệnh, chữa bệnh được cấp có thầm quyên thông báo bằng
+: văn bản kết quả giải quyết vướng mắc quy định tại khoản 2 Điều 12 Thông tư nảy,
+; cơ quan bảo hiểm xã hội thực hiện thanh toán số chỉ khám bệnh, chữa bệnh được
+cấp thâm quyền phê duyệt vào kỳ quyết toán gần nhất.
+: ˆ...4, Trường hợp cơ sở khám bệnh, chữa bệnh bị đình chỉ hoạt động một phần
+` hoặc toàn bộ theo thông báo của cơ quan có thầm quyền theo quy định tại khoản
+D 2 Điều 31 Nghị định số 188/2025/NĐ-CP, các chỉ phí khám bệnh, chữa bệnh đã
+đề nghị thanh toán không đúng quy định tại khoản 1 Điều 51 hoặc khoản I Điều
+52 Nghị định số 188/2025/NĐ-CP phát sinh kê từ thời điểm phần điều kiện hoạt
+động không bảo đảm đến khi có quyết định của cơ quan có thầm quyền cho phép
+hoạt động trở lại không được thanh toán hoặc phải hoàn trả quỹ bảo hiểm y tế.
+.... 5. Trường hợp cơ quan có thẩm quyền kết luận cơ sở khám bệnh, chữa bệnh
+để xảy ra hành vi vi phạm pháp luật, gian lận, trục lợi quỹ bảo hiểm y tẾ, cơ SỞ
+khám bệnh, chữa bệnh có trách nhiệm hoàn trả quỹ bảo hiểm y tế các chi phí khám
+bệnh, chữa bệnh bảo hiểm y tế do người thực hiện hành vi đó chỉ định hoặc thực
+hiện theo quy định tại Điều 52 Nghị định số 188/2025/NĐ-CP.
+. 6, Trường hợp thanh lý hợp đồng khám bệnh, chữa bệnh bảo hiểm y tế quy
+định tại Điều 33 Nghị định số 188/2025/NĐ-CP, hai bên thực hiện trình tự, thủ
+tục quyết toán các khoản chi khám bệnh, chữa bệnh theo quy định tại Điều 14
+Thông tư này; cơ quan bảo hiểm xã hội thực hiện thu hồi các khoản tiền liên quan
+và thanh toán các khoản chi được quyết toán theo quy định.
+| a1 _:«" TS TL. nNNNNNNWNWNMNMMN w
+14
+| —_ ChươngIV _ _
+——-_ TÓ CHỨC THỰC HIỆN
+Điều 16. Trách nhiệm thi hành
+1. Bảo hiểm xã hội Việt Nam _
+a) Chỉ đạo, kiểm tra, hướng dẫn việc thực hiện Thông tư này;
+b) Ban hành tài liệu hướng dẫn kỹ thuật việc gửi, nhận tài liệu, dữ liệu điện
+tử trên Công tiếp nhận dữ liệu;
+c) Ban hành các tiêu chí, tiêu chuẩn áp dụng trên Hệ thống thông tin giám
+định bảo hiểm y tế để xử lý dữ liệu đẻ nghị thanh toán chi phí khám bệnh, chữa
+bệnh bảo hiểm y tế quy định tại khoản I Điều 10 Thông tư này và tiêu chí để phân
+loại mức độ cảnh báo quy định tại khoản 2 Điều 13 Thông tư này.
+2. Bảo hiểm xã hội tỉnh, thành phô trực thuộc Trung ương, Bảo hiểm xã hội
+cơ sở có trách nhiệm tô chức, triển khai thực hiện các quy định tại Thông tư này.
+3. Cơ sở khám bệnh, chữa bệnh
+: š  a) Tuân thủ các quy định về khám bệnh, chữa bệnh và bảo hiểm y tế; các
+: điều kiện để thực hiện hợp đồng và chất lượng khám bệnh, chữa bệnh bảo hiểm y
+tế; chịu trách nhiệm trước pháp luật nêu để xảy ra gian lận, lạm dụng, trục lợi quỹ
+bảo hiểm y tế hoặc đề nghị thanh toán chi phí khám bệnh, chữa bệnh bảo hiểm y
+: tế,sai quy định; :
+: x. b) Chịu trách nhiệm quản lý, sử dụng tài khoản quản trị, phân quyền các tài khoản
+glao dịch đã tạo lập đúng mục đích, không sử dụng chung tài khoản; đảm bảo an toàn
+thông tin, bảo vệ thông tin cá nhân của người bệnh theo quy định của pháp luật.
+4. Bảo hiểm xã hội Quân đội được áp dụng quy định tại Thông tư này để tô
+chức thực hiện giám định chi phí khám bệnh, chữa bệnh bảo hiểm V tế và thanh
+toán, quyết toán với các cơ sở khám bệnh, chữa bệnh ký hợp đồng khám bệnh,
+chữa bệnh bảo hiểm y tế với Bảo hiểm xã hội Quân đội.
+Điều 17. Hiệu lực thi hành
+1. Thông tư này có hiệu lực thi hành kể từ ngày ký. Các biểu mẫu quy định |
+tại điểm b khoản 1 Điều 5, khoản 2 và khoản 3 Điều 6, điểm b khoản 3 Điều 10
+Thông tư này, các danh mục quy định tại Điều 7 và Điều § Thông tư này thực
+hiện từ ngày 01 tháng 4 năm 2026.
+2. Cơ sở khám bệnh, chữa bệnh và cơ quan bảo hiểm xã hội được tiếp tục |
+áp dụng Bảng tổng hợp chỉ phí khám bệnh, chữa bệnh của người tham gia bảo
+hiểm y tế, Bảng tổng hợp chỉ phí khám bệnh, chữa bệnh đưa vào quyết toán và
+Biên bản thanh, quyết toán chỉ phí khám chữa bệnh bảo hiểm y tế đã được cấp
+1§S
+thâm quyền ban hành để quyết toán chỉ phí khám bệnh, chữa bệnh bảo hiểm y tế
+của quý l năm 2026.
+
+3. Khi các văn bản quy phạm pháp luật viện dẫn tại Thông tư này được sửa
+đôi, bổ sung hoặc thay thế thì áp dụng theo các văn bản sửa đổi, bổ sung hoặc
+thay thế đó.
+
+4. Trường hợp phát sinh vướng mắc, đề nghị phần ánh kịp thời về Bộ Tài
+chính để xem xét, hướng dẫn giải quyét./.
+
+Nơi nhận: KT. BỘ TRƯỞNG
+- Thủ tướng, các Phó Thủ tướng Chính phủ; HỨ TRƯỞNG
+- Các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ; ưnNnSœ=
+
+- Hội đồng Dân tộc của Quốc hội; “` ì
+
+- Ủy ban Văn hóa và Xã hội của Quốc hội; Ẫ /⁄. ra»
+
+- Kiểm toán Nhà nước; ¡ lim 74 Gà)=V ,
+
+- HĐND, UBND các tỉnh, thành phố trực thuộc Trung ưởng;. vi ⁄2 `”
+
+- Cục Kiểm tra văn bản và Quản lý XLVPHC (Bộ Tư phấp IÀN. lu v77
+
+- Sở Y tế các tỉnh, thành phó trực thuộc Trung ương; ` *e© ý (j
+
+- BHXH các tỉnh, thành phó trực thuộc Trung ương; ì Â.
+
+- Cơ sở khám bệnh, chữa bệnh bảo hiểm y tế; Lê Tấn Cân
+
+- Công báo, Công Thông tin điện tử Chính phủ; `
+
+- Cơ sở đữ liệu quốc gia về pháp luật;
+
+- Các đơn vị thuộc Bộ Tài chính;
+
+- Công Thông tin điện tử Bộ Tài chính;
+
+- Lưu: VT, BHXH (50 bản) 2
+|
+|
+¬
+Phụ lục I |
+BIẾU MẪU
+(Kèm theo Thông tư số 12/2026/TT-BTC ngày 10 tháng 02 năm 2026 của Bộ trưởng Bộ Tài chính)
+Mẫu số 01/BH
+TÊN ĐƠN VỊ: .............. CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+MÃ ĐƠN VỊ: ............... Độc lập - Tự do - Hạnh phúc
+c S BẰNG TỎNG HỢP ĐẺ NGHỊ THANH TOÁN CHI PHÍ KHÁM BỆNH, CHỮA BỆNH BẢO HIÊỄM Y TẾ
+Tháng... quý ... năm.........
+h Đơn vị: đồng `
+Mã Ngà Số | Tổ | hỉ —^ T7. Chỉ phí
+Sr | Hgwyện | MP |Gối| h5 | mg | vo | Y9 | VA | ngy | Mâm | bệnh | ĐỀNỂH Ï ngại | đước | „quwihemh
+nh | [liên |ehnh | viên | mg | Yên Í mạc | chức bệnh | báo Mệm | Mếmytẻ | Bứh | NỘG | Aá
+vẻ VU | tam | ng
+toán
+[¬cơsoxmwsancmastna 7 | [| TT | | | |
+L + [xhAvbt,chữAhpNHNoOATRD 7p [Tp Tp]
+[im Ð | | |} | | | |} |} |} | |} |} | |
+BE. HA HHA HN aNA ăn ă a aa<
+Cà | | [ | L | | | | | | | | — —-|
+_m|mtwuamaneoam — — —— [Ƒ | | | | | | —]
+Cỉ |Mømzmrel | | | | | | | | |} |} |} |} | ——
+L? JMmzmm mm] | | | | TL 1 | | |. | |} |} | — -|
++ T1 | TL |  [ L |} | | | | | | ——
+[misuxuaxsovr — —— ] | | | | TL |
+Ạ
+. | 2 s
+R - Ngà : S T chả ỉ Ắ
+„ NHn |0 mm | nh | vợ | v9 | MS | my | kiếm | bòh | ĐỀnh [Nụ | #ược | xem
+sinh | tính hiểm | chính viện nội viện điều trị bệnh, chữa bệnh 417 báo, bệnh viện trợ, “ty trả
+vtế trú thực tế | chữa bệnh | bảo hiểm hiểm y tế cùng tài trợ '
+ytê TH — | chítrả
+lo |Mgmưm cố Cl TT jT | | | | | | |} | | | | —
+-1†#“““——LE—E————+k+——————¬
+lộ [| L | | | |} |} | |} | TL |
+[IV |ĐIỂUTRỊNOITR |; p Ðp p T J | |
+1 |Mø#rmp | | | | |} |} | | |} |} | | |} | l1.
+C†#z““=——E——+———L———-—_—
+Bộ  J | L | TL | | | | mua aa
+»cøsởmausen.nanan.. — — —— Ƒ | [| | | |
+[+ [xmáwwiwn.cufAspMNeoMtRU — —————Ƒ Ƒ —— | | | | [|
+mẽ | | LTƑ TT ——Ƒ——
+z|xsmm| | | | | | | | | | | |1 1 | c7
+| cẽộ J | | Ì |} |} |} | TL | | | | | |
+LÔ | Tổgemg@+s.. kẽ | | | | |] | | |} | | — —-|
+Ngày ....(háng..... năm ....
+NGƯỜI LẬP BIÊU KẾ TOÁN TRƯỞNG THỦ TRƯỞNG ĐƠN VỊ
+(Ký, họ tên) (Ký, họ tên) (Ký, họ tên, đóng dấu)
+Ghi chú: (*) ghỉ lần lượt cơ sở khám bệnh, chữa bệnh ký hợp đồng và các cơ sở khám bệnh, chữa bệnh trực thuộc trong hợp đồng.
+L Ế
+3
+HƯỚNG DẪN LẬP MẪU SÓ 01/BH
+Bảng tổng hợp đề nghị thanh toán chỉ phí khám bệnh, chữa bệnh bảo hiểm y tế
+
+1. Mục đích
+
+Tổng hợp chỉ phí khám bệnh, chữa bệnh của người bệnh bảo hiểm y tế
+hằng tháng.
+
+2. Trách nhiệm lập
+
+Đơn vị trực tiếp ký hợp đồng khám bệnh, chữa bệnh bảo hiểm y tế tạo lập
+đữ liệu tổng hợp chi phí khám bệnh, chữa bệnh gửi cơ quan bảo hiểm xã hội;
+Bảng tổng hợp được hiền thị trên Công tiếp nhận dữ liệu theo Mẫu số 01/BH.
+
+3. Thời gian lập: hăng tháng.
+
+4. Hướng dẫn lập
+
+Chi phí khám bệnh, chữa bệnh tổng hợp từ Bảng kê chỉ tiết được tạo lập
+theo định dạng dữ liệu XML (eXtensible Markup Language), sử dụng bộ mã
+phông chữ theo tiêu chuẩn Unicode 8-bit (UTF-8), hiển thị thông tin theo Mẫu
+số 01/BH như sau:
+
+a) Phần thông tin chung
+
+- Góc trên, bên trái của danh sách ghi rõ tên và mã đơn vị trực tiếp ký hợp
+đồng với cơ quan bảo hiểm xã hội.
+- Có đầy đủ chữ ký của người lập, kế toán trưởng và thủ trưởng cơ sở khám
+bệnh, chữa bệnh trực tiếp ký hợp đồng.
+
+b) Chỉ tiêu theo hàng: 04 hình thức khám bệnh, chữa bệnh tương ứng với
+mã loại khám bệnh, chữa bệnh (MA_LOAI KCB) quy định tại Phụ lục l ban
+hành kèm theo Quyết định số 824/QĐÐ-BYT ngày 15/02/2023 của Bộ trưởng Bộ
+Y tế ban hành bổ sung các danh mục mã dùng chung áp dụng trong quản lý và
+giảm định, thanh toán chi phí khám bệnh, chữa bệnh bảo hiểm Vy tế.
+
+Phần A, B, C... ghi trong trường hợp có nhiều cơ sở khám bệnh, chữa bệnh
+trong cùng một hợp đồng khám bệnh, chữa bệnh bảo hiểm y tế, trong đó Phần A
+tổng hợp chỉ phí khám bệnh, chữa bệnh của cơ sở khám bệnh, chữa bệnh ký hợp
+đồng, các Phần tiếp theo tổng hợp chỉ phí khám bệnh, chữa bệnh của các cơ sở
+khám bệnh, chữa bệnh trực thuộc.
+
+Mục I. Khám bệnh, chữa bệnh ngoại trú: các MA_LOAI_KCB là 01, 06 và 07;
+
+Mục II. Điều trị ngoại trú: các MA_LOẠI_ KCB là 02, 05 và 08;
+
+Mục II. Điều trị ban ngày: các MA_LOẠI_KCB là 04 và 09;
+
+Mục IV. Điều trị nội trú: MA_LOẠI_KCB là 03.
+
+c) Chỉ tiêu theo cột: ghi theo hướng dẫn tại Bảng 1, Bảng 2 và Bảng 3
+Quyết định số 3176/QĐ-BYT ngày 29/10/2024 của Bộ Y tế về việc sửa đôi, bô
+sung Quyết định số 4750/QĐ-BYT ngày 29/12/2023 của Bộ trưởng Bộ Y tế sửa
+
+LỚN
+4
+đổi, bỗ sung Quyết định số 130/QĐ-BYT ngày 18/01/2023 quy định chuẩn và
+định dạng dữ liệu đầu ra phục vụ việc quản lý, giám định, thanh toán chi phí
+khám bệnh, chữa bệnh vả giải quyết các vấn đề liên quan. _
+- Cột A, B, C, D, E, G, H, I, K gồm: Số thứ tự từ I đến hết trong từng Mục,
+họ và tên (HO_ TEN), ngày sinh (NGAY_SINH), giới tính (GIOI_ TINH), mã thẻ
+BHYT (MA THE._ BHYT), mã bệnh chính MA_BENH_ CHINH), ngày vảo viện
+(NGAY VAO), ngày vào nội trú (NGAY VAO NOI TRU), ngày ra viện
+(NGAY_RA).
+- Cột 1: Số ngày điều trị thực tế tại chỉ tiêu số 39 (SO NGAY _ DTRDBảng  -
+1 Quyết định số 3176/QĐÐ-BYT.
+- Cột 2: Tổng số tiền chi khám bệnh, chữa bệnh trong lần khám bệnh hoặc
+trong đợt điều trị của người bệnh tại chỉ tiêu số 47 (T_TONGCHI_BV) Bảng l
+Quyết định số 3176/QĐ-BYT. Số tiền tại cột 2 bằng tổng số tiền tại các cột 3, 6 và 7.
++ Cột 3: Tổng chỉ phí khám bệnh, chữa bệnh bảo hiểm y tế cho người bệnh
+tại chỉ tiêu số 48 (T_TONGCHI_BH) Bảng 1 Quyết định số 3176/QĐ-BYT. Số
+tiền tại cột 3 bằng tổng số tiền từ cột 4 đến cột 5.
+- + Cột 4: Số tiền đề nghị quỹ bảo hiểm y tế thanh toán tại chỉ tiêu số 5l
+(T_BHTT) Bảng I Quyết định số 3176/QĐ-BYT.
++ Cột 5: Số tiền đo người bệnh cùng chỉ trả tại chỉ tiêu số 50 (T_BNCCT)
+Bảng 1 Quyết định số 3176/QĐÐ-BYT.
+; — + Cột 6: Số tiền đã chỉ trả từ các nguôn tài trợ, viện trợ tại chỉ tiêu số 52
+(T_NGUONKHAC) Bảng 1 Quyết định số 3176/QĐ-BYT.
+.__* Cột 7: Số tiền người bệnh tự trả như phần chênh lệch giá dịch vụ khám
+bệnh, chữa bệnh theo yêu cầu và giá dịch vụ khám bệnh, chữa bệnh bảo hiểm Y
+tế; chỉ phí thuốc, thiết bị y tế, dịch vụ khám bệnh, chữa bệnh ngoải danh mục bảo
+hiểm y tế hoặc có quy định tỷ lệ thanh toán tại chỉ tiêu số 49 (T_BNTT) Bảng 1
+Quyết định số 3176/QĐ-BYT.
+.đ) Số tiền trên biểu hiển thị đến đơn vị đồng.
+#
+| - b)
+'
+Mẫu số 02/BH
+TÊN ĐƠN VỊ: ............... CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+MA ĐƠN VỊ:................ Độc lập - Tự do - Hạnh phúc
+BẢO CÁO QUYẾT TOÁN CHI PHÍ KHÁM BỆNH, CHỮA BỆNH BẢO HIẾM Y TẺ _
+Đơn vị: đồng
+ngan Số | Tổngchikhám | Chỉphíkhám bệnh [On Nguy | Người | Chỉ phíđược Í Chị nhí người |
+STT Chỉ tiêu lượt bệnh, chữa bệnh chữa _“ hiệềm _ tài bệnh tự trả
+Ÿ thanhtoán |  chỉtrả ỹ
+
+(2) = +6+7) @) = (4+5)
+_A | CƠSỞ KHÁM BỆNH, CHỮA BỆNH... | | | 771 7 1L |} |}
+| 1 | Khám bệnh chữa bệnh ngạipu | — |} | 7] 77 |} |} |}
+mxzx 7 ra. na AAÁAA Sa  gAaa  g gã äš n. .7ẽ›.‹—~A
+Ea a maa na ga ga aaãk.  .aAaaa aãaaaganäaaaăaa
+L4 |[Điumn@im [Tp Tp Tp J J7 1 — |
+_B | CƠSỞKHÁM BỆNH,CHỮA BỆNH... | | |1 7 |} 7 |} | |]
+1E. HN ANH aãaaaA aa ăãaaaagaa na a ga ãaa sa na ăaăăãaaaa
+
+Chỉ phí khám bệnh, chữa bệnh bảo hiêm y tế đề nghị quỹ bảo hiểm y tế thanh toán:........:............................đồng (viết bằng chữ: .......)
+
+Ngày ....thẳng..... năm...
+NGƯỜI LẬP BIÊU KẾ TOÁN TRƯỞNG THỦ TRƯỞNG ĐƠN VỊ
+(Ký, họ tên) (Ký, họ tên) (Ký, họ tên, đóng dấu)
+Ghi chú: (*) ghi lần lượt cơ sở khám bệnh, chữa bệnh ký hợp đồng và các cơ sở khám bệnh, chữa bệnh trực thuộc trong hợp đồng
+6
+HƯỚNG DẪN LẬP MẪU SÓ 02/BH
+Báo cáo quyết toán chỉ phí khám bệnh, chữa bệnh bảo hiểm y tế
+1. Mục đích: Tổng hợp chỉ phí khám bệnh, chữa bệnh của người tham gia
+bảo hiểm y tế quý trước đẻ nghị cơ quan bảo hiểm xã hội thanh toán. .
+2. Trách nhiệm lập
+Đơn vị trực tiếp ký hợp đồng khám bệnh, chữa bệnh bảo hiểm y tế.
+3. Thời gian lập: hằng quý.
+4. Phương pháp lập |
+Mẫu số 02/BH được tổng hợp từ Mẫu số 01/BH các tháng trong quý.
+a) Phần thông tin chung
+- Góc trên, bên trái danh sách ghi rõ tên và mã đơn vị trực tiếp ký hợp đồng
+với cơ quan bảo hiểm xã hội.
+- Có đầy đủ chữ ký của người lập, kế toán trưởng và thủ trưởng đơn vị trực
+tiếp ký hợp đồng.
+
+b) Chỉ tiêu theo hàng: 04 hình thức khám bệnh, chữa bệnh tương ứng với
+mã loại khám bệnh, chữa bệnh (MA_LOAI_KCB) quy định tại Phụ lục l ban
+hành kẻm theo Quyết định số 824/QĐ-BYT.
+
+Phần A, B, C... ghi trong trường hợp có nhiều cơ sở khám bệnh, chữa bệnh
+trong cùng một hợp đồng khám bệnh chữa bệnh bảo hiểm Vy tế, trong đó Phần A
+tông hợp chi phí khám bệnh, chữa bệnh của cơ sở khám bệnh, chữa bệnh ký hợp
+đồng, các Phần tiếp theo tông hợp chỉ phí khám bệnh, chữa bệnh của các cơ sở
+khám bệnh, chữa bệnh trực thuộc.
+
+Mục 1. Khám bệnh, chữa bệnh ngoại trú: các MA_ LOẠI KCB là 01, 06 và 07;
+
+Mục 2. Điều trị ngoại trú: các MA_LOAI_ KCB là 02, 05 và 08;
+
+Mục 3. Điều trị ban ngày: các MA_LOẠI_ KCB là 04 và 09;
+
+Mục 4. Điều trị nội trú: MA_LOAI_KCB là 03.
+
+c) Chỉ tiêu theo cột: Ghi tương ứng với chỉ tiêu hàng
+
+- Cột I: Tổng số lượt khám bệnh, chữa bệnh.
+
+- Cột 2: Tổng chỉ khám bệnh, chữa bệnh.
+
+Số tiền tại cột 2 bằng tổng số tiên từ cột 4 đến 7.
+
++ Cột 3: Tổng chỉ phí trong phạm vi hưởng bảo hiểm y tế.
+
+Số tiền tại cột 3 bằng tổng số tiền từ cột 4 đến cột 5.
+
++ Cột 4: Chỉ phí khám bệnh, chữa bệnh đề nghị quỹ bảo hiểm y tế thanh toán.
+
++ Cột 5: Ch¡ phí khám bệnh, chữa bệnh bảo hiểm y tế người bệnh cùng chỉ trả.
+
++ Cột 6: Chỉ phí khám bệnh, chữa bệnh được chỉ trả từ các nguồn tài trợ, viện trợ.
+
++ Cột 7: Chi phí người bệnh tự trả: Ghi nhận số tiền người bệnh tự trả như
+phần chênh lệch giá dịch vụ khám bệnh, chữa bệnh theo yêu cầu và giá dịch vụ
+khám bệnh, chữa bệnh bảo hiểm y tế; chi phí thuốc, thiết bị y tế, dịch vụ khám _
+bệnh, chữa bệnh ngoài danh mục bảo hiểm y tế hoặc có quy định tỷ lệ thanh toán.
+
+đ) Số tiền trên biểu được làm tròn đến đơn vị đồng.
+
+⁄
+: ¬ 7 : :
+Mẫu số 03/BH
+| CỌNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc
+|
+BIÊN BẢN
+GIÁM ĐỊNH CHI PHÍ KHÁM BỆNH, CHỮA BỆNH BẢO HIẾM Y TẾ
+Quý ..... năm ...
+Tại ... (tên cơ sở khám bệnh, chữa bệnh)...
+Số:...........BB-BHXH
+Căn cứ Luật Bảo hiểm y tế số 25/2008/QH12 được sửa đối, bồ sung bỏi
+Luật số 46/2014/QH13 và Luật số 51/2024/QH15;
+Căn cứ Nghị định số 188/2025/NĐ-CP ngày 01 tháng 7 năm 2025 của Chính
+phủ quy định chỉ tiết và hướng dẫn thi hành một số điều của Luật Bảo hiểm y tế,
+Căn cứ Thông tư số 12/2026/TT-BTC ngày 10 tháng 02 năm 2026 của Bộ
+trưởng Bộ Tài chính quy định trình tự, thủ tục giảm định chỉ phí khám bệnh, chữa
+K - bệnh bảo hiểm y tế, biểu mẫu tổng hợp thanh toán, quyết toán và biện pháp thi
+hành Nghị định số 188/2025/NĐ-CP ngày 01 tháng 7 năm 2025 của Chỉnh phú
+quy định chỉ tiết và hướng dẫn thi hành một số điều của Luật Bảo hiểm y tế;
+ì Căn cứ Hợp đồng khám bệnh, chữa bệnh bảo hiểm y tế năm ... số
+. ..4HĐKCB-BHYT ngày ... tháng ... năm... và văn bản thông báo số .../TB-BHXH
+` ngày ... tháng ... năm .... của Bảo hiểm xã hội... về việc thực hiện giám định chỉ
+_ phí khám bệnh, chữa bệnh bảo hiểm y tế thẳng/quý .... năm ...,
+Chúng tôi gôm:
+Bên A (tên cơ quan bảo hiểm xã hội), .............................-- 5.556 csecrkcELeirkeerkerrrerred
+Ninh ẽ . . ......... ...a........
+Ni: . l5...
+Bên B (tên cơ sở khám bệnh, chữa bệnh). .................................. --- 5c cccssecerree
+ng nh. ..........^..........
+Lập Biên bản giám định chỉ phí khám bệnh, chữa bệnh bảo hiểm y tế quý _
+... Iăm .... như sau:
+I. Hỗ sơ bên B đề nghị thanh toán
+1. Hồ sơ đã tiếp nhận tại Cổng tiếp nhận dữ liệu: ...................... '
+Số tiên đề nghị thanh toán bảo hiểm y tế:............. _
+Trong đó, hồ sơ bên B đã điều chỉnh:............, '
+-_ Số tiên đề nghị thanh toán bảo hiểm y tế sau điều chỉnh: ............ _
+2. Hồ sơ Cổng tiếp nhận dữ liệu không tiếp nhận: ......... |
+Số tiền để nghị thanh toán bảo hiểm y tế:............ _
+| £Z
+: |
+H. Nội dung đã thục hiện
+1. Các thay đôi trong thời gian thực hiện hợp đồng
+Ghi các thay đổi theo các văn bản thông báo của mỗi bên trong kỳ quyết
+toán và điêu kiện thực tế tại cơ sở khám bệnh, chữa bệnh (như thay đối danh mục,
+phạm vì hoạt động chuyên môn, quy mô giường bệnh tại các khoa, phòng...).
+2. Nội dung và kết quả giám định chỉ phí khám bệnh, chữa bệnh bảo hiểm y tế
+a) Cơ sở khám bệnh, chữa bệnh:
+Ghỉ các nội dung và kết quả cơ sở khám bệnh, chữa bệnh đã rà soát theo
+thông bảo của cơ quan bảo hiểm xã hội, chỉ phí đê nghị thanh toán sau rà soát và
+căn cứ pháp lý, lý do đề nghị thanh toán; chỉ phí không đề nghị thanh toán sau rà
+soát; chỉ phí khám bệnh, chữa bệnh bảo hiểm y tẾ chưa thống nhất với cơ quan bảo
+hiểm xã hội, kiến nghị cấp cơ quan có thẩm quyên xem xét, giải quyết theo quy định
+: của pháp luật và nêu rõ căn cứ, lý đo.
+b) Cơ quan bảo hiểm xã hội:
+Chỉ rõ nội dụng và kết quả giám định chỉ phí khám bệnh, chữa bệnh bảo
+-+ + hiểm y tế bằng các phương thức tự động và chủ động; số hồ sơ, số tiền từ chối
+thanh toán và căn cứ, lý do từ chối (lập bảng kê chỉ tiết nội dụng, chỉ phí từ chối
+thanh toán); chỉ phí khám bệnh, chữa bệnh bảo hiểm „y tế cơ sở khám bệnh, chữa
+bệnh chua thống nhất với cơ quan bảo hiểm xã hội, kiến nghị cơ quan có thẩm
+quyên xem xét, giải quyết theo quy định của pháp luật và có đây đủ căn cứ, lý do.
+3. Rà soát chi phí khám bệnh, chữa bệnh bảo hiểm y tế tăng cao
+a) Nội dung cơ quan bảo hiểm xã hội đã thông báo
+Ghi đây đủ các nội dung cơ quan bảo hiểm xã hội đã cảnh báo trong kỳ
+b) Giải pháp của cơ sở khám bệnh, chữa bệnh
+Ghỉ rõ các nguyên nhân, giải pháp bên B đã thực hiện, kết quả thực hiện
+(như: tỷ lệ tăng chỉ bình quân so với thời điểm cảnh báo, số tiên đã giảm)
+c) Kết quả rà soát
+. ..
+9
+Ghỉ kết quả rà soát của cơ quan bảo hiểm xã hội đối với các nguyên nhân
+khách quan, chủ quan, giải pháp cơ sở khám bệnh, chữa bệnh đã xác định
+4. Hồ sơ, tài liệu, đữ liệu kèm theo Biên bản giám định ¬
+kiệt kê các Biên bản làm việc giữa thành viên của cơ quan bảo hiểm xã hội
+và đại điện đơn vị, khoa, phòng của cơ sở khám bệnh, chữa bệnh (ghi rõ số biên
+bản, ngày, tháng, năm lập biên bản) và các hồ sơ, tài liệu kèm theo trong quá
+trình thực hiện; file dữ liệu đã cung cấp trực tiếp cho cơ sở khám bệnh, chữa
+bệnh (nếu có) gôm tên jìle, hình thức cung cấp, ngày cung cấp, thông tin người
+gửi và người nhận.
+5. Ý kiến của cơ quan bảo hiểm xã hội
+6. Ý kiến của cơ sở khám bệnh, chữa bệnh
+_ Biên bản được lập thành 02 bản, có nội dung và giá trị pháp lý như nhau,
+mỗi bên giữ 01 bản./.
+...„ ngày ... thẳng ... HĂm.... ....„ Hgày ... thẳng ... Hnăm....
+- „ĐẠI DIỆN - ĐẠI DIỆN -
+CƠ SƠ KHAM BỆNH, CHỮA BỆNH CƠ QUAN BẢO HIỄM XÃ HỘI
+(Ký, họ tên, đóng dâu) (Kỹ, họ tên, đóng dâu)
+— 10
+Mẫu số 04/BH
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc
+BIÊN BẢN LÀM VIỆC
+Số: ....../BB
+Hôm nay, hồi... giờ.... phút ngày ...../....,......, ẲẠÏF,........... ác set cghgrrreerirrree
+Chúng tôi gồm:
+Cơ quan bảo hiểm xã hội: .............................-.. - (5Ì St HH 1211111112... 11e 0,
+- Ông (Bà) .....................................ccceeeeeeoooo CHỨC VỤ Q.12 ereerrerrrercee
+Cơ sở khám bệnh, chữa bệnh (đơn vị/ khoa/ phòng):..................................... .<c<<e<c-e«
+- Ông (Bà) ................................... co CHỨC VỤT Q.2. vckirierrrrree
+xi: 8n o4... .3`...........
+; Găn cứ Thông báo số.... ngày ../.../.... của Bảo hiểm xã hội ......... về việc giám
+định chỉ phí khám bệnh, chữa bệnh bảo hiểm y tế tháng/quý:... năm ......, hai bên
+lập biên bản ghi nhận nội dung, kết quả làm việc như sau:
+1. Nội dung, kết quả làm việc
+: Ghi đây đủ nội dung làm việc, ý kiến của các thành viên tham dự; xác định cụ thể
+chỉ phí đề nghị quỹ bảo hiểm y tế thanh toán; chỉ phí không đủ điều kiện đề nghị
+quỹ bảo hiểm y tế thanh toán và căn cứ, lý do; chỉ phí cơ sở khám bệnh, chữa
+bệnh đề nghị cấp có thẩm quyên xem xét giải quyết và căn cứ, lý đo.
+2. Hồ sơ, tài liệu lên quan -:
+Liệt kê các hồ sơ, tài liệu kèm theo trong quá trình thực hiện; file dữ liệu đã cung
+cấp trực tiếp cho cơ sở khám bệnh, chữa bệnh (nếu có) gâm tên file, hình thức
+cung cấp, ngày cung cấp, thông tin người gửi và người nhận.
+Buổi làm việc kết thúc vào hồi... giờ ... phút ngày ................. '
+Biên bản được lập thành 02 bản có nội dung và giá trị pháp lý như nhau, mỗi bên
+giữ 01 bản.
+CƠ QUAN BẢO HIẾM XÃ HỘI CƠ SỞ KHÁM BỆNH, CHỮA BỆNH
+(Ký, ghi rõ họ tên) (ĐƠN VỊ, KHOA, PHÒNG)
+(Ký, ghi rõ họ tên)
+ớ
+|
+|
+|
+|
+: = '
+Mẫu số 05/BH
+BẢO HIỆM XÃ HỘI VIỆT NAM CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+BẢO HIẾM XÃ HỘI.................. Độc lập — Tự do - Hạnh phúc
+THÔNG BÁO KÉT QUẢ GIÁM ĐỊNH CHI PHÍ KHÁM BỆNH, CHỮA BỆNH BẢO HIẾM Y TÉ
+Quý ......... năm......
+. 50902 000Ẽ0Ẽ07857 ae .............1‹.°2^- e1
+- CƠ SỞ KHÁM BỆNH, CHỮA BỆNH .................Ÿ...............ẶẶẶcccccSSscsvvccccccvevce. MÃ ỔỢT  VẬT co TH HH nnn Hs nh key
+A. TỎNG HỢP THEO ĐẺ NGHỊ CỦA CƠ SỞ KHÁM BỆNH, CHỮA BỆNH
+: " Số lượt khám bệnh, Chỉ phí khám bệnh, Chi phí đề nghị quỹ
+s1 Chỉ tiêu chữa bệnh chữa bệnh bảo hiểm y tế | bảo hiểm y tế thanh toán
+_— T_ | Khám bệnh, chữa bệnh ngoại trú m_®—ằằốẰĂ-ĂẴẨẳẨẲẰẲẰ—
+max r EHBE an
+Điều trị ban ngày ¬.. HA AAA«saaad A4
+mã  Ÿä1EBĐ LH HH HE na
+L_ JCộn() 7 77 77 7 7 7 7 1E 7 1} |
+B. HỎ SƠ ĐIÊU CHỈNH CHI PHÍ SAU GIÁM ĐỊNH CHI PHÍ KHÁM BỆNH, CHỮA BỆNH BẢO HIẾM Y TẾ
+Mã thẻ ,Chỉ Phí  Í Chị phí tổng | Chỉ phí từ Chỉ phí Í Mạ liên kết
+STT Chỉ tiêu bảo hiểm | Ngày | Ngàyra | đênghị quỹ | “hy vào | chối quyết chưa Í  pạng kệ
+£ vào viện viện bảo hiểm y tế ợp quy Phương | Phương quyết
+ytÊ thanh toán quyết toán toán thức tự | thức chủ toán chỉ tiết
+động động
+(22=(-3-6) | @) =(4+5)
+| _1__ | Khám bệnh, chữa bệnh ngoại trú ma ma aãaga8gđ HH d AE nmđäxaA
+max TT TEELHINAaAaELH HaaEEHaana1a  aaä Na 8 .Xxaa Aa x4
+c— VD vụ. |
+Mã thẻ . ` à ; ễÖẳẳÖẳ | Chỉ phí tông | Chỉ phí từ Mã liên kết
+suya Nước N N đề ngh % : h _——
+sT Chỉ tiêu bảo Đâu vào viện viện ˆ bảo hiểm y tế hợp vào chối quyết Phương | Phương quyết Bằng kế
+ytẻ thanh toán quyề€t toán toán thức tự thức chủ toán chỉ tiết
+)ng Ông
+LH |Điuungạip | | 7 j | | | | — |
+LÍ |Ngynyãng — | |] | | | 7 | | | | — | — —|
+<7 7 1} TT | | | |} | | | | |
+LH |Điềutbannay | | | | ma ăaäa A4
+Lee me TT TT
+BEEEEEI.HNHNa xa a a NI an HH an na gang an an
+IV |Điutnộm | | | | | | |} |
+Cà | 1} |} |} 7 | 7 | |} | | |} — |
+_ |JCn@ | | |} |}. |}. |] } | |} |
+Chỉ phí tông hợp vào quyết toán (A + B):........................................ (đồng)
+CƠ SỞ KHÁM BỆNH, CHỮA BỆNH ................*................ẶẶẶcSĂScSĂcsssScccccececceeeece.. MÃ ƠI VỆ! cuc... nn HH HH nen
+A. TỎNG HỢP THEO ĐÈ NGHỊ CỦA CƠ SỞ KHÁM BỆNH, CHỮA BỆNH
+" Số lượt khám bệnh Chỉ phí khám bệnh Chỉ phí đề nghị quỹ
+SIT Chỉ tiêu chữa bệnh : chữa bệnh bảo hiểm y tế | bảo hiểm y tế thanh toán
+_I | Khám bệnh, chữa bệnh ngạii — jp—Jp pc |
+_H |ĐiềwingạU  —— | 77 1 7 1} |
+mHRE¬S..?'. 6 66A (o naAXAAaa ga ốc. nan
+IV |Điềumnộm |] 7 1}
+mẽ  . TH... HH. H1 HH HH  G ua.
+|
+_ | | | | | : #
+13 _
+B. HÒ SƠ ĐIỂU CHỈNH CHI PHÍ SAU GIÁM ĐỊNH CHỊ PHÍ KHÁM BỆNH, CHỮA BỆNH BẢO HIÈM Y TẾ
+' Mã thể | Nụ Chỉ phí để | chị phí tổng | Chỉ phí từ Chỉ phí | Mạ liên kết
+STT Chỉ tiêu bảo hiểm |  YEầy | Ngày ra | nghị quỹbảo| pvạo | chối quyết chưa | nàng kêchỉ
+ào viê iê tê : quyc Phươn Phươn ẳ AanE
+tế vào viện viện | hiêm y tế quất toá toá W0nHE lương quyềt tết
+M thanh toán | 3#Y#€#f94am | an thức tự | thức chủ | toán
+đông động
+2-3-6 | @) =(4+5)
+Khám bệnh, chữa bệnh ngoại trú ¬EHEHHaAAaagaaăa an an a.a nan
+_1. | Nguyễn Văn T T.EEARAIAEH  EEEaaanHaaanaaaagaanaa.xmaarna.an
+Điều trị ban ngày E———————————————
+IV |Đimmnộm [| | | | | |} —
+_— | Cộng(B 1a na ä Ta a aäãa ga ga. na a nã a  aäaac.aẽauan,
+Chi phí tổng hợp vào quyết toán (A + B):....................................... (đồng)
+Tổng chỉ phí tổng hợp vào quyết tOán:........................................ (đồng)
+Gii chú: (*) ghỉ lần lượt cơ sở khám bệnh, chữa bệnh trực tiếp ký hợp đồng và các cơ sở khảm bệnh, chữa bệnh trực thuộc trong trưởng hợp lý một hợp đồng.
+Ngày ....(háng..... năm ....
+NGƯỜI LẬP BIÊU TRƯỞNG PHÒNG CHẺ ĐỘ BHYT GIÁM ĐÓC
+(Kỹ, họ tên) (Ký, họ tên) (Ký, họ tên, đóng đấu)
+_ 14 |
+HƯỚNG DẪN LẬP MẪU SÓ 05/BH
+Thông báo kết quả giám định chỉ phí khám bệnh, chữa bệnh bảo hiểm y tế |
+1. Mục đích
+Thông báo kết quả giám định chỉ phí khám bệnh, chữa bệnh đề nghị thanh
+toán bảo hiểm y tế phát sinh tại các cơ sở khám bệnh, chữa bệnh có tên trong hợp
+đồng khám bệnh, chữa bệnh bảo hiểm y tế.
+2. Trách nhiệm lập
+í Cơ quan bảo hiểm xã hội lập, gửi cơ sở khám bệnh, chữa bệnh trực tiếp ký
+hợp đồng khám bệnh, chữa bệnh bảo hiểm y tế.
+3. Thời gian lập: hằng quý.
+4. Phương pháp lập
+a) Phần thông tin chung
+- Góc trên, bên trái của danh sách phi rõ tên cơ quan bảo hiểm xã hội.
+- Có đầy đủ chữ ký của người lập, trưởng phòng Chế độ bảo hiểm y tế và
+Giám đốc cơ quan bảo hiểm xã hội.
+b) Chỉ tiêu hàng
+Trường hợp có nhiều cơ sở khám bệnh, chữa bệnh trong cùng một hợp
+-_ đồng khám bệnh, chữa bệnh bảo hiểm y tế, phản ánh lần lượt số liệu của cơ sở
+khám bệnh, chữa bệnh ký hợp đồng và các cơ sở khám bệnh, chữa bệnh trực
+-_ thuộc. Số liệu của mỗi cơ sở khám bệnh, chữa bệnh gồm 02 phần:
+Phân A. Tổng hợp theo đề nghị của cơ sở khám bệnh, chữa bệnh
+Phản ánh chi phí khám bệnh, chữa bệnh bảo hiểm y tế phát sinh trong kỳ
+được cơ quan bảo hiểm xã hội tổng hợp vào quyết toán theo đúng số liệu cơ sở
+khám bệnh, chữa bệnh lập và để nghị quỹ bảo hiểm y tế thanh toán. Phần A gồm
+04 mục:
+Mục I. Khám bệnh, chữa bệnh ngoại trú: Tổng hợp chỉ phí khám bệnh,
+chữa bệnh bảo hiểm y tế các trường hợp khám bệnh ngoại trú gồm các
+MA_LOAI_KCB là 01, 06 và 07.
+Mục II. Điều trị ngoại trú: Tông hợp chỉ phí khám bệnh, chữa bệnh bảo
+hiểm y tế các trường hợp điều trị ngoại trú: các MA_LOAI_KCPB là 02, 05 và 08.
+Mục III. Điều trị ban ngày: Tổng hợp chi phí khám bệnh, chữa bệnh bảo  --
+hiểm y tế các trường hợp điều trị gồm các MA_LOAI_KCB là 04 và 09.
+Mục IV. Điều trị nội trú: Tổng hợp chỉ phí khám bệnh, chữa bệnh bảo hiểm
+y tế các trường hợp điều trị nội trú có MA_LOAI_KCB là 03.
+Phần B. Hồ sơ điều chỉnh chỉ phí sau giám định chí phí khám bệnh, chữa bệnh
+Phản ánh chỉ phí khám bệnh, chữa bệnh của từng người bệnh bảo hiểm y tế
+có khoản chỉ từ chối quyết toán. Phần B gồm 04 mục tương tự Phần A, mỗi mục
+có các dòng phản ánh Bảng kê chỉ tiết có điều chỉnh chi phí đề nghị thanh toán.
+-
+X 15
+
+c) Chỉ tiêu cột
+
+Phần A. Tổng hợp theo đề nghị của cơ sở khám bệnh, chữa bệnh `
+
+Cột 1: Ghi số lượt khám bệnh, chữa bệnh.
+
+Cột 2: Ghi số tiền chỉ khám bệnh, chữa bệnh bảo hiểm y tế cho người bệnh
+theo Bảng tổng hợp đẻ nghị thanh toán của cơ sở khám bệnh, chữa bệnh (chỉ tiêu
+tương ứng tại Mẫu số 01/BH).
+
+Cột 3: Ghi số tiền đề nghị quỹ bảo hiểm y tế thanh toán theo Bảng tổng hợp
+đề nghị thanh toán của cơ sở khám bệnh, chữa bệnh (chỉ tiêu tương ứng tại Mẫu
+số 01/BH).
+
+Phần B. Hồ sơ điều chỉnh chỉ phí sau giám định chỉ phí khám bệnh, chữa bệnh
+
+Cột A: Ghi số thứ tự người bệnh từ 1 đến hết theo mỗi hình thức khám -
+bệnh, chữa bệnh
+
+Cột B: Ghi họ và tên người bệnh
+
+Cột C: Ghi mã thẻ bảo hiểm y tế của người bệnh.
+
+Cột D: Ghi ngày vào viện
+
+Cột E: Ghi ngày kết thúc lần khám bệnh, chữa bệnh, ra viện hoặc chuyển viện.
+
+Cột 1: Phản ánh chỉ phí cơ sở khám bệnh, chữa bệnh đề nghị quỹ bảo hiểm
+y tế thanh toán.
+
+Cột 2: Phản ánh chỉ phí tổng hợp vào quyết toán.
+
+Cột 2 = Cột 1 - Cột 3 - Cột 6
+. Cột 3: Phản ánh chỉ phí từ chối quyết toán.
+
+Cột 4: Phản ánh số tiền từ chối thanh toán qua phương thức giám định tự động.
+
+Cột 5: Phản ánh số tiền từ chối thanh toán qua phương thức giám định chủ động.
+
+Cột 6: Ghi số tiền chưa quyết toán trong trường hợp có vướng mắc khi quy
+định hiện hành chưa xác định được nội dung chi thuộc phạm vi quỹ bảo hiểm y tế
+thanh toán và cơ sở khám bệnh, chữa bệnh đề nghị xin ý kiến cấp thâm quyên,
+không ghi nhận các chi phí đã xác định không đủ điều kiện thanh toán theo quy
+định pháp luật.
+
+Cột G: Ghi mã liên kết (MA_LK) của Bảng kê chỉ tiết có chỉ phí từ chỗi
+thanh toán đã gửi cho cơ sở khám bệnh, chữa bệnh qua Công tiếp nhận dữ liệu.
+
+Mã liên kết được quy định tại Quyết định số 3176/QĐÐ-BYT ngày 29/10/2024 của
+Bộ Y tế.
+d) Số tiền hiển thị trên biêu được làm tròn đến đơn vị đồng.
+=
+|
+| lồ
+Mẫu số 06/BH
+BẢO HIỄM XÃ HỘI VIỆT NAM CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+BẢO HIẾM XÃ HỘI ............ Độc lập - Tự do - Hạnh phúc
+BIỂN BẢN QUYÉT TOÁN, THANH TOÁN
+CHI PHÍ KHÁM BỆNH, CHỮA BỆNH BẢO HIẾM Y TẾ
+Quý.... năm .....
+
+Căn cứ Hợp động khám bệnh, chữa bệnh bảo hiểm y tẾ số:..... ngày...
+tháng ... năm ... giữa Bảo hiểm xã hội .................. và ......... (tên cơ sở khám
+bệnh, chữa bệnh)...........................
+
+Căn cứ Bảng tổng hợp đề nghị thanh toản chỉ phí khám bệnh, chữa bệnh
+bảo hiệm y tế các tháng...,... Và...,
+
+Căn cứ Báo cáo quyết toán chỉ phí khám bệnh, chữa bệnh bảo hiểm y tế
+qHý ... năm... ngay.../.../... của... (tên cơ sở khám bệnh, chữa bệnh)....
+
+Căn cứ Biên bản giám định chỉ phí khám bệnh, chữa bệnh bảo hiểm y tẾ quỷ
+... HĂm ... SỐ .,⁄BB-BHXH và Thông báo kết quả giám định chỉ phí khám bệnh, chữa
+
+¡+ bệnh bảo hiêm y tê ngày....thẳng....năm......cwa... (tên cơ quan bảo hiêm xã hội)...
+: Chúng tôi gồm:
+
+Đại điện cơ quan bảo hiểm xã hội
+
+Ông (Bà):...........................................CHỨC VỤT .......Ă. 0.00 ccrrrrerreerceee
+
+Ông (Bà):.........................................CHỨC VỤ! .................Ă.cccccreerecreeree
+
+là. No) MEHIi<IiđắñẳẳỎ....
+
+Số tài khoản: ........................ tại ngân hàng .........................-.....
+
+Đại diện cơ sở khám bệnh, chữa bệnh
+
+Ông (Bà):.......................................... CHỨC VỤ ....................c.cccccrerrrrrcee
+
+Ông (Bà):........................................ CHỨC VỤ! ................c.ccrerrrerrreeo
+
+ĐỊa ChỈ:............... cQ  n n ng ng n TT TH TH Ti HE HE Ki ng n9 8 t5
+
+Số tài khoản: ..................... tại ngân hàng .....................-..-.---.-«:
+
+Hai bên xác định và lập Biên bản quyết toán, thanh toán chỉ phí khám bệnh,
+chữa bệnh bảo hiểm y tế quý ... năm ... như sau:
+
+Đơn vị: đồng
+mmx
+TT Chỉ tiêu Mã số R từ đầu
+quy năm
+®)
+lA lmmm— Tấm | TT”
+mm Dự kiến chỉ cơ sở khám bệnh, chữa bệnh _@a=ø+e | | |
+được sử dụng :
+m—w Dự kiến chi kỳ trước chuyên sang (3) nmwãwWw
+z
+17
+| năm
+_ 2 | Dự kiến chi được thông báo trong năm mm axuANx
+¬ - . ———
+KT 7-==.-
+| Điều chỉnh giảm trong năm Mwư aaaWww
+—— — |3 |SổmimmmmnweupaomMm | Đ | |.
+Lá [Prdfnaidwamwogb | Ø@:0 | | —.
+C7 [Pruinaiawings — — | d0ø9 | |
+— — [w[X3REmeimEPeeml gu | Tj T
+ n |cHrai KháM bỆNH,CHỮA BỆNH |aa-@4eÐ| | —
+_T |Chpiswgtatfneiiyessehysm| ũU | | —`
+C [tarhhuaÐ 7 [9-65 | -ộ
+_[ 1! |Ghmuðghpuyämh 7 | 0 1. |
+— | {Simwmammam | Tú | | —
+¡ „0 | TT —
+H1 mm
+|1 [Pham 7 | 8 TT...
+Ô |2 Phammm | “an | | `
+— [WV [TồgwpwenwEiontomly  |0D-GMĐỊ | —
+Di kỶÝỉ“Í“” TRE
+Là |[@sesemdeuwgmm | con | —”
+Lủ |@y&tonssummum  — | 00-069 | | —
+TT. |Chivuông mắc nam twúcdaeqyften | CÔ | |.
+Le mernannwebsnil cm | TỊ 1.
+_b |cmraivượrpvgtiNcm — | øez| | —
+THANH TOÁN CHI KHAM BỆNH,
+EXESX xa ẽnn. năm
+[1 |[Thamhm | œø | | |
+| 1 |Kihphikỳmướcchyểnsag | A6 | | _
+| LÍ |Kimhphieonu, | ân | Ð
+L2 |empianmaummm | 6 | | —
+Kinh phi đã tạm ứng, thanh toán |_@39)=64) | |
+TT :.- mm
+4
+18
+quy năm
+211|mmgragp Ƒ” ø | | —
+[3212| Rmứngnămmứe — —————[ —~gg | Ƒ
+L22|ôdãmahmm ———— [an-oes| | —
+221|siepmứ —————Ƒ Tøn | |. |
+L222|Sốdtnammee [TT œm } | —
+L3 [Semaman ———J ám | |] —
+L2 [Sômaimmmm ———— [an=œao | | —”
+Kinh phí tạm ứng phải nộp trong kỷ _429=65⁄2) | | |
+Crnh TT 8ð
+Lét |Kmhgane TT [ Tœ | Ị† —|
+[62 |Kphpiebnphimamin [Tan J7
+[8m =nmisEom| @— | | —
+| Kinh phí tạm ứng phải nộp trong kỳ mm. NA ww
+Lrlenmmsa | ĐT
+—. | + |Khhpienmgphingpewwwyse |GD=@0M849| | —-
+_ [ M |Kimhphithuhồivàeqwgbiehểmy | ớU | | |
+—— |! |EmmpMmamueyme | 6ø | —
+Lr and Tm TT
+—3 |Khhphiỳweedinb | 6 | | |
++ [Khhmimaimehiehyagse — |@9=@sssg| | |
+Ý kiến của cơ quan bảo hiểm xã hội:
+Ý kiến của cơ sở khám bệnh, chữa bệnh:
+..., gà... thẳng... HĂm..... ..., H@3ÿ... thẳng... Hăm.....
+-__ CƠ SỞ KHÁM BỆNH, CHỮA BỆNH CƠ QUAN BẢO HIỂM XÃ HỘI
+TP.KÉHOẠCH KÉ TOÁN THỦ TRƯỞNG 1P.CHÉĐÓBẢO KÉTOÁN THỦ TRƯỜNG
+TỎNG HỢP TRƯỞNG ĐƠN VỊ HIẾM Y TẾ TRƯỞNG ĐƠN VỊ
+(Kỷ, họ tên) (Ký, họ tên) (Kỹ, họ tôn, đóng dấu) (Kỷ, họ tên) (Ký, họ tên) — (Kỹ, họtôn dòng du)
+: Z
+| 19
+HƯỚNG DẪN LẬP MẪU SỐ 06/BH
+Biên bản quyết toán, thanh toán chỉ phí khám bệnh, chữa bệnh bảo hiểm y tế
+1. Mục đích
+Xác định chi phí khám bệnh, chữa bệnh quyết toán, thanh toán giữa cơ quan
+bảo hiểm xã hội với cơ sở khám bệnh, chữa bệnh bảo hiểm V tế.
+2. Trách nhiệm lập
+Cơ quan bảo hiểm xã hội lập gửi cơ sở khám bệnh, chữa bệnh trực tiếp ký
+hợp đồng khám bệnh, chữa bệnh bảo hiểm y tế;
+Cơ sở khám bệnh, chữa bệnh ký xác nhận gửn lại cơ quan bảo hiểm xã hội.
+3. Thời gian lập: hằng quý.
+4. Phương pháp lập
+a) Phần thông tin chung
+- Ghi thông tin của Hợp đồng khám bệnh, chữa bệnh bảo hiểm y tế.
+- Ghi họ và tên, chức vụ những người lập và ký xác nhận trên Biên bản
+quyết toán, thông tin tài khoản của cơ sở khám bệnh, chữa bệnh.
+b) Chỉ tiêu hàng
+Gồm 5 phân: Phần A - Kinh phí; Phần B - Chỉ phí khám bệnh, chữa bệnh;
+_ Phần C - Quyết toán chi phí khám bệnh, chữa bệnh; Phần D - Chi phí vượt dự
+: kiến chỉ; Phần E - Thanh toán chỉ khám bệnh, chữa bệnh.
+_ Phân A. Kinh phí (Mã số 1)
+Phản ánh kinh phí chỉ khám bệnh, chữa bệnh bảo hiểm y tế được sử dụng
+: trong năm, gồm Mục I. Dự kiến chi cơ sở khám bệnh, chữa bệnh được sử dụng và
+Mục II. Kinh phí bổ sung số chỉ năm trước được quyết toán.
+Mã số 1= Mã số 2 + Mã số 1 l
+Mục I. Dự kiến chỉ cơ sở khám bệnh, chữa bệnh được sử dụng (Mã số 2)
+Phản ánh dự kiến chỉ còn được sử dụng trong kỳ sau khi khấu trừ chỉ phí
+thanh toán trực tiếp cho người bệnh theo quy định tại điểm c khoản 3 Điều 60
+Nghị định số 188/2025/NĐ-CP.
+Mã số 2 = Mã số 3 + Mã số 4 - Mã số 8
+Mã số 3: Dự kiến chi kỳ trước chuyền sang, Mã số 3 bằng Mã số 10 kỳ
+trước, riêng quý I Mã số 3 bằng 0.
+Mã số 4: Dự kiến chi được thông báo trong năm
+Phản ánh số dự kiến chỉ được cơ quan bảo hiểm xã hội thông báo bao gồm
+số thông báo đầu năm và số điều chỉnh trong năm.
+Mã số 4 = Mã số 5 + Mã số 6 - Mã số 7
+Mã số 5: Thông báo đầu năm
+Phản ánh số dự kiến chỉ được cơ quan bảo hiểm xã hội thông báo đầu năm.
+Cột 1: Thể hiện số liệu tại thời điểm thông báo số dự kiến chỉ.
+22
+| 20
+Mã số 6: Điều chỉnh tăng dự kiến chỉ trong năm.
+Mã số 7: Điều chỉnh giảm dự kiến chỉ trong năm.
+Mã số 8: Số chỉ thanh toán trực tiếp cho người bệnh
+Phản ánh chỉ phí thuốc, thiết bị y tế do cơ quan bảo hiểm xã hội thanh toán
+| trực tiếp cho người bệnh được tính trong dự kiến chi của cơ sở khám bệnh, chữa
+bệnh theo quy định tại điểm c khoản 3 Điều 60 Nghị định số 188/2025/NĐ-CP.
+Mã số 9: Dự kiến chi đã sử dụng trong kỳ.
+Mã số 9 = Mã số 23
+Mã số 10: Dự kiến chỉ chuyển kỳ sau
+Phản ánh số dự kiến chỉ khám bệnh chữa bệnh trong kỳ còn dư chuyển kỳ sau.
+Mã số 10 = Mã số 2 - Mã số 9
+Các Mã số 1, 2, 3 và 10 không ghi nhận lũy kế.
+Mục II. Kinh phí bổ sung số chỉ năm trước được quyết toán (Mã số 1 1)
+Phản ánh số tiền để thanh toán bổ sung đối với các khoản chỉ năm trước
+năm tải chính được quyết toán bổ sung trong kỳ.
+Mã số 11 = Mã số 24
+| Phần B. Chỉ phí khám bệnh, chữa bệnh (Mã số 12)
+Phản ánh số chỉ tổng hợp trong kỳ bao gồm số chi vượt dự kiến chỉ kỳ
+trước chuyển sang, số chỉ phát sinh trong kỳ và số điều chỉnh kỳ trước (nếu có).
+Mã số 12 = Mã số 13 + Mã số 14 + Mã số 18
+Mục 1. Chi phí vượt dự kiến chỉ kỳ trước chuyên sang (Mã số 13)
+
+- Phản ánh số chỉ vượt dự kiến chỉ kỳ trước chưa quyết toán trong trường
+hợp số chỉ khám bệnh, chữa bệnh tổng hợp vào quyết toán (Mã số 21) lớn hơn dự
+kiến chí được sử dụng (Mã số 2). Mã số 13 bằng Mã số 27 kỳ trước.
+
+Mục II. Phát sinh trong kỳ (Mã số 14)
+
+Phân ánh số chi khám bệnh, chữa bệnh bảo hiểm y tế phát sinh trong kỳ.
+
+Mã số 14 = Mã số 15 + Mã số 16 + Mã số 17
+
+Mã số 15: Chi phí tổng hợp quyết toán
+
+Phản ánh số chi đề nghị thanh toán từ nguồn quỹ bảo hiểm y tế được tổng
+hợp vào quyết toán.
+
+Mã số 16: Chỉ phí từ chối thanh toán
+
+Phản ánh số chỉ từ chối thanh toán do không đúng quy định của pháp luật.
+
+Mã số 17: Chỉ phí chưa quyết toán
+
+Phản ánh số chi chưa quyết toán, cơ sở khám bệnh, chữa bệnh báo cáo cấp
+có thẩm quyền theo quy định tại điểm đ khoản 1 Điều 35 Nghị định số
+188/2025/NĐ-CP.
+
+Mục III. Phát sinh kỳ trước (Mã số 18)
+
+#
+21
+Phản ánh số chỉ phát sinh kỳ trước được quyết toán bổ sung hoặc phải điều
+chỉnh giảm số đã quyết toán kỳ trước.
+Mã số 18 = Mã số 19 - Mã số 20
+Mã số 19: Điều chỉnh tăng
+Phản ánh số chỉ chưa quyết toán kỳ trước, đủ điều kiện thanh toán theo quy
+định, được quyết toán bô sung trong kỳ này.
+Mã số 20: Điều chỉnh giảm
+Phản ánh số chỉ kỳ trước phải điều chỉnh giảm trong kỳ này.
+Mục IV. Tổng hợp vào quyết toán trong kỳ (Mã số 21)
+Phản ánh chỉ phí được tông hợp vào quyết toán kỳ này.
+Mã số 21 = Mã số 13 + Mã số 15 + Mã số 18
+Phần C. Quyết toán chỉ phí khám bệnh, chữa bệnh (Mã số 22)
+Phản ánh số chỉ được quyết toán trong kỳ bao gồm số chỉ phát sinh trong năm
+và số chỉ năm trước được quyết toán bổ sung theo thông báo của cấp có thầm quyên.
+Mã số 22 = Mã số 23 + Mã số 24
+. Mục I. Quyết toán số chỉ trong năm (Mã số 23)
+. Phản ánh số chi từ đầu năm được quyết toán trong kỳ này. Số quyết toán
+: trong phạm vi dự kiến chi cơ sở khám bệnh, chữa bệnh được sử dụng.
+Mục II. Quyết toán số chi năm trước (Mã số 24)
+Phản ánh sô chi năm trước được quyết toán bô sung trong kỳ này.
+' Mã số 24 = Mã số 25 + Mã số 26
+Mã số 25: Chi vướng mắc năm trước được quyết toán
+Phản ánh chỉ phí năm trước có vướng mắc được cấp thâm quyền hướng
+dẫn thanh toán.
+Mã số 26: Chỉ vượt dự kiến chỉ năm trước được quyết toán
+Phản ánh số chi vượt dự kiến chỉ năm trước được quyết toán theo thông
+báo của cấp có thầm quyền.
+Phần D. Chỉ phí vượt dự kiến chỉ (Mã số 27)
+Phản ánh số chỉ đã tổng hợp nhưng chưa quyết toán do vượt số dự kiến chỉ
+cơ sở khám bệnh, chữa bệnh còn được sử dụng.
+Mã số 27 = Mã số 21 - Mã số 23
+Phần E. Thanh toán chỉ khám bệnh, chữa bệnh (Mã số 28)
+Phản ánh tình hình tạm ứng, thanh toán giữa cơ quan bảo hiểm xã hội và cơ
+sở khám bệnh, chữa bệnh.
+Mục I. Thanh toán (Mã số 29)
+Mã số 30: Kinh phí kỳ trước chuyển sang (không phản ánh số liệu) :
+Mã số 31: Kinh phí còn dư
+Phản ánh Kinh phí còn dư kỳ trước chuyển sang, bằng Mã số 44 kỳ trước.
+'
+22
+| Mã số 32: Kinh phí còn phải thanh toán, bằng Mã số 45 kỳ trước.
+Mã số 33: Kinh phí đã tạm ứng, thanh toán
+Mã số 33 = Mã số 34 + Mã số 37
+Mã số 34: Số đã tạm ứng
+Mã số 34 = Mã số 35 + Mã số 36
+Mã số 35: Tạm ứng trong kỳ. Căn cứ nội dung ghi trên Ủy nhiệm chỉ.
+Mã số 36: Tạm ứng năm trước. Căn cứ nội dung ghi trên Ủy nhiệm chỉ.
+Mã số 37: Số đã thanh toán.
+Mã số 37 = Mã số 38 + Mã số 39
+Mã số 38: Số chỉ kỳ trước. Căn cứ nội dung ghi trên Ủy nhiệm chỉ.
+Mã số 39: Số chỉ năm trước. Căn cứ nội dung ghi trên Ủy nhiệm chỉ.
+Mã số 40: Số phải hoàn trả
+Phản ánh kinh phí cơ sở khám bệnh, chữa bệnh phải hoàn trả theo quy định.
+Mã số 41: Số phải thanh toán _
+Mã số 41 = Mã số 22 - Mã số 40
+| : Phản ánh kinh phí phải thanh toán cho cơ sở khám bệnh, chữa bệnh.
+: Mã số 42: Kinh phí tạm ứng phải nộp trong kỳ
+Mã số 42 = Mã số 35 - Mã số 23 nếu Mã số 35 > Mã số 23
+. Mã số 43: Kinh phí chuyển kỳ sau (không phản ánh số liệu)
+Mã số 44: Kinh phí còn dư
+Mã số 44 = (Mã số 31 - Mã số 32 + Mã số 33) - Mã số 41 — Mã số 42 nếu
+„— (Mã số 31- Mã số 32+ Mã số 33) > (Mã số 41+Mã số 42).
+Mã số 45: Kinh phí còn phải thanh toán
+Mã số 45 = Mã số 41 + Mã số 42 - (Mã số 3I - Mã số 32 + Mã số 33) nếu
+(Mã số 31- Mã số 32 + Mã số 33) < (Mã số 4] + Mã số 42).
+Mục II. Kinh phí tạm ứng phải nộp sau quyết toán (Mã số 46)
+Phản ánh kinh phí tạm ứng còn dư so với số quyết toán tại cơ sở khám
+bệnh, chữa bệnh phải chuyên trả cơ quan bảo hiểm xã hội.
+Mã số 47: Kinh phí tạm ứng phải nộp kỳ trước chuyền sang. Mã số 47 bằng
+Mã số 50 kỳ trước.
+Mã sô 48: Kinh phí tạm ứng phải nộp trong kỳ
+Phản ánh số dư tạm ứng phải chuyển trả cơ quan bảo hiểm xã hội. _
+Mã số 48 = Mã số 42
+Mã số 49: Kinh phí tạm ứng đã nộp
+Phản ánh số dư tạm ứng cơ sở khám bệnh, chữa bệnh đã chuyển trả. Căn cứ
+số tiền theo Giấy báo có về tài khoản tiền gửi của cơ quan bảo hiểm xã hội.
+Mã số 50: Kinh phí tạm ứng còn phải nộp chuyển kỳ sau.
+Mã số 50 = Mã số 47 + Mã số 48 - Mã số 49
+| | 23
+
+Mục IH. Kinh phí thu hồi vào quỹ bảo hiểm y tế (Mã số 51)
+
+Phản ánh kinh phí kỳ trước phải thu hồi vào quỹ bảo hiểm y tế theo quy
+định tại Điều 52 Nghị định số 188/2025/NĐ-CP.
+
+Mã số 52: Kinh phí phải thu hồi kỳ trước. Mã số 52 bằng Mã số 55 kỳ trước.
+
+Mã số 53: Kinh phí phải nộp trong kỳ.
+
+Mã số 54: Kinh phí kỳ trước đã nộp
+
+Căn cứ Giấy báo có về tài khoản tiền gửi của cơ quan bảo hiểm xã hội.
+
+Mã số 55: Kinh phí phải thu hồi chuyên kỳ sau.
+
+Mã số 55 = Mã số 52 + Mã số 53 - Mã số 54
+- e) Chỉ tiêu cột
+
+Các cột A, B, C: Ghi số thứ tự, tên và mã số chỉ tiêu.
+
+Cột 1: Ghi số tiền phát sinh trong quý.
+
+Cột 2: Luỹ kế số tiền phát sinh trong năm.
+
+d) Số tiền trên biểu được làm tròn đến đơn vị đồng.
+
+#
+24
+Mẫu số 07/BH
+Số: .......BB-BHXH CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc
+BIÊN BẢN
+ĐÓI CHIẾU HÒ SƠ KÝ HỢP ĐÒNG VÀ ĐIÈU KIỆN THỰC TẺ
+TẠI CƠ SỞ KHÁM BỆNH, CHỮA BỆNH BẢO HIÈM Y TẾ
+Căn cứ Thông tư số 12/2026/TT-BTC ngày 10 tháng 02 năm 2026 của Bộ ^
+trưởng Bộ Tài chính quy định trình tự, thủ tục giảm định chỉ phí khám bệnh, chữa
+bệnh bảo hiểm y tế, biểu mẫu tổng hợp thanh toán, quyết toán và biện pháp thi
+hành Nghị định số 188/2025/NĐ-CP ngày 01 tháng 7 năm 2025 của Chính phủ
+quy định chỉ tiết và hướng dẫn thi hành một số điều của Luật Bảo hiểm y tế,
+Căn cứ Hợp đông khám bệnh, chữa bệnh bảo hiểm y tế số ../HĐKCB-
+BHYT ngày... tháng ... năm ... giữa... (tên cơ quan bảo hiểm xã hội) ...... và
+......... (ÊH CƠ SỞ khám bệnh, chữa bệnh)....;
+: ` Hôm nay, ngày .../..../..., tại ....... (tên cơ sở khám bệnh, chữa bệnh)
+......„ địa chỉ hoạt động tại...................................... , chúng tôi gồm: _
+| _ I.THÀNH PHẢN
+Bên A: (tên cơ quan bảo hiểm xã hội)..............................-- chen sgk nkkerrkerkrsex
+sa: nha... ^.........
+- Ông (Bà)........................cceceeieeseseresrseee.. CHỨC VỤTS,....2.. 0S 2E errrrseererree
+| Bên B: (tên cơ sở khám bệnh, chữa bệnh) ...............................-- Ăn SH ng
+Ni .g.......... . ^..........
+nh  . .A..., 3Š...
+Hai bên thống nhất lập biên bản như sau:
+II. NỘI DUNG
+1. Thông tin Giấy phép hoạt động khám bệnh, chữa bệnh trên hồ sơ hợp đồng và bản gốc
+Khớp đúng L_]
+Không khớp đúng [__]
+Thông tin không khớp đúng: ..............................-- che.
+¿Z
+25
+2. Quy mô cơ cấu tô chức, nhân lực theo thực tế tại cơ sở
+a) Các khoa lâm sảng
+Kho | Khêm | sáp xv .
+08 | pệnh/ | SỐ bản Hỗ | Hồ [na he Ghi | -
+phòng Mã khám được Thực | sức sức Điều trị Theo nhân | Toàn Bác | Điều chú
+kh : phê kê ¡ch Mi ban A SÀ lực thời | dưỡng Khác
+0ä duyệt d tịc cấp ngà Yêu cau . sy lưỡng
+vệ cực | cửu Bày gian
+(I2
+LA-Ngạimg | | p J Ị | | |} |} |} |} —
+Mội
+hợp
+Báo | | Ƒ TÍÌ | | | | | LE———
+0a
+_
+tông
+hợp
+Khoa
+Nội
+Tìm K04
+| - mạch
+Ghi chứ:
+Cột (4) và (B) ghi tên bàn khám, tên khoa, mã bàn khám và mã khoa theo Phụ lục 2 và
+Phụ lục 6 ban hành kèm theo Quyết định số 2010/QĐ-BYT ngày 19/6/2025 của Bộ Y tế,
+Cột (1) ghi số bàn khám thực tê tại cơ sở; : :
+.. Cột (2) ghi số giường bệnh của các khoa phòng được cáp có thâm quyên phê duyệt hoặc
+điêu chỉnh giây phép hoạt động đang có hiệu lực,
+Cột (3) ghủ sô giường bệnh thực kê tại từng khoa, phòng, bộ phận chuyên môn,
+Cột (4) và Cột (5) ghỉ nhận số giường và rà soát điêu kiện cơ sở vật chất, thiết bị, nhân
+lực theo quy chế cấp cứu, hôi sức tích cực và chống độc của Bộ Y tế,
+Cột (8) = Cột (10) + Cột (11) + Cột (12);
+Cột (C) ghi tên chức danh của nhân lực khác tại cột (12).
+b) Các khoa cận lâm sàng và các khoa khác
+Mã Tông . -
+gian thuật
+Em | — I—
+hình ảnh
+Snmha | | | |} |} |} |} | —}
+ppp | | | | | | | L}L—
+Dmdỡpc | |} | |} |} | | | —}
+——Ƒ TL TT
+nhiễm khuân
+Ghỉ chủ: - „ :
+Cột (4) và (B) ghi tên khoa, mã khoa theo Phụ lục 6 ban hành kèm theo Quyết định số
+2010/QD-BYT;
+26
+Cột (1) = Cột (3) + Cột (4) + Cột (5) + Cột (6);
+Cột (C) ghi tên chức danh của nhân lực khác tại cột (6).
+3. Thiết bị y tế để thực hiện dịch vụ kỹ thuật trong khám bệnh, chữa bệnh
+Khoa/ bộ phận Số ____| Nguồn gốc tài sản _
+chuyên môn thứ | Tên thiết bị Ký hiệu (NSNN, tự mua, thuổ, Ghi chú
+(Model) | na trả chậm, trả dân,
+tự mượn, Cho tặng)
+(0 (@
+Khoa Chẩn đoán
+hình ảnh
+` Ghỉ chú: Thống kê theo thông tin tại số theo dõi thiết bị y tế tại khoa,
+phòng, bộ phận chuyên môn được giao sử dụng.
+Biên bản được lập thành 02 bản có giá trị như nhau, mỗi bên lưu 01 bản./.
+ĐẠI DIỆN _ __ ĐẠIDIỆN _
+CƠ QUAN BẢO HIẾM XÃ HỘI CƠ SƠ KHAM BỆNH, CHỮA BỆNH
+(Ký, họ tên, đóng dáu) (Ký, họ tên, đóng đâu)
+l
+| 27
+Mẫu số 08/BH
+=. Thông tin tạo lập tài khoản
+Thông tỉn cung cấp Diễn giải
+¡ | Mãcơsở khám bệnh, | Vrr 3 sy khám bệnh, chữa bệnh được cấp
+chữa bệnh
+2 | Lên khám bệnh chữa. | Ten cơ sở khám bệnh, chữa bệnh
+bệnh | _
+: ` ñ Tinh/thành phô nơi cơ sở khám bệnh, chữa
+Tỉnh, thành phô bệnh hoạt động khám bệnh, chữa bệnh
+` + Phường/xã nơi cơ sở khám bệnh, chữa bệnh
+Phường Xã hoạt động khám bệnh, chữa bệnh
+Địa điểm ghi trên giấy phép hoạt động
+- . Mã số đơn vị tham gia bảo hiểm xã hội của cơ
+Mã đơn vị w
+SỞ Y tÊ
+ha Địa chỉ email địa chỉ thư điện tử của cơ sở khám bệnh, chữa
+l bệnh nhận thông tin tài khoản
+mN Họ và tên Họ tên của người đại diện để ký hợp đồng
+Số căn cước công đân Sô căn cước công dân của người đại diện đê ký _
+hợp đông |
+6n Sô điện thoại của người đại diện đê ký hợp
+đông _
+|
+|
+|
+|
+|
+28
+Mẫu số 09/BH
+TÊN ĐƠN VỊ:.............. ' CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+MÃ ĐƠN VỊ: ............... Độc lập - Tự do - Hạnh phúc
+BẢNG KẾ CHI TIẾT ĐIỀU CHỈNH
+ồ STT - Trường Thông „
+CHEHEIDBDGELSEIEDL-IBIDICI
+cñnn HC
+CÚ | | | | | L[ | | L |} | | | | | | —
+CÍ | | [ TL | | lL L | | | | | | | |:
+j7 | TL TL [| TỰ | | L |} [ | | | | | —-
+| Ngày ....tháng..... nắm .............
+NGƯỜI LẶP BIỂU THỦ TRƯỜNG ĐƠN VỊ
+(Ký, họ tên) (Ký, họ tên, đóng dáu)
+| _ | h
+29
+HƯỚNG DẪN LẬP MẪU SÓ 09/BH
+Bảng kê chỉ tiết điều chỉnh
+
+1. Mục đích l
+
+Hiển thị bảng kê chỉ tiết cơ sở khám bệnh, chữa bệnh đề nghị điều chỉnh
+khi Công tiếp nhận đữ liệu phản hồi hoặc cơ sở khám bệnh, chữa bệnh tự rà soát
+phát hiện có sai lệch cần điều chỉnh.
+
+2. Trách nhiệm lập
+
+Cơ sở khám bệnh, chữa bệnh gửi dữ liệu có các trường thông tin theo Mẫu
+số 09/BH, trong đó Cổng tiếp nhận dữ liệu cung cấp các trường thông tỉn từ Cột
+A đến Cột Q, cơ sở khám bệnh, chữa bệnh cập nhật thông tin Cột T, Cột R, Cột S
+và Cột (]).
+
+3. Thời gian lập: Trong thời hạn 03 ngày làm việc kể từ ngày nhận được
+phản hồi từ Cổng tiếp nhận dữ liệu các trường thông tin từ Cột A đến Cột Q theo
+quy định tại khoản 3 Điều 10 Thông tư này.
+
+: 4. Phương pháp lập
+
+' Khi tiếp nhận dữ liệu phản hồi trên Công tiếp nhận dữ liệu, cơ sở khám
+bệnh, chữa bệnh cần điều chỉnh thông tin tạo lập dữ liệu điện tử có đây đủ các
+trường thông tin theo Mẫu số 09/BH hoặc cập nhật thông tin Cột T, Cột R, Cột 5
+
+và Cột (1) trực tiếp trên Cổng tiếp nhận dữ liệu, ký số xác thực gửi cơ quan bảo
+hiểm xã hội.
+
+a) Phần thông tin chung
+
+- Góc trên, bên trái của danh sách ght rõ tên, mã số cơ sở khám bệnh, chữa bệnh.
+
+- Danh sách phải có đầy đủ chữ ký của người lập và Thủ trưởng cơ sở
+khám bệnh, chữa bệnh.
+
+b) Chỉ tiêu theo cột
+
+Cột A: XMLI _ID, ghi theo phản hôi của Công tiếp nhận đữ liệu.
+
+Cột B: ID chỉ phí, ghi theo phản hồi của Công tiếp nhận dữ liệu.
+
+Cột C: Số bảng XML, ghi số thứ tự bảng XML có thông tin cần điều chỉnh,
+ví dụ: thông tin mã thẻ bảo hiểm y tế ghi "1", thông tin chỉ tiêu thuốc ghi "2",
+thông tin dịch vụ kỹ thuật ghi "3".
+
+Cột D: Mã liên kết, ghi theo hướng dẫn tại Quyết định số 3176/QĐ-BYT.
+
+Cột E: Ghi số thứ tự trong ñle XML trong dữ liệu gốc đã gửi lên Công tiếp
+nhận dữ liệu.
+
+Cột G: Mã bệnh nhân, ghi theo hướng dẫn tại Quyết định số 3176/QĐ-BYT.
+
+Cột H: Ghi họ và tên của người bệnh.
+
+Cột I: Mã thẻ bảo hiểm y tế, ghi theo hướng dẫn tại Quyết định số 3176/QĐ-BYT.
+
+.#
+30
+Cột K: Ngày vào, ghi theo hướng dẫn tại Quyết định số 3176/QĐ-BYT.
+Cột L: Ngày ra, ghi theo hướng dẫn tại Quyết định số 3176/QĐ-BYT
+Cột M: Ngày y lệnh, ghi theo hướng dẫn tại Quyết định số 3176/QĐ-BYT. ¬
+Cột N: Trường thông tin gốc, ghi tên trường thông tin tương ứng với chỉ
+tiêu cần điều chỉnh hoặc tên trường thông tin có chỉ phí từ chối thanh toán, trường
+thông tin ghi theo Quyết định số 3176/QĐ-BYT.
+Cột O: Thông tin gốc, ghi thông tin tương ứng với trường thông tin tại Cột N.
+Cột P: Lý đo, ghi lý do cần điều chỉnh hoặc lý do từ chối thanh toán.
+Cột Q: Ghi số từ chối đối với trường thông tin ghi các giá trị là số lượng,
+đơn giá hoặc số tiền.
+Cột R: Trường thông tin điều chỉnh, ghi tên trường thông tin đề nghị điều chỉnh.
+Cột S: Thông tin điều chỉnh, ghi thông tin đề nghị điều chỉnh.
+Cột T: Ghi lý do điều chỉnh hoặc căn cứ pháp lý nếu đề nghị xin ý kiến cấp
+có thâm quyên.
+Cột (1): Trạng thái, ghi trạng thái thông tin điều chỉnh. Thu hồi đề nghị
+ệ thanh toán ghi “1”; Điều chỉnh thông tin dữ liệu gốc ghi “2”; Bồ sung chỉ phí đề
+F : nghị thanh toán ghi “3"; Đề nghị xin ý kiến cấp có thâm quyền ghi “4”.
+' - — Trường hợp cơ sở khám bệnh, chữa bệnh tự đề nghị điều chỉnh thông tin dữ
+liệu gốc hoặc đề nghị bổ sung khoản chỉ khám bệnh, chữa bệnh bảo hiểm y tế, ghi đầy
+: đủ thông tin các trường dữ liệu theo Mẫu số 09/BH và ghi trạng thái là “2” hoặc “3”.
+#
+31
+| Phụ lục H
+CHUẢN VÀ ĐỊNH DẠNG DỮ LIỆU DANH MỤC SỬ DỤNG TRONG LIÊN
+THÔNG DỮ LIỆU KHÁM BỆNH, CHỮA BỆNH BẢO HIẾM Y TẺ
+(Kèm theo Thông tưsố 12/2026/TT-BTC
+ngày 10 tháng 02 năm 2026 của Bộ trưởng Bộ Tài chính)
+Mẫu số 01/DM
+Bộ phận chuyên môn khám bệnh, chữa bệnh bảo hiểm y tế
+HT Hm
+TT Chỉ tiêu đa thước Diễn giải
+ạng &›
+töi đa
+| 1JSTT | Số | 3 |S&ữứ,y |
+Mã khám bệnh, mã khoa theo danh
+| mục dùng chung do Bộ Y tế ban hành.
+| - Bàn khám bệnh ngoại trú: ghi theo
+mã khám bệnh. _
+| - Khoa lâm sàng, cận lâm sàng, dược,
+_ dinh đưỡng, chông nhiễm khuẩn: ghi
+theo mã khoa.
+| - Khoa gôm nhiêu chuyên khoa ghi:
+2|MA_KHOA Chuỗi | 50 | ký tự “K” và lần lượt hai ký tự số của
+mã các khoa, ví dụ: Khoa Nội tiết — Dị
+ứng ghi “K0809”.
+- Đơn nguyên thuộc Khoa ghi: mã
+khoa, ký tự “.D” và hai ký tự số của
+mã khoa tương ứng với đơn nguyên,| _
+ví dụ: khoa Hôi sức cấp cứu có đơn
+nguyên Thận nhân tạo thì ghi
+"K02.D35".
+- Bàn khám bệnh ngoại trú: ghi tên
+chuyên khoa tương ứng với mã bản
+khám theo danh mục dùng chung do
+Ä: Bộ Y tê ban hành.
+
+3 |TEN_KHOA Chuối - Khoa lâm sảng, khoa cận lâm
+sàng/dược/dinh dưỡng/chống nhiễm
+khuẩn: ghi tên khoa theo quyết định
+được cấp có thầm quyền phê duyệt.
+
+_ hoặc khoa lâm sàng.
+- Số giường bệnh nội trú tại từng bộ
+phận chuyên môn được cấp thâm
+5 | GIUONG_PD Số 5 | quyền phê duyệt tại thời điểm cấp giấy
+phép hoạt động hoặc văn bản điều
+_ chỉnh giấy phép hoạt động khi tha
+4
+| 32
+: Kích
+dạng | ,:.
+tôi đa
+đôi quy mô giường bệnh.
+- Số giường lưu tại nhà hộ sinh, trạm y
+tế xã, phòng khám đa khoa theo quy
+định tại khoản 2 Điều 77 Luật Khám
+bệnh, chữa bệnh.
+Lsietmem [n | rác hôn mzzm
+£ Sô giường hôi sức tích cực đủ điêu
+£ Số giường hồi sức câp cứu đủ điều :
+- Trường hợp tạo lập danh mục sau
+khi ký hợp đồng lần đầu: ghi ngày hợp
+đồng có hiệu lực.
+- Trường hợp cập nhật, điều chỉnh trong
+quá trình thực hiện hợp đồng: ghi thời
+9| TU _NGAY Chuỗi điểm gửi văn bản thông báo đến cơ
+— quan bảo hiểm xã hội hoặc ngày cơ sở
+khám bệnh, chữa bệnh đề nghị trên văn
+bản thông báo nếu thời điểm đề nghị áp
+dụng sau ngày nhận được văn bản, định
+dạng gồm 8 ký tự (4 ký tự năm + 2 ký
+- tự tháng + 2 ký tự ngày).
+Chỉ ghi khi cập nhật, điêu chỉnh bản
+khám, giường bệnh trong khoa hoặc
+10|DEN NGAY | Chuỗi khoa dùng hoạt động: ghỉ thời điểm
+—— ngừng áp dụng, định dạng gôm 8§ ký
+tự (4 ký tự năm + 2 ký tự tháng + 2 ký
+tự ngày)
+MA CSKCB
+Ghỉ chú: trưởng hợp có thay đối thông tin danh mục gửi bảng cập nhật
+gôm 02 dòng dữ liệu, trong đó dòng thứ nhất ghỉ thông tin cũ và DEN_NGAY là
+ngày ngừng áp dụng, dòng thứ 2 ghỉ thông tin thay đổi và TU_NGAY là ngày bắt
+đầu áp dụng, để trồng chỉ tiêu DEN_NGAY.
+#
+33
+Mẫu số 02/DM
+Nhân lực thực hiện khám bệnh, chữa bệnh bảo hiểm y tế |
+IS. 3n
+TT Chỉ tiêu da thước Diễn giải
+ạng | ,;.
+tôi đa
+STT Số
+
+- Người được phân công khám
+
+bệnh tại Khoa khám bệnh: ghi mã
+
+khám bệnh theo danh mục dùng
+
+chung do Bộ Y tế ban hành.
+
+- Người được phân công làm việc
+
+tại khoa lâm sàng, cận lâm sảng,
+
+dinh dưỡng, được, chống nhiễm
+khuân: ghi mã khoa theo danh mục
+dùng chung do Bộ Y tế ban hành.
+
+Trường hợp được phân công làm
+
+việc tại nhiêu khoa: ghi lân lượt mã
+
+từng khoa, cách nhau bằng dấu
+
+` chấm phẩy “;”, trong đó mã khoa
+
+` đầu tiên là khoa quản lý người làm
+: VIỆC.
+
+- Trường hợp được phân công làm
+` việc tại khoa lâm sảng hoặc cận
+: 2|MA_ KHOA Chuỗi | 100 | lâm sảng và khám bệnh luân phiên
+' tại Khoa khám bệnh: ghi lần lượt
+
+mã khoa lâm sảng hoặc cận lâm
+
+sàng và mã bản khám, cách nhau
+bằng dấu chấm phây “”.
+
+- Người hành nghề làm việc tại các
+
+phòng, bộ phận khác (phòng Kế
+
+hoạch tổng hợp, Tổ chức cán bộ...)
+đồng thời được phân công khám
+' bệnh tại Khoa khám bệnh hoặc làm
+việc tại khoa lâm sảng, cận lâm
+sàng, dược, dinh dưỡng, chống
+nhiễm khuẩn: ghi mã khoa theo nơi
+được phân công khám bệnh hoặc
+làm việc.
+- Người làm việc khác tại Khoa
+khám bệnh (điều dưỡng, kỹ thuật
+...}: phì “KOI”.
+- Người được phân công khám
+3|TEN KHOA Chuỗi bệnh tại Khoa khám bệnh: ghi tên
+chuyên khoa khám bệnh tương ứng
+⁄
+34
+: Kích | -
+dạng | .;.
+tôi đa
+với mã bàn khám theo danh mục
+dùng chung do Bộ Y tế ban hành.
+- Người được phân công làm việc
+tại khoa lâm sàng, cận lâm sảng,
+dinh dưỡng, dược, chống nhiễm :
+khuẩn: ghi tên khoa theo quyết định
+được câp có thầm quyền phê duyệt.
+Trường hợp được phân công làm
+việc tại nhiêu khoa: ghi lần lượt tên
+từng khoa, cách nhau bằng dấu :
+chấm phây “:”, trong đó tên khoa
+đầu tiên là khoa quản lý người làm
+VIiỆc.
+- Trường hợp được phân công làm
+việc tại khoa lâm sàng hoặc cận
+, lâm sàng và khám bệnh luân phiên
+Ẳ tại Khoa khám bệnh: ghi lần lượt
+Ỹ tên khoa lâm sàng hoặc cận lâm
+` sảng và tên bàn khám, cách nhau
+: bằng dấu chấm phây “;".
+¿ - Người hành nghẻ làm việc tại các
+» phòng, bộ phận khác (phòng Kế
+: hoạch tổng hợp, Tô chức cán bộ...)
+đồng thời được phân công khám
+bệnh tại Khoa khám bệnh hoặc làm
+việc tại khoa lâm sàng, cận lâm :
+sàng, dược, dinh dưỡng, chống
+nhiễm khuẩn: ghi tên khoa theo nơi
+được phân công khám bệnh hoặc
+làm việc.
+- Người làm việc khác tại Khoa
+khám bệnh (điều dưỡng, kỹ thuật
+viên...): phi “Khoa khám bệnh”.
+Chuỗi
+— xác định
+Li|nmasan laa| = he
+— — danh cá nhân trên thẻ căn cước
+lở Gái. Cách ghi “J1”: Bác sỹ, “2”: Y sỹ,
+7|CHUCDANH_NN_ | Chuỗi 2 “3”: Điều dưỡng, “4”: Hộ sinh,
+“5”; Kỹ thuật y, “6”: Cử nhân tâm
+“
+|
+35
+|
+: Kích
+đạng | ,:.
+_ tôi đa
+| lý lâm sàng, “7”: Lương y, “8”:
+_ Dược sỹ, “9”: người tham gia vào
+| quá trình khám bệnh, chữa bệnh |
+nhưng không cần phải cấp giấy ".
+phép hành nghê
+Cách phi “l”: người chịu trách
+| nhiệm chuyên môn; “2”: Trưởng _
+khoa/ Trưởng đơn nguyên/người
+phụ trách phòng khám chuyên khoa
+_ đối với cơ sở khám bệnh, chữa bệnh _
+có hình thức tổ chức là phòng khám
+liên chuyên khoa; “3”: người chịu
+trách nhiệm chuyên môn kiêm _
+Trưởng khoa; “4”: Người đứng đâu |
+cơ sở khám bệnh, chữa bệnh hoặc
+_ 8 | VI TRI Chuỗi | 5 |người được người đứng đầu cơ sở
+: khám bệnh, chữa bệnh ủy quyền ký
+: giấy chuyên tuyển khám bệnh, chữa
+; bệnh, giấy ra viện, giấy hẹn khám
+. lại; “Š”: Người hành nghề được g1ao
+Ỷ phụ trách khoa trong trường hợp
+không có trưởng khoa; “6”: Người
+được ủy quyền chịu trách nhiệm
+chuyên môn kỹ thuật theo khoản 1 l
+Điều 27 Nghị định số 96/2023/NĐ-
+CP
+Số, ký hiệu của giây phép hành
+9 ÌMACCHN Chuối | 2so | nghề, ghỉ đối với các chức danh
+chuyên môn phải có giây phép hành
+nghề
+Thời điêm cầp giây phép hành
+nghề, phi theo định dạng 8 ký tự (4
+NGAYCAP_CCHN | Chuỗi ký tự năm + 2 ký tự tháng + 2 ký tự
+— ngày), ghi đôi với các chức danh
+chuyên môn phải có giấy phép
+hành nghề _
+Tên cơ quan câp giây phép hành
+II|NOICAPCCHN | Chuỗi| 250 |nghố hi đổi với các chức danh
+— chuyên môn phải có giây phép hành
+nghê
+15 | Phạm vi hành nghê theo giây phép _
+s Ÿz
+36 |
+: Kích
+dải đa
+dạng | :.
+tôi đa
+hành nghê và các quyêt định điêu
+chỉnh phạm vi hành nghề (nếu có),
+trường hợp phạm vi hành nghề
+gồm nhiều chuyên khoa thì ghi đầy
+| đủ các chuyên khoa cách nhau
+bằng dấu chấm phầy ";"
+Ngày và sô, ký hiệu của các quyêt
+định điều chỉnh phạm vi hành
+nghề, phi theo định dạng
+YYYYMMDD_Z (rong đó
+X: YYYYMMDD là 4 ký tự năm + 2
+13 | PHAMVI_CMBS Chuối| 50 ký tự tháng + 2 ký tự ngày, Z là số,
+ký hiệu của quyết định).
+Trường hợp có nhiều quyết định bỗ
+sung ghi cách nhau bằng dấu chấm
+: nhầ m.m
+tz Mã dịch vụ kỹ thuật được người
+& chịu trách nhiệm chuyên môn kỹ
+: thuật phân công thực hiện ngoài
+„ phạm vi hoạt động chuyên môn ghi
+' trên giấy phép hành nghề và quyết
+định điều chỉnh phạm vi hành
+: nghề; kỹ thuật do người chịu trách
+nhiệm chuyên môn kỹ thuật phân
+14|DVKT KHAC Chuỗi công thực hiện đối với người tham
+gia vào quá trình khám bệnh, chữa
+bệnh nhưng không cần phải cấp
+giấy phép hành nghề; ghi 07 ký tự
+đầu của mã dịch vụ kỹ thuật theo
+đanh mục dùng chung do Bộ Y tê
+ban hành. Trường hợp thực hiện
+nhiêu dịch vụ kỹ thuật ghi các mã
+cách nhau bằng dấu chấm phẩy ":"
+Ngày và sô, ký hiệu của văn bản
+phân công thực hiện dịch vụ kỹ
+thuật ngoài phạm vi hành nghề trên
+X: Giây phép hành nghê và quyêt định
+I5|VB_PHANCONG | Chuỗi | 50 | tàn thịnh phạm vì hành nghề hoặc
+văn bản phân công của người chịu
+trách nhiệm chuyên môn kỹ thuật
+đối với người thực hiện dịch vụ kỹ "
+¿-
+37
+: Kích
+dạng | ,;¿..
+tôi đa
+thuật nhưng không cân phải cập
+Giấy phép hành nghà, ghi theo định
+dạng YYYYMMDPD_Z (trong đó
+YYYMMDD là 4 ký tự năm + 2 ký
+tự tháng + 2 ký tự ngày, Z là số, ký
+hiệu của văn bản). Trường hợp có
+nhiều quyết định phân công thì các
+quyết định cách nhau bởi dâu chấm
+phây "›;"
+- Thời gian đăng ký hành nghệ (1:
+toàn thời gian; 2: không toàn thời
+gian).
+- Người hành nghề đã đăng ký
+Ậ hành nghệ tại một cơ sở khám
+L6 |[THOIGIAN ĐK | 5ô | Ì - Í hạnh, chữa bệnh khi thực hiện việc _
+è khám bệnh, chữa bệnh theo hợp
+ụ đồng giữa các cơ sở khám bệnh,
+n chữa bệnh với nhau thì không ghi
+s các chỉ tiêu I6, l7 và 18.
+, Thời gian làm việc ghi theo thời
+: gian đăng ký hành nghề đăng tải
+Ù trên Công thông tin điện tử của Bộ
+Y tế hoặc Trang thông tin điện tử
+của Sở Y tế, không ghi thời gian
+trực: -
+- Định dạng: HHMM-HHMM (HH
+là giờ, MM là phút). Ví dụ: làm
+việc từ 8 giờ đến 12 giờ thì ghi
+"0800-1200"
+17 | THOIGIAN_NGAY | Chuỗi | 200 |- Trường hợp thời gian lâm việc
+— của các ngày trong tuân khác nhau
+hoặc các khoảng thời gian làm việc
+không liên tục trong ngày thì ghi
+lần lượt từng khoảng thời gian làm
+việc của từng ngày.Ví dụ: thứ 2
+làm việc từ 8 giờ đến 15 giờ, thứ 3
+làm việc từ 7 giờ đến 11 giờ, thứ 4
+làm việc từ 8 giờ đến 1] giờ và từ
+14 giờ đến 17 giờ thì ghi là
+"T20800-1500;T30700-
+I100;T40800-1100;T41400-1700”
+#
+38
+: Kích
+ạng | ,⁄.
+tôi đa
+- Người tham gia vảo quá trình
+khám bệnh, chữa bệnh nhưng
+không phải cấp giấy phép hành
+nghè: ghi theo phân công của người
+chịu trách nhiệm chuyên môn.
+Ngày làm việc trong tuân ghi theo
+thời gian đăng ký hành nghề đăng
+tải trên Công thông tin điện tử của
+Bộ Y tế hoặc Trang thông tin điện
+tử của Sở Y tế, không ghi thời gian
+trực:
+- Cách ghi gồm 02 ký tự là chữ "T"
+THOIGIAN TUAN | Chuỗi | 200 | Yà Số tương ứng, riêng Chủ nhật là
+— CN”. Ví dụ: chỉ làm việc các ngày
+thứ 2, thứ 3, thứ 5 thì ghi
+"T2T315"
+: - Người tham gia vào quá trình
+: khám bệnh, chữa bệnh nhưng
+F không phải cấp giấy phép hành
+» nghề: ghi theo phân công của người
+h chịu trách nhiệm chuyên môn.
+Ế. Mã các cơ sở khám bệnh, chữa
+n bệnh khác nơi người hành nghề
+„| 19|CSKCB KHAC Chuỗi | 30 | đăng ký làm việc (nếu có), các mã
+cơ sở khám bệnh, chữa bệnh cách
+nhau bằng dẫu chấm phầy ":"
+- - Mã cơ sở khám bệnh, chữa bệnh
+chuyên giao dịch vụ kỹ thuật (nếu
+x: có).
+20|CSKCB_CGKT Chuỗi 5 - Cơ sở khám bệnh, chữa bệnh
+chuyển giao dịch vụ kỹ thuật không
+ghi chỉ tiêu này.
+- Ngày và sô, ký hiệu của văn bản
+giao thực hiện chuyển giao kỹ thuật
+của người chịu trách nhiệm chuyên
+môn kỹ thuật của cơ sở khám bệnh,
+21|QD_CGKT Chuỗi | 50 |chữa bệnh nơi chuyển giao kỹ
+thuật, phí theo định dạng
+YYYYMMDD Z2 (trong đó
+YYYMMDD là 4 ký tự năm + 2 ký
+tự tháng + 2 ký tự ngày, Z là số, ký
+⁄
+39
+_Í"
+TT Chỉ tiêu †!* | thước Diễn giải
+dạng | ,z.
+(ôi đa
+hiệu quyêt định).
+- Cơ sở khám bệnh, chữa bệnh
+chuyên giao địch vụ kỹ thuật không
+h1 chỉ tiêu này.
+- Trường hợp tạo lập danh mục sau
+khi ký hợp đồng lần đầu: ghi ngày
+hợp đồng có hiệu lực.
+| - Trường hợp cập nhật, điều chỉnh
+trong quá trình thực hiện hợp đồng:
+ghi thời điểm gửi văn bản thông báo
+22 |TU NGAY Chuỗi đến cơ quan bảo hiểm xã hội hoặc
+ngày cơ sở khám bệnh, chữa bệnh đề
+: nghị trên văn bản thông báo nếu thời
+điểm đề nghị áp dụng sau ngày nhận
+được văn bản, định dạng gôm 8 ký
+về tự (4 ký tự năm + 2 ký tự tháng + 2
+¬ ký tự ngày).
+h Chỉ ghi khi cập nhật, điêu chỉnh
+thông tín của nhân lực khám bệnh,
+ĐỘ chữa bệnh hoặc ngừng khám bệnh,
+£ 23|DEN NGAY Chuỗi chữa bệnh: ghi thời điểm ngừng áp
+" dụng, định dạng gồm 8§ ký tự (4 ký
+: tự năm + 2 ký tự tháng + 2 ký tự
+ngà
+_
+Ghỉ chú: trường hợp có thay đổi thông tin danh mục gửi bảng cập nhật
+gôm 02 dòng đữ liệu, trong đó dòng thứ nhất ghỉ thông tin cũ và DEN_NGAY là
+ngày ngừng áp dụng, dòng thứ 2 ghỉ thông tin thay đổi và TU_NGAY là ngày bắt
+đâu áp dụng, để trồng chỉ tiêu DEN_NGAY.
+⁄Z
+40
+Mẫu số 03/DM
+Danh mục thuốc, máu, chế phẩm máu áp dụng trong thanh toán bảo
+hiểm y tế
+: Kích
+dạng | ,;.
+tôi đa
+[1J5T | $S | 6 |Stứu
+Mã thuộc, máu, chê phâm máu ghi
+3176/QĐ-BYT của Bộ Y tế
+- Tên hoạt chât hoặc thành phân.
+- Đối với thuốc tự bào chế, pha
+3 |TEN HOAT CHAT | Chuỗi | 1024 | °hế: ghi các hoạt châUthành phân,
+| — — cách nhau băng dâu phây ",".
+| - Đối với máu, chế phẩm máu:
+không ghi chỉ tiêu này.
+_ - Tên thuôc ghi theo hướng dân tại
+Quyết định số 3176/QĐ-BYT của
+4 |TEN_THUOC Chuỗi | 1024 | Bộ Y tế.
+| - Tên máu, chế phẩm máu: ghi
+theo quy định của Bộ Y tế.
+DON VỊ TINH
+- Hàm lượng của thuôc hoặc thê tích
+_ HAM._LUONG Chuỗi | 1024 | thực của máu,chếphâmmáu.
+— - Đôi với các loại khí y tê, vị thuôc
+cô truyền: không ghi chỉ tiêu này.
+. - Đường dùng của thuôc hoặc
+máu, chế phầm máu. : :
+7|DUONGDUNG |Chuỗi| 255 | Lrường hợp thuốc có nhiêu
+— đường dùng thì ghi các dòng thông
+tin của thuốc tương ứng với mỗi
+đường dùng.
+- Mã đường dùng theo danh mục
+dùng chung do Bộ Y tế ban hành.
+MA_DUONG_DUNG | Chuỗi | 10 |? Tường hợp thuốc có nhiều
+_ — đường dùng thì ghi các dòng thông
+tin của thuốc tương ứng với mỗi
+đường dùng.
+- Dạng bào chê của thuôc ghi theo
+hướng dẫn tại Quyết định số
+DANG BAO CHE_ | Chuỗi | 1024 |3176QĐ-BYT.
+- Đối với máu, chế phẩm máu:
+không ghi chỉ tiêu này. :
+SO DANG KY Sô đăng ký ghi theo hướng dẫn tại
+47
+41
+: Kích
+TT Chỉ tiêu Định | trước Diễn giải
+đậNE | tái đạ
+LÍ | |  |Quy£đnhsô3176QĐ-BYT
+
+LÍ | 30 LƯƠNG Số mN thâu hoặc hình thức mua săm khác
+- Đơn giá ghi theo kêt quả trúng
+thâu hoặc hình thức mua sắm
+
+khác, tương ứng với đơn vị tính.
+
+12 |DON GIA Sô 15. |- Đôi với thuộc do cơ sở khám
+bệnh, chữa bệnh tự bào chế, chế
+biên: là giá do cơ sở khám bệnh,
+chữa bệnh xây dựng và phê duyệt.
+
+: Đơn giá thanh toán bảo hiểm y tê
+
+13 |DON_GIA BH Sô ghi theo hướng dân tại Quyêt định
+sô 3176/QĐÐ-BYT
+
+QUY CACH Chuỗi | 1024 "si cách đóng gói; chỉ ghi đôi với
+| NHA_§X 1024
+: NUOC §X
+2 NHA_THAU 1024 Tên nhà thâu hoặc tên đơn vị cung
+| : - Thông tin thâu ghi theo hướng dẫn
+TT_THAU Chuỗi 50_ |tại Quyêt định 3176/QĐ-BYT; chỉ
+ghi đôi với thuôc.
+Thời điểm có hiệu lực hợp đông
+Ấy cung ứng, ghi theo định dạng 8 ký
+TU_NGAY_ HD Chuỗi tự (4 ký tự năm + 2 ký tự tháng +
+2 ký tựngà
+. Thời điêm hệt hiệu lực của hợp
+nB T: đông cung ứng, ghi theo định dạng
+
+20 |DEN NGAY_HD Chuỗi 8 ký tự (4 ký tự năm + 2 ký tự |
+tháng + 2 ký tự ngày).
+
+MA CSKCB Mã cơ sở khám bệnh, chữa bệnh
+Cách ghi loại thuôc “I”: tân dược;
+“2”: chê phâm; “3”: vị thuôc; “4”:
+: phóng xạ; “5”: tân dược tự bảo
+
+22 |LOẠI_THUOC Sô 2 chê; “6ó”: chề phâm tự bảo chê;
+. dược liệu; “8”: vị thuôc tự
+bào chê, ““9”: máu, “10”: chê phâm
+máu
+
+: Cách ghi loại thâu “I”: thâu tập "
+
+23 |LOAI THAU Sô trung; “2”: thâu riêng tại cơ Sở
+
+khám bệnh, chữa bệnh; “3”: tự pha
++
+42
+. Kích `
+dạng | ,¿.
+_— tôi đa
+chê, bào chê, chê biên; “4”: mua
+sắm theo Điều 49 Nghị định số
+188/2025/NĐ-CP; “5”: mua sắm
+theo khoản 4 Điều 80 Nghị định số
+214/2025/NĐ-CP; “6”: tùy chọn
+mua thêm; ““7”: nhận điều chuyên,
+điều tiết thuốc
+- Cách ghi hình thức thâu “1”: đâu
+thầu rộng rãi; “2”: đấu thầu hạn
+chế; “3”: chỉ định thầu; “4”: chào
+hành cạnh tranh; “Š”': mua sắm trực
+tiếp; “6°: lựa chọn nhà thầu trong
+24 | HT THAU Số trường hợp đặc biệt; “7”: đàm phán
+giá; “§”: chào giá trực tuyến; “09;
+mua sắm trực tuyến).
+- - Không ghi chỉ tiêu này nêu
+? LOAI_THAU = 3 hoặc 4 hoặc 5
+: hoặc 7.
+: Mã dịch vụ kỹ thuật có sử dụng
+thuốc phóng xạ, chất đánh dấu.
+I Ghi 07 ký tự đầu của mã dịch vụ
+Xe kỹ thuật theo danh mục dùng
+23 |MA DVKT Chuối | 1024 chung do Bộ Y tế ban hành.
+Trường hợp thực hiện nhiều dịch |
+vụ kỹ thuật phi các mã cách nhau
+bằng dấu châm phây ";"
+Tiêu chuân chât lượng hoặc sô
+26 | TCCL Chuẩi| 50 công bố tiêu chuẩn chất lượng đối
+với dược liệu theo quy định của
+Bộ Y tế
+Cách ghi bộ phận sử dụng của vị
+h thuôc, dược liệu “lI”: rẻ; “2”: thân
+Z7|BO PHAN VI Số, rễ; “3”: quả; “4”: hạt; “5°: vỏ; “6”:
+khác
+Mã phương pháp chê biên vị thuôc
+.: cô truyền theo danh mục dùng
+30 |PP_CHEBIEN Chuỗi | 102 [+ nợ Ảo Bộ Y tế ban hành. Trường
+hợp thực hiện nhiều phương pháp
+¿-
+43
+: : Kích
+dạng | ,¿.
+tôi đa
+| CC | | la@mmk CS
+dấu chấm phầy ":",
+Tình trạng vị thuộc, dược liệu khi
+31 ÍMA DL NHAP Chuỗi 3 mua sắm theo : Danh mục , mã
+— — phương pháp chê biên vị thuôc y
+học cô truyền do Bộ Y tế ban hành.
+Trạng dược liệu được cơ sở khám
+bệnh, chữa bệnh trực tiếp chế biến
+_ | theo Danh mục mã phương pháp
+z: chê biên vị thuộc y học cô truyền
+32 | MA_DL_CB Chuối | 3 Íqdo Bộ V tế ban hành. Trường hợp
+cơ sở khám bệnh, chữa bệnh
+không chế biến vị thuốc: không
+ghi chỉ tiêu này.
+¿ ~ với vị thuôc, được liệu
+. : £ Tỷ lệ hao hụt do bảo quản, cân
+Trường hợp nhận thuôc chuyên,
+t điều tiết đến từ cơ sở khám bệnh,
+35 | MA_CSKCB_THUOC | Chuỗi 5 chữa bệnh khác thì ghi C.XXXXX
+: k (XXXXX là mã cơ sở khám bệnh,
+: chữa bệnh nơi chuyển thuốc đi)
+Định dạng gôm 8 ký tự (4 ký tự
+năm + 2 ký tự tháng + 2 ký tự
+ngày).
+- Trường hợp tạo lập danh mục sau
+khi ký hợp đồng lần đầu: phi ngày
+hợp đồng có hiệu lực nhưng không
+sớm hơn thời điểm có hiệu lực của
+hợp đồng mua sắm hoặc thời điểm
+T: mua sắm theo quy định tại Điêu 49
+36 |TƯ NGAY Chuối Nghị định số 188/2025/NĐ-CP
+hoặc khoản 4 Điều 80 Nghị định "
+số 214/2025/NĐ-CP.
+- Trường hợp cập nhật, điều chỉnh
+trong quá trình thực hiện hợp
+đồng: ghi thời điểm gửi văn bản
+thông báo đến cơ quan bảo hiểm xã
+hội hoặc ngày cơ sở khám bệnh,
+chữa bệnh đê nghị trên văn bản
+⁄
+44
+: Kích :
+dạng | ,:.
+tôi đa
+
+thông báo nêu thời điêm đề nghị áp
+
+dụng sau ngày nhận được văn bản.
+
+- Trường hợp mua sắm thuốc để
+
+cấp cứu người bệnh trong tình
+
+trạng cấp cứu theo quy định tại
+
+điểm đ khoản 1 Điều 78 và khoản
+
+4 Điều 8§%0 Nghị định số .
+| 214/2025/NĐ-CP: ghi ngày trên
+| hóa đơn của cơ sở khám bệnh,
+
+chữa bệnh.
+
+Chỉ ghi khi cập nhật, điêu chỉnh
+
+thông tin hoặc ngừng sử dụng: ghi
+
+37 |DEN NGAY Chuỗi thời điểm ngừng áp dụng, định
+
+dạng gồm 8 ký tự (4 ký tự năm + 2
+
+ký tự tháng + 2 ký tự ngà
+tý, # Ghỉ chú: trường hợp có thay đổi thông tin danh mục gửi bảng cập nhật
+tấn gốm 02 dòng đữ liệu, trong đó dòng thứ nhất ghỉ thông tin cũ và DEN_NGAY là
+"= ngày ngừng áp dụng, dòng thứ 2 ghủ thông tin thay đổi và TU_NGAY là ngày bắt
+" đâu áp dụng, đề trồng chỉ tiêu DEN_NGAY.
+
+⁄#
+45 .
+Mẫu số 04/DM
+| Danh mục thiết bị y tế áp dụng trong thanh toán bảo hiểm y tế
+nn TRỢ mm
+TT Chỉ tiêu đang | thước Diễn giải
+ạng | ,¿. :
+(ôi đa
+| IISTT  _
+Mã theo danh mục dùng chưng do Bộ
+m: tế ban hành đối với thiết bị y tê ban hành
+2|MA_ VAT TU Chuối kèm theo các Thông tư số 04/2017/TT-
+BYT và 24/2025/TT-BYT
+Tên nhóm thiệt bị y tế theo quy định tại
+Thông tư số 24/2025/TT-BYT
+X: Tên thương mại ghi theo quyêt định
+nN Mã hiệu ghi theo hướng dẫn tại
+Quyết định 3176/QĐ-BYT
+Sô lưu hành của thiết bị y tê theo
+S, : 07/2025/NĐ-CP
+¿ . Câu hình, tính năng kỹ thuật cơ bản
+.7|TINHNANG KT | Chuỗi của thiết bị y tế (ví dụ: kích thước,
+` ; cầu tạo, vật liệu...)
+_ _'8|QUY CACH  |Chuối| 1024 |Quycáchđónggi |
+) ¡10 | NUOC SX Tên nước sản xuât
+DON_VỊ TINH
+- Đơn giá phi theo kêt quả trúng
+thầu hoặc hình thức mua sắm khác,
+tương ứng với đơn vị tính
+12|DON_ GIA Số - Trường hợp thiết bị y tế do cơ sở
+khám bệnh, chữa bệnh tự sản xuất:
+là giá do cơ sở khám bệnh, chữa
+bệnh xây dựng và phê duyệt.
+Đơn giá thanh toán bảo hiêm y tê
+3176/QĐ-BYT
+Tỷ lệ thanh toán bảo hiêm y tê đôi
+với thiết bị y tế có quy định tỷ lệ
+(⁄%), biểu thị bằng số nguyên
+14 | TYLE_TT_BH Số 3 _ | dương. Ví dụ: tỷ lệ thanh toán của |
+thiết bị y tế là 50% thì ghi là 50,
+thiết bị y tế không quy định tỷ lệ
+thanh toán thì ghi 100.
+#
+: Kích
+dạng | ,¿.
+tôi đa
+Sô lượng theo kêt quả trúng thâu -
+|l5|sOtUONG - j số | 10 ly Nai hứemaamMMe CC
+Số lân sử dụng của thiệt bị y tê tái sử
+16 | DINH MUC Số | 4 | dụng (nêu có). Ví dụ: Băng đạn dùng
+— cho dụng cụ khâu cắt nội soi đa năng
+sử dụng 04 lần thì ghi là “4”
+x: Thông tin thâu ghi theo hướng dân
+Thời điêm có hiệu lực hợp đông
+x: cung ứng, ghi theo định dạng 8 ký
+19|TU NGAY_HD Chuỗi tự (4 ký tự năm + 2 ký tự tháng + 2
+ký tự ngày)
+Thời điêm hệt hiệu lực của hợp
+Ä: đông cung ứng, ghi theo định dạng
+: 20 DEN NGAY HD | Chuỗi § ký tự (4 ký tự năm + 2 ký tự tháng
+ó : + 2 ký tự ngày)
+M,
+" Cách ghi loại thâu “I”: thâu tập
+: : trung; “2”: thầu riêng tại cơ sở
+" 4 khám bệnh, chữa bệnh; “3”: tự sản
+' xuất; “4”: mua sắm theo Điều 49
+: 22 |LOAI THAU Số 2 Nghị định số 188/2025/NĐ-CP;
+“5”: mua sắm theo khoản 4 Điều 80
+Nghị định số 214/2025NĐ-CP;
+“6”: tùy chọn mua thêm; “7”: nhận
+điều chuyên thiết bị y tế
+- Cách phi hình thức đâu thâu “l”:
+đâu thầu rộng rãi; “2”: đấu thầu hạn
+chế; “3”: chỉ định thầu; “4”: chào
+hành cạnh tranh; “Š”': mua sắm trực
+£ tiếp; “6”: lựa chọn nhà thâu trong
+Z3 |HH_THAU 5Ô | ^ | trường hợp đặc biệt, “7°: đảm phán
+giá; “8”: chào giá trực tuyến; “9:
+mua sắm trực tuyến).
+- Trường hợp LOAI_ THAU =3 hoặc 4
+hoặc 5 hoặc 7: không øhi chỉ tiêu này.
+Trường hợp nhận thiết bị y tê thuộc
+X: hạm vi thanh toán bảo hiêm y tê
+24| MA_CSKCB_THYT | Chuôi ) điều chuyển từ cơ sở khám bệnh,
+chữa bệnh khác theo quy định để
+⁄Z
+47
+: Kích
+dạng | ,:.
+tôi đa
+điều trị cho người bệnh thì ghi
+C.XXXXX (XXXXX là mã cơ sở
+khám bệnh, chữa bệnh nơi chuyển
+thiết bị y tế đi
+Định dạng gôm 8 ký tự (4 ký tự năm
++ 2 ký tự tháng + 2 ký tự ngày).
+- Trường hợp lập danh mục khi ký
+hợp đồng lần đầu: ghi ngày hợp
+đồng có hiệu lực nhưng không sớm
+hơn thời điểm có hiệu lực của hợp
+đồng mua sắm hoặc thời điểm mua
+sắm theo quy định tại Điều 49 Nghị
+định số 188/2025/NĐ-CP hoặc
+khoản 4 Điều 80 Nghị định số
+214/2025/NĐ-CP.
+: X: - Trường hợp cập nhật, điêu chỉnh
+9 Z5 [1U NGÀY Chuổi trong quá trình thực hiện hợp đồng:
+^ phi thời điểm gửi văn bản thông báo
+EỘ đến cơ quan bảo hiểm xã hội hoặc
+T ngày cơ sở khám bệnh, chữa bệnh đề
+. nghị trên văn bản nếu thời điểm đề
+x nghị áp dụng sau ngày nhận văn bản.
+nh - Trường hợp mua sắm thiết bị y tế để
+cấp cứu người bệnh theo quy định tại
+điêm đ khoản I Điêu 78 và khoản 4
+Điều 80 Nghị định số 214/2025/NĐ-
+CP: phi ngày trên hóa đơn của cơ sở
+khám bệnh, chữa bệnh.
+Chỉ ghi khi cập nhật, điêu chỉnh
+NA Tản hưu
+26|DEN_NGAY Chuỗi thời điểm ngừng áp dụng, định dạng
+gồm 8 ký tự (4 ký tự năm + 2 ký tự
+' tháng + 2 ký tự ngày).
+__ Ghỉ chú: trường hợp có thay đồi thông tin danh mục gửi bảng cập nhật
+gốm 02 dòng dữ liệu, trong đó dòng thứ nhất ghỉ thông tin cũ và DEN_NGAY là
+ngày ngừng áp dụng, dòng thứ 2 ghỉ thông tin thay đối và TU_NGAY là ngày bắt
+đâu áp dụng, để trồng chỉ tiêu DEN_NGAY.
+48 c
+Mẫu số 05/DM
+Danh mục dịch vụ khám bệnh, chữa bệnh áp dụng
+trong thanh toán bảo hiểm y tế
+: Kích
+mR.. .
+dạng | ,¿..
+tôi đa
+6 _ | Số thứ tự
+Mã dịch vụ khám bệnh, chữa
+x: bệnh ghi theo hướng dân tại
+MA_DỊCH_VỤ Chuôi| 20 | yết định số 3176/QĐ-BYT
+của Bộ Y tế
+Tên dịch vụ dịch vụ kỹ thuật
+được cấp có thấm quyền phê
+R: duyệt thực hiện hoặc tên giường
+2|TEN_DKH_ VU Chuôi bệnh, khám bệnh theo danh mục
+dùng chung do Bộ Y tế ban
+hành.
+- : Tên dịch vụ phê duyệt giá tại
+q quyết định/nghị quyết của cấp
+` có thầm quyền hoặc tên giường
+- bệnh theo khoa, khám bệnh theo
+"¬. danh mục dùng chung do Bộ Y
+tế ban hành
+Lưu ÿ-
+: ° - Đối với dịch vụ kỹ thuật,
+3| TEN_DVKT GIA Chuỗi trường hợp cân phi rõ vị trí,
+— — phương pháp thực hiện hoặc
+phân biệt các mức giá khác
+nhau thì sau tên dịch vụ kỹ thuật
+ghỉ phần mô tả chỉ tiết trong
+ngoặc vuông [ ].
+- Đối với dịch vụ kỹ thuật sử
+dụng phương pháp vô cảm gây
+tê, bố sung cụm từ "{[gây tê]"
+sau tên dịch vụ.
+Đơn giá dịch vụ khám bệnh,
+chữa bệnh thanh toán bảo hiêm
+4|DON_GIA Số 1S |y tế chưa bao gồm chỉ phí của
+thuôc phóng xạ và chât đánh
+dấu. "
+: Ngày và sô, ký hiệu của quyêt
+5| QUY_TRINH Chuỗi | 50 | định ban hành Quy trình chuyên
+môn kỹ thuật của người đứng
+Van
+49
+: Kích
+đạng | ,¿.
+tôi đa
+đâu cơ sở khám bệnh, chữa
+bệnh, trường hợp cơ sở khám
+bệnh, chữa bệnh không ban
+hành thì ghỉ theo quyết định của
+Bộ Y tế, ghi theo định dạng
+YYYYMMDD Z (trong đó
+YYYYMMDD là 4 ký tự năm +
+2 ký tự tháng + 2 ký tự ngày, Z
+là số, ký hiệu của quyết định)
+Llmmmene [3 |: Ghi
+— — hợp đông chuyên giao kỹ thuật
+Mã cơ sở khám bệnh, chữa bệnh
+chuyển giao dịch vụ kỹ thuật
+(nêu có), chỉ ghi đối với cơ sở
+7| CSKCB_CGKT Chuỗi| 5 |khám bệnh, chữa bệnh nhận
+: _ chuyên giao dịch vụ kỹ thuật từ
+Ẵ D cơ sở khám bệnh, chữa bệnh
+: khác
+h Mã cơ sở khám bệnh, chữa bệnh
+tô thực hiện dịch vụ cận lâm sảng
+‡ CSKCB_CLS Chuối| 5 (nếu có), chỉ ghi đối với cơ sở
+khám bệnh, chữa bệnh chuyển _
+, dịch vụ cận lâm sàng
+Ngày và số, ký hiệu của quyết
+: định phê duyệt danh mục kỹ
+thuật trong khám bệnh, chữa
+bệnh thực hiện tại cơ sở khám
+z- bệnh, chữa bệnh của câp có
+2|D_DVKT Chuối | 30 thầm quyên, ghi theo định dạng
+YYYYMMDD Z (trong đó
+YYYYMMDD là 4 ký tự năm
++ 2 ký tự tháng + 2 ký tự ngày,
+Z là số, ký hiệu của quyết định
+- Ngày và sô, ký hiệu của quyêt
+định/nghị quyết phê duyệt giá
+thực hiện tại cơ SỞ, khám bệnh,
+1: chữa bệnh của câp có thâm "¬
+¡0 |QD_PD_GIA Chuỗi | 50 | vận ghỉ theo đị nh đạng
+YYVYMMDD Z (trong đó
+YYYYMMDD là 4 ký tự năm +
+2 ký tụ tháng + 2 ký tự ngày, Z
+: 50
+, Kích
+dạng | :.
+tôi đa
+là sô, ký hiệu của quyêt định).
+- Trường hợp cơ sở khám bệnh,
+chữa bệnh tư nhân để nghị
+thanh toán theo giá của cơ sở
+khám bệnh, chữa bệnh công lập:
+ghi ngày ban hành, số và ký
+hiệu quyết định phê duyệt giá,
+mã của cơ sở khám bệnh, chữa
+bệnh công lập, cách nhau bằng
+dấu “_”,
+- Trường hợp dịch vụ cận lâm
+sảng chuyền thực hiện tại cơ Sở
+y tê khác thì ghi sô, ký hiệu của
+văn bản phê duyệt giá tại nơi
+thực hiện dịch vụ kỹ thuật.
+: F - Trường hợp thực hiện dịch vụ
+h ớ kỹ thuật theo hợp đồng chuyên
+: glao kỹ thuật, cơ sở khám bệnh,
+ï chữa bệnh nhận chuyển giao ghi
+: số, ký hiệu của văn bản phê duyệt
+: giá của cơ sở khám bệnh, chữa
+` bệnh thực hiện chuyên giao.
+ở E1 |GHI CHU Chuỗi Ghi theo văn bản phê duyệt giá
+Mã thuôc phóng xạ hoặc chât
+12 | MA_THUOC Chuỗi | 15 | đánh dấu theo danh mục dùng
+chung do Bộ Y tế ban hành ¬
+13
+x: Sô đăng ký của thuôc phóng xạ
+:
+X- Đơn vị tính của của thuôc
+Thông tin thâu của thuôc phóng |
+TT _THAU Chuỗi | 1024 |X# hoặc chất đánh dâu theo
+— hướng dân tại Quyết định sô
+3176/QĐ-BYT
+Ậ Đơn giá của thuôc phóng xạ
+DON_GIA_THUOC Sô hoặc chất đánh dấu "
+Định mức sử dụng chât đánh
+18| DM_NSX_CDD Số 15 | dấu của nhà sản xuất đối với
+từng dịch vụ kỹ thuật
+19 Định mức sử dụng thực tế bình
+Z
+3] :
+. Kích
+đạng | ,:..
+tôi đa v
+mw quân của chât đánh dâu theo
+quy định của Bộ Y tế
+Liêu sử dụng bình quân của
+20 |LIEU BQ PX Số 8  l|thuốc phóng xạ sử dụng trong
+dịch vụ kỹ thuật.
+của thuôc phóng xạ
+- Thành tiên chi phí thuốc
+phóng xạ, được tính bằng
+DON_GIA _THUOC của thuốc
+phóng xạ nhân VỚI
+LIEU BQ PX chia cho
+22 | THANH TIEN THUOC| Số ISễ | TUTHUCTE BQ PX.
+- Thành tiền chi phí chất đánh
+dấu được tính bằng
+. _ DON_ GIA_THUOC của chất
+Ẫ : đánh dâu nhân VỚI
+n DM THUCTE CDD.
+- Giá thanh toán bảo hiêm y tế
+Đị bằng DON_GIA đối với dịch vụ
+` khám bệnh, chữa bệnh không sử
+m ` dụng thuốc phóng xạ, chất đánh
+: dấu.
+£ - Giá thanh toán bảo hiêm y tê
+23 | GLA THANH TOAN Số 1§ bằng DON GIA cộng với
+THANH _ TIEN THUOC của
+thuốc phóng xạ, chất đánh dấu
+đối với dịch vụ kỹ thuật có sử
+dụng thuốc phóng xạ, chất đánh
+ị dẫu.
+- Trường hợp tạo lập danh mục
+sau khi ký hợp đồng lần đầu:
+ghi ngày hợp đồng có hiệu lực.
+- Trường hợp cập nhật, điều
+chỉnh trong quá trình thực hiện
+24 | TU NGAY Chuỗi hợp đồng: ghi thời điểm gửi văn
+bản thông báo đến cơ quan bảo "¬
+hiểm xã hội hoặc ngày cơ SỞ
+khám bệnh, chữa bệnh đê nghị
+trên văn bản thông báo nếu thời
+điểm đề nghị áp dụng sau ngà
++
+. 32
+Định Kích
+TT Chỉ tiêu PP | thước — Diễn giải
+dạng | .:. .
+tôi đa
+nhận được văn bản, định dạng
+gồm 8 ký tự (4 ký tự năm + 2 ký
+tự tháng + 2 ký tự ngày).
+Chỉ phi khi cập nhật, điêu chỉnh
+thông tin hoặc ngừng sử dụng: "
+Z: phi thời điểm ngừng áp dụng,
+: 25|DEN NGAY Chuôi định dạng gồm 8 ký tự (4 ký tự
+năm + 2 ký tự tháng + 2 ký tự
+ngả
+MA CSKCB Mã cơ sở khám bệnh, chữa bệnh _
+Ghỉ chú: trường hợp có thay đổi thông tin danh mục gửi bảng cập nhật gôm 02
+dòng dự liệu, trong đó dòng thứ nhát ghỉ thông tin cũ và DEN_NGAY là ngày
+ngưng áp dụng, dòng thứ 2 ghỉ thông tin thay đôi và TU_NGAY là ngày bắt đâu
+áp dụng, đê trông chỉ tiêu DEN_NGAY.
+Ẫ ằ _
+:
+33
+Mẫu số 06/DM
+Danh mục thiết bị y tế để thực hiện dịch vụ kỹ thuật áp dụng trong
+thanh toán báo hiểm y tế
+"¬..
+TT Chỉ tiêu ° thước Diễn giải
+dạng | ,;.
+tôi đa
+_I1JST | Số | 10 |Stú,„y |
+Model của thiết bị y tế
+_=
+Tên nước sản xuất ¡
+_ 6|NAMSX | Số | 4 |Nămsảnxp
+Mã máy thực hiện dịch vụ cận lâm
+£ sàng, phầu thuật, thủ thuật, ghi theo
+MA MAY Sô hướng dẫn tại Quyết định số
+3176/QĐÐ-BYT
+Z: Sô lưu hành của thiệt bị y tê theo quy :
+` : - Chỉ ghi đôi với thiệt bị y tê có hợp
+: đồng thuê, mua trả chậm, trả dần hoặc
+T: mượn.
+: 10 P_1U Chuối - Thời điểm có hiệu lực trên hợp đồng,
+: phi theo định dạng § ký tự (4 ký tự
+„ ? năm + 2 ký tự tháng + 2 ký tự ngày).
+- Chỉ ghi đôi với thiệt bị y tÊ có hợp
+đồng thuê, mua trả chậm, trả dần hoặc
+mượn.
+HD_DEN Chuỗi - Thời điểm hết hiệu lực trên hợp
+đồng, ghi theo định dạng 8 ký tự (4 ký
+tự năm + 2 ký tự tháng + 2 ký tự
+ngày).
+- Trường hợp tạo lập danh mục sau khi
+ký hợp đồng lần đầu: ghi ngày hợp
+đồng có hiệu lực.
+- Trường hợp cập nhật, điều chỉnh
+trong quá trình thực hiện hợp đồng:
+X: + Đôi với thiệt bị y tê phải kiêm định,
+L2 | TƯ NGAY Chuối thiết bị y tế bức xạ, chiếu xạ, thiết bị _
+X-quang chẩn đoán: ghi thời điểm đề
+nghị thực hiện nằm trong thời gian
+máy đủ điều kiện sử dụng.
++ Đối với thiết bị y tế còn lại: ghi thời
+điểm gửi văn bản thông báo đến cơ
+/⁄Z
+54
+. Kích
+đạng | ,:.
+tôi đa
+
+quan bảo hiểm xã hội hoặc ngày cơ sở
+khám bệnh, chữa bệnh đề nghị trên văn
+bản thông báo nếu thời điểm đề nghị áp
+dụng sau ngày nhận được văn bản, định
+dạng gồm 8 ký tự (4 ký tự năm + 2 ký
+
+tự tháng + 2 ký tự ngày).
+- Đôi với thiệt bị y tê phải kiêm định;
+thiết bị y tế bức xạ, chiếu xạ, thiết bị
+X-quang chân đoán: ghi thời điểm
+cuối cùng thiết bị y tế đủ điều kiện sử
+dụng, định dạng gồm 8 ký tự (4 ký tự
+
+x- năm + 2 ký tự tháng + 2 ký tự ngảy).
+13 [DEN NGAY | Chuối - Đối với thiết bị y tế còn lại: chỉ ghỉ
+. khi cập nhật, điều chỉnh thông tin hoặc
+ngừng sử dụng thì ghi thời điểm
+_ ngừng áp dụng, định dạng gồm 8 ký tự
+: (4 ký tự năm + 2 ký tự tháng + 2 ký tự
+ngày).
+MA CSKCB Mã cơ sở khám bệnh, chữa bệnh
+ị . — Ghỉ chủ: trường hợp có thay đổi thông tin danh mục gửi bảng cập nhật
+: gồm 02 dòng đữ liệu, trong đó dòng thứ nhất ghỉ thông tin cũ và DEN_NGAY là
+ngày ngừng áp dụng, dong thư 2 ghỉ thông tin thay đổi và TU_NGAY là ngày bắt
+đâu áp dụng, để trồng chỉ tiêu DEN_NGAY. |
+_ ⁄

@@ -2,7 +2,7 @@
    Dữ liệu: data/*.js do tools/build.py sinh từ văn bản Bộ Y tế (nguon/raw) + sản phẩm MMH (nguon/mmh). */
 (function () {
   'use strict';
-  var VER = '2.5';
+  var VER = '2.6';
   var M = window.MW_META;
   var CK = { mat: { name: 'Nhãn khoa', full: 'Nhãn khoa (Mắt)', ch1: '14. MẮT', ch2: '9. Mắt' },
              rhm: { name: 'Nha khoa', full: 'Nha khoa · Răng hàm mặt', ch1: '16. RĂNG HÀM MẶT', ch2: '11. Mũi họng miệng' } };
@@ -531,33 +531,7 @@
       '<li>Kỹ thuật thực hiện ở nhiều chuyên khoa áp dụng giá theo chuyên khoa thực hiện.</li></ul><p class="small mute">Nguồn: Luật BHYT (VBHN 2026), TT 35/2016/TT-BYT (VBHN 17/VBHN-BYT 31/12/2024), TT 04/2017/TT-BYT (VBHN 14/VBHN-BYT 19/8/2025). <a href="#/' + ck + '/vb">Danh sách văn bản</a></p>';
   }
 
-  /* ---------- Văn bản ---------- */
-  var DOCS = [
-    ['Danh mục kỹ thuật', [
-      ['TT 23/2024/TT-BYT', '18/10/2024', 'Ban hành Danh mục kỹ thuật trong khám bệnh, chữa bệnh', 'Phụ lục 01: 19.438 kỹ thuật theo 28 chuyên khoa (Mắt 309, Răng Hàm Mặt 415), thực hiện đến hết 31/12/2027. Phụ lục 02: 9.128 kỹ thuật xếp theo hệ cơ quan, có mã liên kết về Phụ lục 01, thực hiện từ 01/01/2028. Thay TT 43/2013 và TT 21/2017.', 'nguon/raw/tt23-2024-pdf.pdf', 'Đang áp dụng'],
-      ['TT 25/2026/TT-BYT', '30/6/2026', 'Sửa đổi TT 32/2023, TT 23/2024 và một số thông tư', 'Lùi lộ trình: Phụ lục 01 đến 31/12/2027, Phụ lục 02 từ 01/01/2028. Mã kỹ thuật cột 2 Phụ lục 01 = số thứ tự kỹ thuật của TT 43/2013, TT 21/2017 (trừ mã BS_); phân loại phẫu thuật, thủ thuật TT 50/2014 tiếp tục áp dụng qua mã này. Điều 2, 3 hiệu lực 01/7/2026.', 'nguon/raw/tt25-2026.pdf', 'Đang áp dụng'],
-      ['TT 50/2014/TT-BYT', '26/12/2014', 'Phân loại phẫu thuật, thủ thuật và định mức nhân lực', 'Phân loại phẫu thuật đặc biệt, loại I–III; thủ thuật đặc biệt, loại I–III. Áp dụng qua mã kỹ thuật Phụ lục 01.', '', 'Đang áp dụng']]],
-    ['Quy trình kỹ thuật', [
-      ['QĐ 3517/QĐ-BYT', '12/11/2025', 'Hướng dẫn quy trình kỹ thuật về Mắt – Tập 1', '342 quy trình, xếp theo Phụ lục 02 TT 23/2024 (có bảng mã liên kết). Mỗi quy trình: đại cương, chỉ định, chống chỉ định, chuẩn bị (thuốc, thiết bị y tế), các bước, tai biến.', 'nguon/raw/qtkt-mat-tap1.pdf', 'Đang áp dụng', 'mat'],
-      ['QĐ 3518/QĐ-BYT', '12/11/2025', 'Hướng dẫn quy trình kỹ thuật về Mắt – Tập 2', 'Áp dụng từ 01/01/2028 (sửa bởi QĐ 1986/QĐ-BYT ngày 01/7/2026). Chưa đưa vào app.', 'nguon/raw/kcb-98755.pdf', 'Áp dụng từ 2028', 'mat'],
-      ['QĐ 3634/QĐ-BYT', '24/11/2025', 'Hướng dẫn quy trình kỹ thuật về Răng Hàm Mặt – Tập 1', '320 quy trình (hàm mặt, implant, nha chu, nội nha, chữa răng, phục hình, chỉnh nha, răng trẻ em…), có bảng mã liên kết với Phụ lục 01, 02.', 'nguon/raw/qtkt-rhm-tap1.pdf', 'Đang áp dụng', 'rhm'],
-      ['QĐ 3635/QĐ-BYT', '24/11/2025', 'Hướng dẫn quy trình kỹ thuật về Răng Hàm Mặt – Tập 2', '40 quy trình. Chưa đưa vào app.', '', '', 'rhm'],
-      ['QĐ 3207/QĐ-BYT', '29/8/2013', 'Hướng dẫn quy trình kỹ thuật chuyên ngành Răng Hàm Mặt (cũ)', '347 quy trình; MMH đã đối chiếu sản phẩm từng quy trình (dùng làm gợi ý MMH cho Răng Hàm Mặt).', 'nguon/raw/qd3207-rhm-2013.pdf', 'Tham khảo', 'rhm'],
-      ['QĐ 3906/QĐ-BYT', '12/10/2012', 'Quy trình kỹ thuật chuyên ngành Nhãn khoa (cũ)', 'Được thay thế dần bởi bộ quy trình về Mắt 2025.', '', 'Tham khảo', 'mat']]],
-    ['Bảo hiểm y tế', [
-      ['Luật BHYT (VBHN 2026)', '2008 · sửa 2024', 'Luật Bảo hiểm y tế 25/2008/QH12, sửa đổi bởi Luật 51/2024/QH15 (hiệu lực 01/7/2025)', 'Điều 21 phạm vi hưởng, Điều 22 mức hưởng, Điều 23 các trường hợp không được hưởng (thẩm mỹ; lác, tật khúc xạ từ đủ 18 tuổi; răng giả, kính mắt, mắt giả…).', 'nguon/raw/luat-bhyt-vbhn-2026.docx', 'Đang áp dụng'],
-      ['TT 35/2016/TT-BYT · 17/VBHN-BYT', '31/12/2024', 'Danh mục và tỷ lệ, điều kiện thanh toán dịch vụ kỹ thuật y tế BHYT (hợp nhất)', 'Hợp nhất TT 35/2016, TT 50/2017, TT 13/2020, TT 39/2024 (hiệu lực 01/01/2025): nguyên tắc thanh toán, nhiều can thiệp trong 1 lần mổ, gây mê chuyên khoa Mắt, danh mục 1–3.', 'nguon/raw/vbhn17-2024-dvkt.pdf', 'Đang áp dụng'],
-      ['TT 04/2017/TT-BYT · 14/VBHN-BYT', '19/8/2025', 'Danh mục và tỷ lệ, điều kiện thanh toán thiết bị y tế BHYT (hợp nhất)', 'Hợp nhất TT 04/2017 và TT 24/2025/TT-BYT (30/6/2025, hiệu lực 01/9/2025). Phụ lục 01: nhóm N05 kim, chỉ khâu, dao; N06.03 thủy tinh thể nhân tạo (3.000.000 đ); N07.03 Mắt, TMH, RHM; N08 mũi khoan, stapler…', 'nguon/raw/vbhn14-2025-vtyt.pdf', 'Đang áp dụng'],
-      ['TT 39/2024/TT-BYT', '17/11/2024', 'Sửa đổi TT 35/2016 về thanh toán dịch vụ kỹ thuật BHYT', 'Hiệu lực 01/01/2025. Nội dung đã có trong 17/VBHN-BYT.', 'nguon/raw/tt39-2024-b.pdf', 'Đang áp dụng']]],
-    ['Mua sắm, đấu thầu thiết bị y tế', [
-      ['TT 57/2025/TT-BYT', '31/12/2025', 'Hướng dẫn về phân nhóm thiết bị y tế theo tiêu chuẩn kỹ thuật, chất lượng', 'Hướng dẫn điểm d khoản 2 Điều 146 NĐ 214/2025/NĐ-CP (lựa chọn nhà thầu). Hiệu lực 15/02/2026; việc phân nhóm thực hiện từ 01/01/2027 (Điều 6). Chia 6 nhóm theo cách chứng minh tiêu chuẩn kỹ thuật (Điều 2.2: chứng nhận hợp chuẩn · kết quả đánh giá sự phù hợp · tài liệu của chủ sở hữu) và nơi cho phép lưu hành (Phụ lục 9 nước, tổ chức tham chiếu). Người đứng đầu đơn vị quyết định phân nhóm; chủ sở hữu số lưu hành chịu trách nhiệm về tài liệu chứng minh (Điều 8).', 'nguon/raw/tt57-2025-phannhom.pdf', 'Áp dụng từ 2027'],
-      ['Luật 70/2025/QH15', '14/6/2025', 'Sửa đổi, bổ sung một số điều của Luật Tiêu chuẩn và quy chuẩn kỹ thuật (68/2006/QH11, sửa bởi 35/2018/QH14)', 'Hiệu lực 01/01/2026. Căn cứ cho "chứng nhận hợp chuẩn" ở TT 57: định nghĩa (Điều 3), chứng nhận hợp chuẩn tự nguyện qua tổ chức chứng nhận (Điều 41, 44), công bố hợp chuẩn trên Cơ sở dữ liệu quốc gia (Điều 45), tổ chức đánh giá sự phù hợp và điều kiện hoạt động (Điều 50, 51), thừa nhận kết quả đánh giá của nước ngoài (Điều 57).', 'nguon/raw/luat70-2025-tcqckt.pdf', 'Đang áp dụng']]],
-    ['Giá dịch vụ', [
-      ['TT 21/2024/TT-BYT', '17/10/2024', 'Phương pháp định giá dịch vụ khám bệnh, chữa bệnh', 'Giá do cấp có thẩm quyền quyết định cho từng cơ sở; thay cơ chế giá thống nhất của TT 22/2023.', '', 'Đang áp dụng'],
-      ['QĐ 311/QĐ-BYT', '24/01/2025', 'Giá dịch vụ khám bệnh, chữa bệnh tại BV Trường ĐH Y Dược Huế', 'Phụ lục III: giá dịch vụ kỹ thuật theo tên TT 23/2024, có mã tương đương và ghi chú "chưa bao gồm…". Dùng làm giá tham chiếu trong app.', 'nguon/raw/gia-hue-311-2025.pdf', 'Tham chiếu'],
-      ['QĐ 441/QĐ-BYT', '07/02/2025', 'Giá dịch vụ khám bệnh, chữa bệnh tại BV Đại học Y Dược – ĐHQG Hà Nội', 'Bản đăng trên Thư viện Pháp luật. Dùng làm giá tham chiếu thứ hai.', 'nguon/raw/gia-tvpl-642258.pdf', 'Tham chiếu'],
-      ['TT 22/2023/TT-BYT', '17/11/2023', 'Giá dịch vụ BHYT thống nhất giữa bệnh viện cùng hạng (cũ)', 'Không còn áp dụng với cơ sở đã có quyết định giá mới.', 'nguon/raw/tt22-2023-pl.pdf', 'Hết áp dụng']]]
-  ];
+  /* ---------- Văn bản: danh sách nằm ở nguon/law/registry.json + bot dò (law.js, data/law.js) ---------- */
   /* TT 57/2025/TT-BYT: 6 nhóm (Điều 2, 4, Phụ lục) — chữ theo văn bản gốc */
   function tt57Table() {
     var R = [
@@ -595,19 +569,6 @@
       '<li>Luật cho Bộ, ngành tự quyết định thừa nhận đơn phương kết quả của tổ chức nước ngoài được công nhận theo ILAC, IAF, APAC (Điều 57.2) — chưa thấy Bộ Y tế ban hành quyết định thừa nhận CE.</li>' +
       '<li>Muốn dự gói Nhóm 1–2: cần giấy chứng nhận hợp chuẩn do tổ chức chứng nhận đã đăng ký tại Việt Nam cấp cho đúng sản phẩm dự thầu, rồi công bố hợp chuẩn.</li></ul></div></div>';
   }
-  function docsPage(ck) {
-    space(ck); setNav('vb'); title('Văn bản · ' + CK[ck].name);
-    app.innerHTML = '<div class="crumb"><a href="#/">Trang chủ</a> › <a href="#/' + ck + '">' + CK[ck].name + '</a> › Văn bản</div>' + ckBadge(ck) + '<h1 class="h1" style="margin-top:8px">Văn bản pháp quy</h1><div class="sub">Văn bản mới nhất dùng cho ' + CK[ck].name.toLowerCase() + ' · bản gốc lưu trong kho để đối chiếu</div>' +
-      DOCS.map(function (g) {
-        var L = g[1].filter(function (d) { return !d[6] || d[6] === ck; });
-        return '<h2 class="h2">' + g[0] + '</h2><div class="grid g2">' + L.map(function (d) {
-          var st = d[5] === 'Đang áp dụng' ? 'ok' : d[5] === 'Hết áp dụng' ? 'bad' : d[5] ? 'warn' : '';
-          return '<div class="card"><div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start"><div><div class="lbl">' + esc(d[0]) + ' · ' + esc(d[1]) + '</div><div style="font-weight:700;color:var(--navy);margin-top:4px">' + esc(d[2]) + '</div></div>' + (d[5] ? '<span class="chip ' + st + '">' + esc(d[5]) + '</span>' : '') + '</div><div class="small" style="margin-top:8px">' + esc(d[3]) + '</div>' + (d[4] ? '<div style="margin-top:8px"><a class="small" href="' + d[4] + '" target="_blank" rel="noopener">Mở bản lưu ↗</a></div>' : '') + '</div>';
-        }).join('') + '</div>' + (g[0].indexOf('Mua sắm') === 0 ? tt57Table() : '');
-      }).join('') +
-      '<p class="small mute" style="margin-top:20px">Bản lưu lấy từ cổng thông tin cơ quan nhà nước, trang của bệnh viện công bố lại; tên file và đường dẫn gốc ghi ở nguon/fetch/log.json. Dữ liệu trong app trích tự động, dùng để tra cứu nhanh — khi dùng chính thức, đối chiếu văn bản gốc.</p>';
-  }
-
   /* ---------- Tìm nhanh (đầu trang) ---------- */
   (function () {
     var inp = $('#qsIn'), box = $('#qsRes'), sel = -1;
@@ -624,6 +585,10 @@
           h = ['mat', 'rhm'].map(function (c) { var r = search(q, DATA[c], 5); return r.length ? '<div class="qh">' + CK[c].full + '</div>' + r.map(ln).join('') : ''; }).join('') || '<a href="javascript:void 0"><small>Không thấy kỹ thuật phù hợp</small></a>';
         }
         sel = -1; box.innerHTML = h; box.classList.add('on');
+        if (window.MW_LAWUI && q.trim().length >= 2) window.MW_LAWUI.quick(q, 4).then(function (L) {
+          if (!L.length || inp.value !== q) return;
+          box.insertAdjacentHTML('beforeend', '<div class="qh">Văn bản pháp quy</div>' + L.map(function (d) { return '<a href="#/vb/' + d.id + '">' + esc(d.code) + ' · ' + esc(d.title.length > 90 ? d.title.slice(0, 88) + '…' : d.title) + '<br><small>' + esc(d.type || '') + (d.st ? ' · ' + esc(d.st[1].replace(/(\d{4})-(\d\d)-(\d\d)/, '$3/$2/$1')) : '') + '</small></a>'; }).join(''));
+        });
       });
     }, 150);
     inp.addEventListener('input', run);
@@ -638,6 +603,12 @@
     document.addEventListener('keydown', function (e) { if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); inp.focus(); } });
   })();
 
+  /* ---------- Văn bản pháp quy: law.js (v2.6) ---------- */
+  function lawList(ck, qs) { if (window.MW_LAWUI) window.MW_LAWUI.list(ck, qs); else home(); }
+  function lawDoc(id, at) { if (window.MW_LAWUI) window.MW_LAWUI.doc(id, at); else home(); }
+  window.MW_APP = { VER: VER, app: app, esc: esc, nrm: nrm, hl: hl, load: load, debounce: debounce, space: space, setNav: setNav, title: title, ckBadge: ckBadge, CK: CK,
+    cur: function () { return CUR; }, tt57Table: tt57Table };
+
   /* ---------- Định tuyến ---------- */
   function route() {
     app.onclick = null;
@@ -651,14 +622,15 @@
       var ck = p[0];
       if (p[1] === 'sp') { if (p[2] && G[p[2]]) prodOne(p[2]); else prodPage(ck); }
       else if (p[1] === 'bhyt') bhytPage(ck);
-      else if (p[1] === 'vb') docsPage(ck);
+      else if (p[1] === 'vb') lawList(ck, qs);
       else listPage(ck, qs);
     }
     /* đường dẫn cũ (v1.0) */
     else if (p[0] === 'tt' && CK[p[1]]) listPage(p[1], qs);
     else if (p[0] === 'sp') { if (p[1] && G[p[1]]) prodOne(p[1]); else prodPage(CUR || 'mat'); }
     else if (p[0] === 'bhyt') bhytPage(CUR || 'mat');
-    else if (p[0] === 'vb') docsPage(CUR || 'mat');
+    else if (p[0] === 'vb' && p[1]) lawDoc(p[1], (p[2] || '').replace(/^d/, ''));
+    else if (p[0] === 'vb') lawList(CUR || 'mat', qs);
     else home();
   }
   $('#foot').innerHTML = 'MMH Wikipedia · Thủ thuật v' + VER + ' · dữ liệu dựng ngày ' + M.built.split('-').reverse().join('/') + ' từ văn bản Bộ Y tế và tài liệu sản phẩm MMH. Thông tin để tra cứu nội bộ; khi dùng chính thức đối chiếu văn bản gốc. <a href="#/vb">Nguồn</a>';

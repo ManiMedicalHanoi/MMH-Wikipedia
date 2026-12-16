@@ -1,0 +1,91 @@
+# Văn bản pháp quy — tự cập nhật (giai đoạn 1, tầng 1: quy tắc, không AI, không API trả phí).
+# Hằng ngày: dò văn bản mới trên Cổng văn bản Chính phủ + kcb.vn ⇒ tải bản gốc ⇒ đổi chữ / OCR bản scan
+# ⇒ tách điều khoản, hiệu lực, quan hệ ⇒ dựng data/law*.js ⇒ commit (GitHub Pages tự xuất bản khi main đổi).
+# Bản gốc tải về được lưu ở Release "law-src" (không đưa PDF vào git).
+name: Văn bản pháp quy — tự cập nhật
+
+on:
+  schedule:
+    - cron: '17 22 * * *'      # 05:17 giờ Việt Nam
+  push:
+    paths:
+      - 'tools/law/**'
+      - 'nguon/law/registry.json'
+      - 'nguon/law/watch.json'
+      - '.github/workflows/law-watch.yml'
+  workflow_dispatch:
+    inputs:
+      only:
+        description: 'Chỉ tải / phân tích lại các văn bản này (mã, cách dấu phẩy, vd 214-2025-nd-cp)'
+        required: false
+      recheck:
+        description: 'Tải lại cả văn bản đã có để phát hiện file đổi (1 = có)'
+        required: false
+      pages:
+        description: 'Số trang kết quả đọc mỗi từ khoá (mặc định theo watch.json)'
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: law-watch-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  law:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cài công cụ đọc PDF / Word / OCR tiếng Việt
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils tesseract-ocr tesseract-ocr-vie libreoffice-writer-nogui >/dev/null
+          pip install -q python-docx
+      - name: 0 · Kiểm thử bộ phân tích
+        run: python3 tools/law/test_parse.py
+      - name: 1 · Dò văn bản mới
+        run: python3 tools/law/discover.py ${{ github.event.inputs.pages && format('--pages {0}', github.event.inputs.pages) || '' }}
+      - name: 2 · Tải bản gốc, đổi chữ, OCR bản scan
+        run: |
+          ARGS=""
+          if [ -n "${{ github.event.inputs.only }}" ]; then ARGS="$ARGS --only ${{ github.event.inputs.only }}"; fi
+          if [ "${{ github.event.inputs.recheck }}" = "1" ] || [ "$(date -u +%u)" = "7" -a "${{ github.event_name }}" = "schedule" ]; then ARGS="$ARGS --recheck"; fi
+          timeout 280m python3 tools/law/fetch.py $ARGS || echo "Hết giờ — phần còn lại chạy ở lượt sau"
+      - name: 3 · Phân tích điều khoản (quy tắc)
+        run: python3 tools/law/parse.py
+      - name: 4 · Dựng dữ liệu app
+        run: python3 tools/law/build.py
+      - name: 5 · Lưu bản gốc lên Release "law-src"
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          shopt -s nullglob
+          files=(work/raw/*)
+          [ ${#files[@]} -eq 0 ] && { echo "Không có bản gốc mới"; exit 0; }
+          gh release view law-src >/dev/null 2>&1 || gh release create law-src --title "Bản gốc văn bản pháp quy" --notes "Bản lưu do workflow Văn bản pháp quy tải từ cổng thông tin chính thức. Mỗi file = <mã văn bản>.<đuôi>." --latest=false
+          gh release upload law-src "${files[@]}" --clobber
+      - name: 6 · Lưu kết quả vào nhánh
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898+github-actions[bot]@users.noreply.github.com"
+          git add nguon/law data/law.js data/law-arts.js data/law
+          git diff --cached --quiet && echo "Không có gì mới" && exit 0
+          git commit -m "Văn bản pháp quy: cập nhật tự động ($(TZ=Asia/Ho_Chi_Minh date +%d/%m/%Y\ %H:%M))"
+          for i in 1 2 3 4; do git pull --rebase -q && git push && break; sleep $((i*5)); done
+      - name: Tóm tắt
+        if: always()
+        run: |
+          python3 - <<'EOF' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          try:
+              s = json.load(open('nguon/law/state.json')); ch = json.load(open('nguon/law/changes.json'))
+          except Exception as e:
+              print('Chưa có dữ liệu:', e); raise SystemExit
+          bad = [k for k, v in s.items() if not v.get('ok')]
+          print('## Văn bản pháp quy\n')
+          print('- Văn bản có chữ: %d · lỗi tải: %d %s' % (sum(1 for v in s.values() if v.get('ok')), len(bad), ', '.join(bad[:10])))
+          print('- OCR bản scan: %d văn bản' % sum(1 for v in s.values() if v.get('ocr')))
+          for x in ch.get('log', [])[-15:]: print('- %s · %s' % (x['d'], x['x']))
+          EOF
